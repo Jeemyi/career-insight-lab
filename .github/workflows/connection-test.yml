@@ -9,20 +9,14 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: DNS Test
-        run: nslookup www.kofia.or.kr
-
-      - name: Homepage Connection Test
+      - name: Test WWW
         run: |
-          curl -I -L --connect-timeout 15 --max-time 30 \
-          https://www.kofia.or.kr/ || true
+          curl -v -L --connect-timeout 15 --max-time 30 \
+          -o /dev/null \
+          "https://www.kofia.or.kr/brd/m_96/list.do" || true
 
-      - name: Robots Connection Test
+      - name: Test Non-WWW
         run: |
-          curl -I -L --connect-timeout 15 --max-time 30 \
-          https://www.kofia.or.kr/robots.txt || true
-
-      - name: Job Board Connection Test
-        run: |
-          curl -I -L --connect-timeout 15 --max-time 30 \
-          https://www.kofia.or.kr/brd/m_96/list.do || true
+          curl -v -L --connect-timeout 15 --max-time 30 \
+          -o /dev/null \
+          "https://kofia.or.kr/brd/m_96/list.do" || true
