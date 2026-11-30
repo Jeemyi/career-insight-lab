@@ -1,0 +1,131 @@
+name: KOFIA Web Search Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Search KOFIA Jobs
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+
+          today = datetime.now(ZoneInfo("Asia/Seoul")).date()
+          since = today - timedelta(days=7)
+
+          key = os.environ.get("OPENAI_API_KEY")
+          if not key:
+              raise SystemExit("OPENAI_API_KEY is missing")
+
+          prompt = f"""
+          오늘은 한국시간 {today}이다.
+
+          금융투자협회 회원사 채용공고를 검색하라.
+          최근 7일({since}~{today}) 등록 공고를 우선 확인하라.
+
+          검색 범위:
+          - www.kofia.or.kr/brd/m_96/
+          - m.kofia.or.kr/brd/m_33/
+
+          대상:
+          - 신입
+          - 인턴
+          - 채용연계형 인턴
+          - 경력무관
+          - 경력직이지만 신입 지원 가능
+
+          제목뿐 아니라 확인 가능한 본문도 검토하라.
+          필수 경력직은 제외하라.
+
+          각 공고별로 다음 정보를 제공하라.
+          1. 회사명
+          2. 공고 제목
+          3. 모집 직무
+          4. 등록일
+          5. 마감일
+          6. 신입 지원 가능 판단 근거
+          7. 첨부파일 확인 여부
+          8. 실제 공고 원문 URL
+
+          확인하지 못한 정보는 확인 불가로 표시하라.
+          날짜, 공고번호, URL을 추측하지 마라.
+          중복 공고는 제거하라.
+          검색된 공고가 없으면 없다고 명시하라.
+          """
+
+          payload = {
+              "model": "gpt-6.2-astra",
+              "tools": [{
+                  "type": "web_search",
+                  "filters": {
+                      "allowed_domains": ["kofia.or.kr"]
+                  }
+              }],
+              "tool_choice": "required",
+              "max_tool_calls": 5,
+              "max_output_tokens": 6000,
+              "include": ["web_search_call.action.sources"],
+              "input": prompt,
+              "store": False
+          }
+
+          req = urllib.request.Request(
+              "https://api.openai.com/v1/responses",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={
+                  "Authorization": "Bearer " + key,
+                  "Content-Type": "application/json"
+              }
+          )
+
+          with urllib.request.urlopen(req, timeout=600) as response:
+              result = json.load(response)
+
+          print("STATUS:", result.get("status"))
+          print("=== SEARCH RESULTS ===")
+
+          sources = set()
+
+          for item in result.get("output", []):
+              if item.get("type") == "web_search_call":
+                  for source in item.get("action", {}).get("sources", []):
+                      if source.get("url"):
+                          sources.add(source["url"])
+
+              for content in item.get("content", []):
+                  if content.get("type") == "output_text":
+                      print(content.get("text", ""))
+                      for annotation in content.get("annotations", []):
+                          if annotation.get("url"):
+                              sources.add(annotation["url"])
+
+          print("=== SOURCE URLS ===")
+          for url in sorted(sources):
+              print(url)
+
+          print("=== USAGE ===")
+          print(json.dumps(result.get("usage", {}), ensure_ascii=False))
+
+          if result.get("status") != "completed":
+              raise SystemExit("Response not completed")
+
+          if not sources:
+              raise SystemExit("No source URLs returned")
+          PY
