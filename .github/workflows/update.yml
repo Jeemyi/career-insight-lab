@@ -1,4 +1,5 @@
-name: Career Lab 수집 및 배포
+name: Career Lab 수집 및 배포 (웹 검색)
+
 on:
   schedule:
     - cron: '0 0 * * *'
@@ -6,15 +7,20 @@ on:
   push:
     branches: [main]
     paths: ['docs/**','*.py','requirements*.txt','.github/workflows/update.yml']
+
 concurrency:
   group: career-lab-pages
   cancel-in-progress: false
+
 permissions:
   contents: read
+
 jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      scan_outcome: ${{ steps.scan.outcome }}
     permissions:
       contents: write
       pages: read
@@ -27,16 +33,16 @@ jobs:
       - run: python -m unittest discover -s tests
       - name: 수집
         id: scan
-        if: ${{ vars.KOFIA_COLLECTION_APPROVED == 'yes' && github.event_name != 'push' }}
+        if: ${{ github.event_name != 'push' }}
         continue-on-error: true
         env:
-          KOFIA_COLLECTION_APPROVED: 'yes'
-        run: python crawler.py --pages 15 --budget 150
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python search_collect.py
       - name: 수집 결과 및 진단 저장
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/jobs.json scan-index.json
+          git add docs/jobs.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update public job metadata and diagnostics'
             git push
@@ -57,3 +63,6 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: 수집 실패 표시 (기존 데이터 배포 후)
+        if: ${{ needs.collect.outputs.scan_outcome == 'failure' }}
+        run: exit 1
