@@ -1,1 +1,23 @@
-{"jobs":[],"health":{"state":"not_run","last_success":null},"source":"https://www.kofia.or.kr/brd/m_96/list.do"}
+{
+  "jobs": [],
+  "health": {
+    "attempted_at": "2026-11-30T15:05:47+09:00",
+    "state": "failed",
+    "pages": 0,
+    "list_count": 0,
+    "pending": 0,
+    "counts": {
+      "eligible": 0,
+      "review": 0,
+      "excluded": 0,
+      "failed": 0,
+      "new": 0,
+      "changed": 0
+    },
+    "errors": [
+      "HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofia.or.kr', port=443) at 0x7d5251a4d880>, 'Connection to www.kofia.or.kr timed out. (connect"
+    ],
+    "last_success": null
+  },
+  "source": "https://www.kofia.or.kr/brd/m_96/list.do"
+}
