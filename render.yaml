@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: career-lab-research
+    runtime: python
+    plan: starter
+    numInstances: 1
+    buildCommand: pip install -r requirements-server.txt
+    startCommand: uvicorn server:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /health
+    buildFilter:
+      paths: [server.py, research_engine.py, requirements-server.txt, render.yaml]
+    disk:
+      name: research-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: CAREER_DB
+        value: /var/data/research.sqlite3
+      - key: CAREER_ACCESS_TOKEN
+        generateValue: true
+      - key: CAREER_ALLOWED_ORIGINS
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        sync: false
+      - key: RESEARCH_DAILY_LIMIT
+        value: '5'
