@@ -1,4 +1,4 @@
-name: KOFIA Connection Test
+name: KOFIA Mobile Connection Test
 
 on:
   workflow_dispatch:
@@ -9,14 +9,21 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Test WWW
-        run: |
-          curl -v -L --connect-timeout 15 --max-time 30 \
-          -o /dev/null \
-          "https://www.kofia.or.kr/brd/m_96/list.do" || true
+      - name: Mobile DNS Test
+        run: nslookup m.kofia.or.kr
 
-      - name: Test Non-WWW
+      - name: Mobile Robots Test
         run: |
           curl -v -L --connect-timeout 15 --max-time 30 \
-          -o /dev/null \
-          "https://kofia.or.kr/brd/m_96/list.do" || true
+          "https://m.kofia.or.kr/robots.txt" || true
+
+      - name: Mobile Job Board Test
+        run: |
+          curl -v -L --connect-timeout 15 --max-time 30 \
+          -o mobile.html \
+          "https://m.kofia.or.kr/brd/m_33/list.do" || true
+
+          if [ -f mobile.html ]; then
+            wc -c mobile.html
+            head -c 2000 mobile.html
+          fi
