@@ -35,11 +35,17 @@ def parse_response(payload):
     if not searched or not text or not refs: raise RuntimeError('검색 또는 인용 출처 부족 — 결과를 확정하지 않음')
     return {'text':text,'sources':list(refs.values()),'at':utc(),'usage':payload.get('usage',{})}
 
-def search(prompt):
+def search(prompt, effort='medium'):
     model=os.environ['OPENAI_MODEL']; key=os.environ['OPENAI_API_KEY']
-    r=requests.post('https://api.openai.com/v1/responses',headers={'Authorization':'Bearer '+key},json={'model':model,'instructions':RULES,'input':prompt,'tools':[{'type':'web_search','search_context_size':'high','user_location':{'type':'approximate','country':'KR','timezone':'Asia/Seoul'}}],'tool_choice':'required','max_tool_calls':8,'max_output_tokens':12000,'store':False},timeout=(15,420))
+    r=requests.post('https://api.openai.com/v1/responses',headers={'Authorization':'Bearer '+key},json={'model':model,'reasoning':{'effort':effort},'instructions':RULES,'input':prompt,'tools':[{'type':'web_search','search_context_size':'high','user_location':{'type':'approximate','country':'KR','timezone':'Asia/Seoul'}}],'tool_choice':'required','max_tool_calls':8,'max_output_tokens':12000,'store':False},timeout=(15,420))
     if not r.ok: raise RuntimeError(f'OpenAI API 오류 HTTP {r.status_code} (모델, 결제, 키, 도구 설정 확인)')
-    return parse_response(r.json())
+    payload=r.json()
+    result=parse_response(payload)
+    result['reasoning_effort']=effort
+    result['model']=model
+    result['search_calls']=sum(x.get('type')=='web_search_call' for x in payload.get('output',[]))
+    print(json.dumps({'event':'research_usage','model':model,'reasoning_effort':effort,'search_calls':result['search_calls'],'usage':result['usage']},ensure_ascii=False),flush=True)
+    return result
 
 def markdown(part):
     # Keep citations next to claims; separate IDs for each stage.

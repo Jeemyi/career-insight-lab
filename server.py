@@ -101,10 +101,14 @@ class Repository:
     def backup(self):
         with self.db() as c:return {'version':VERSION,'runs':[dict(r) for r in c.execute('SELECT * FROM runs')],'companies':[dict(r) for r in c.execute('SELECT * FROM companies')]}
 
-def perform(repo,row,request=search):
+def perform(repo,row,request=None):
     rid=row['id']; p=json.loads(row['input']); partial={}; ck=company_key(p['company'])
     def stage(label,scope,phase,info,earlier=None,company=None):
-        repo.progress(rid,label,partial);res=request(prompt_stage(scope,phase,info,earlier,company));partial[label]=res;repo.progress(rid,label+' 완료',partial);return res
+        repo.progress(rid,label,partial)
+        prompt=prompt_stage(scope,phase,info,earlier,company)
+        effort='medium' if phase==1 else 'high'
+        res=search(prompt,effort=effort) if request is None else request(prompt)
+        partial[label]=res;repo.progress(rid,label+' 완료',partial);return res
     company=repo.company(ck) if not row['force'] else None; reused=company is not None
     if company is None:
         info={'company':p['company'],'reference_job_url':p['url']}
