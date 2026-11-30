@@ -72,12 +72,7 @@ jobs:
 
           payload = {
               "model": "gpt-6.2-astra",
-              "tools": [{
-                  "type": "web_search",
-                  "filters": {
-                      "allowed_domains": ["kofia.or.kr"]
-                  }
-              }],
+             "tools": [{"type": "web_search"}],
               "tool_choice": "required",
               "max_tool_calls": 5,
               "max_output_tokens": 6000,
