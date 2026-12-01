@@ -1,6 +1,6 @@
 import unittest
 from datetime import date
-from search_collect import convert, merge, url
+from search_collect import convert, merge, url, deduplicate, same_job, posting_link
 
 TODAY=date(2026,11,30); NOW='2026-11-30T09:00:00+09:00'
 OFF='https://example.com/post/123'; OTHER='https://example.org/jobs'
@@ -30,4 +30,31 @@ class SearchTests(unittest.TestCase):
         self.assertEqual(c['new'],0); self.assertEqual(c['changed'],0)
         self.assertEqual(jobs[0]['id'],j['id']); self.assertEqual(jobs[0]['first_seen'],j['first_seen'])
     def test_tracking(self): self.assertEqual(url(OFF+'?utm_source=a'),OFF)
+    def test_cross_source_same_role(self):
+        a=self.cv(); b=self.cv(source_url=OTHER, official_url='', role='운용지원')
+        b['first_seen']='2026-11-30T10:00:00+09:00'
+        jobs=deduplicate([b,a]); self.assertEqual(len(jobs),1)
+        self.assertEqual(jobs[0]['id'],a['id']); self.assertIn(b['id'],jobs[0]['alias_ids'])
+        self.assertEqual(jobs[0]['first_seen'],a['first_seen'])
+        self.assertIn(OTHER,jobs[0]['alternate_urls'])
+    def test_conjunction_role(self):
+        a=self.cv(role='주식운용 및 리서치'); b=self.cv(role='주식운용·리서치',source_url=OTHER,official_url='')
+        self.assertEqual(len(deduplicate([a,b])),1)
+    def test_different_openings_not_merged(self):
+        a=self.cv(role='운용지원'); b=self.cv(role='리서치'); c=self.cv(listed_date='2026-11-29'); d=self.cv(deadline='2026-12-07')
+        for x in (b,c,d): self.assertFalse(same_job(a,x))
+    def test_same_post_url_parameters(self):
+        self.assertEqual(posting_link('https://www.trustonasset.com/?cat=61&p=55519&rpage=1'),posting_link('https://trustonasset.com/?p=55519'))
+        self.assertEqual(posting_link('https://www.kofia.or.kr/brd/m_96/view.do?seq=123'),posting_link('https://m.kofia.or.kr/brd/m_33/view.do?seq=123&page=1'))
+        self.assertFalse(posting_link('https://financial-junction.com/jobs'))
+    def test_reviewed_equivalent_role(self):
+        a=self.cv(company='케이와이프라이빗에쿼티',role='PEF 운용팀 기업분석·가치평가')
+        b=self.cv(company='케이와이프라이빗에쿼티',role='PEF 투자대상 분석·가치평가',source_url=OTHER,official_url='')
+        self.assertEqual(len(deduplicate([a,b])),1)
+        self.assertFalse(same_job(a,self.cv(company='케이와이프라이빗에쿼티',role='PEF 운용지원')))
+    def test_merge_cross_source_does_not_create_new(self):
+        a=self.cv(); row=BASE|{'source_url':OTHER,'official_url':''}
+        jobs,c=merge({'jobs':[a]},{'jobs':[row]},{OTHER},TODAY,NOW)
+        self.assertEqual(len(jobs),1); self.assertEqual(c['new'],0); self.assertEqual(jobs[0]['id'],a['id'])
+        self.assertEqual(deduplicate(jobs),jobs)
 if __name__=='__main__': unittest.main()
