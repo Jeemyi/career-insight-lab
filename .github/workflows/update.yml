@@ -2,7 +2,7 @@ name: Career Lab 수집 및 배포 (웹 검색)
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+- cron: '7 0 * * *'
   workflow_dispatch:
   push:
     branches: [main]
