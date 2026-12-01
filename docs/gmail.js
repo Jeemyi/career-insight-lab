@@ -1,6 +1,7 @@
 'use strict';
 // Browser-only Gmail metadata access. No client secret, refresh token or server transfer.
 const GMAIL_SCOPE='https://www.googleapis.com/auth/gmail.metadata';
+let gmClient=null, gmClientId='';
 let gm={token:'',expiry:0,busy:false,ready:false,message:'연결 전',pending:[],cache:new Map(),timer:null};
 const gmNorm=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 const gmCompany=s=>gmNorm(String(s||'').replace(/주식회사|㈜|\(주\)|유한회사/g,''));
@@ -30,23 +31,39 @@ function gmMatch(m,jobs,record){
 }
 function gmailPanel(){
   const id=localStorage.getItem('career-gmail-client-id')||'';
-  return `<div class="section"><h2>Gmail 발신함 연동</h2><p class="muted">최근 발신 메일 최대 100건(90일 이내)의 제목·수신자·발송일만 이 브라우저에서 대조합니다. 본문·첨부파일은 읽지 않고 OpenAI, Render, GitHub에 메일 정보를 보내지 않습니다. 명확히 일치하는 지원 메일만 자동 체크합니다.</p><label class="field">OAuth 클라이언트 ID<input id="gmailClientId" value="${esc(id)}" placeholder="...apps.googleusercontent.com" autocomplete="off"></label><div class="line">${btn('Google 계정 연결','gmail-connect','','primary')} ${btn('발신함 확인','gmail-scan',gm.busy?'disabled':'')} ${btn('연결 해제','gmail-disconnect')}</div><p class="muted" role="status">${esc(gm.message)}</p>${gm.pending.length?`<details open><summary>직접 확인할 지원 후보 (${gm.pending.length})</summary>${gm.pending.map((p,i)=>`<div class="listitem"><strong>${esc(p.company)} · ${esc(p.role)}</strong><br><small>${esc(p.subject)} · ${esc(gmDay(p.time))}</small><div class="line">${btn('지원완료','gmail-accept',`data-value="${i}"`)} ${btn('무시','gmail-ignore',`data-value="${i}"`)}</div></div>`).join('')}</details>`:''}<p class="muted">탭이 열려 있고 인증이 유효할 때 10분마다 확인합니다. 새로고침 또는 인증 만료 후에는 다시 연결해야 합니다. 채용 담당자 이메일은 공고 상세에서 직접 등록할 수 있습니다.</p></div>`;
+  return `<div class="section"><h2>Gmail 발신함 연동</h2><p class="muted">최근 발신 메일 최대 100건(90일 이내)의 제목·수신자·발송일만 이 브라우저에서 대조합니다. 본문·첨부파일은 읽지 않고 OpenAI, Render, GitHub에 메일 정보를 보내지 않습니다. 명확히 일치하는 지원 메일만 자동 체크합니다.</p><label class="field">OAuth 클라이언트 ID<input id="gmailClientId" value="${esc(id)}" placeholder="...apps.googleusercontent.com" autocomplete="off"></label><div class="line"><button type="button" class="primary" onclick="gmConnect(event)">Google 계정 연결</button> ${btn('발신함 확인','gmail-scan',gm.busy?'disabled':'')} ${btn('연결 해제','gmail-disconnect')}</div><p class="muted" role="status">${esc(gm.message)}</p>${gm.message.includes('popup_failed_to_open')?'<button type="button" onclick="gmPopupTest()">팝업 열기 테스트</button>':''}${gm.pending.length?`<details open><summary>직접 확인할 지원 후보 (${gm.pending.length})</summary>${gm.pending.map((p,i)=>`<div class="listitem"><strong>${esc(p.company)} · ${esc(p.role)}</strong><br><small>${esc(p.subject)} · ${esc(gmDay(p.time))}</small><div class="line">${btn('지원완료','gmail-accept',`data-value="${i}"`)} ${btn('무시','gmail-ignore',`data-value="${i}"`)}</div></div>`).join('')}</details>`:''}<p class="muted">탭이 열려 있고 인증이 유효할 때 10분마다 확인합니다. 새로고침 또는 인증 만료 후에는 다시 연결해야 합니다. 채용 담당자 이메일은 공고 상세에서 직접 등록할 수 있습니다.</p></div>`;
 }
 function gmUpdate(message){gm.message=message;if(page==='applications'||page==='settings')render()}
 function gmailDataReady(){gm.ready=true}
-function gmConnect(){
-  const id=$('gmailClientId')?.value.trim()||'';
-  if(!/^[a-zA-Z0-9_-]+\.apps\.googleusercontent\.com$/.test(id)){toast('OAuth 클라이언트 ID를 입력하세요.');return}
-  if(!window.google?.accounts?.oauth2){toast('Google 인증 모듈을 불러오지 못했습니다. 새로고침 후 확인하세요.');return}
-  localStorage.setItem('career-gmail-client-id',id);
-  const client=google.accounts.oauth2.initTokenClient({client_id:id,scope:GMAIL_SCOPE,include_granted_scopes:false,callback:res=>{
+function gmPrepare(id){
+  if(!/^[a-zA-Z0-9_-]+\.apps\.googleusercontent\.com$/.test(id)||!window.google?.accounts?.oauth2)return null;
+  if(gmClient&&gmClientId===id)return gmClient;
+  gmClient=google.accounts.oauth2.initTokenClient({client_id:id,scope:GMAIL_SCOPE,include_granted_scopes:false,callback:res=>{
     if(res.error){gmUpdate('Google 인증 오류: '+String(res.error));return}
     if(!res.access_token||!google.accounts.oauth2.hasGrantedAllScopes(res,GMAIL_SCOPE)){gmUpdate('Gmail 메타데이터 접근이 승인되지 않았습니다. (scope_not_granted)');return}
     gm.token=res.access_token;gm.expiry=Date.now()+Number(res.expires_in||3600)*1000;gm.cache.clear();gm.pending=[];
     clearInterval(gm.timer);gm.timer=setInterval(()=>{if(!document.hidden&&gm.token)gmScan()},600000);gmScan();
   },error_callback:err=>gmUpdate('Google 인증창 오류: '+String(err?.type||'unknown'))});
-  client.requestAccessToken({prompt:'select_account'});
+  gmClientId=id;return gmClient;
 }
+function gmPrepareVisible(){const id=document.getElementById('gmailClientId')?.value.trim();if(id)try{gmPrepare(id)}catch{/* report on explicit connect */}}
+function gmConnect(event){
+  event?.preventDefault();
+  const id=$('gmailClientId')?.value.trim()||'';
+  if(!/^[a-zA-Z0-9_-]+\.apps\.googleusercontent\.com$/.test(id)){toast('OAuth 클라이언트 ID를 입력하세요.');return}
+  if(!window.google?.accounts?.oauth2){toast('Google 인증 모듈을 불러오지 못했습니다. 새로고침 후 확인하세요.');return}
+  localStorage.setItem('career-gmail-client-id',id);
+  try{const client=gmPrepare(id);client.requestAccessToken({prompt:'select_account'});}catch(e){gmUpdate('Google 인증 호출 오류: '+String(e?.message||'unknown'))}
+}
+function gmPopupTest(){
+  const active=navigator.userActivation?.isActive;
+  let w=null;try{w=window.open('about:blank','_blank','popup,width=480,height=640')}catch{}
+  if(w){w.close();gmUpdate('팝업 테스트 성공: 브라우저의 일반 팝업은 열립니다. Google 인증창만 실패하는 경우 다른 브라우저에서 확인하세요. (클릭 활성화 '+String(active)+')')}
+  else gmUpdate('popup_failed_to_open: 일반 팝업도 열리지 않습니다. 브라우저 또는 확장프로그램 설정을 확인하세요. (클릭 활성화 '+String(active)+')');
+}
+document.addEventListener('input',e=>{if(e.target.id==='gmailClientId')gmPrepareVisible()});
+window.addEventListener('load',gmPrepareVisible);
+const gmObserver=new MutationObserver(gmPrepareVisible);gmObserver.observe(document.getElementById('app'),{childList:true});
 async function gmGet(path,token){const res=await fetch('https://gmail.googleapis.com/gmail/v1/users/me/'+path,{headers:{Authorization:'Bearer '+token},cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!res.ok)throw new Error('Gmail HTTP '+res.status);return res.json()}
 function gmSeen(){if(!store.gmailSeen||typeof store.gmailSeen!=='object'||Array.isArray(store.gmailSeen))store.gmailSeen={};return store.gmailSeen}
 function gmApply(j,p){if(!j||applied(state(j))||state(j)==='검토 제외'||effective(j)==='excluded')return false;const r=edit(j);r.snapshot=j;r.status='지원완료';r.appliedAt=new Date(p.time).toISOString();r.appliedVia='gmail';gmSeen()[p.id]=true;return true}
@@ -73,4 +90,4 @@ async function gmScan(){
   finally{gm.busy=false;if(page==='applications'||page==='settings')render()}
 }
 function gmDisconnect(){const t=gm.token;gm.token='';gm.expiry=0;clearInterval(gm.timer);gm.cache.clear();gm.pending=[];if(t&&window.google?.accounts?.oauth2)google.accounts.oauth2.revoke(t,()=>{});gmUpdate('연결 해제됨 · 기존 지원 기록 유지');}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;switch(b.dataset.act){case 'gmail-connect':gmConnect();break;case 'gmail-scan':gmScan();break;case 'gmail-disconnect':gmDisconnect();break;case 'gmail-accept':case 'gmail-ignore':{const i=Number(b.dataset.value),p=gm.pending[i];if(!p)break;if(b.dataset.act==='gmail-accept'){const j=all().find(j=>j.id===p.jobId);gmApply(j,p)}else gmSeen()[p.id]=true;gm.pending=gm.pending.filter(x=>x.id!==p.id);save();render();break}}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;switch(b.dataset.act){case 'gmail-scan':gmScan();break;case 'gmail-disconnect':gmDisconnect();break;case 'gmail-accept':case 'gmail-ignore':{const i=Number(b.dataset.value),p=gm.pending[i];if(!p)break;if(b.dataset.act==='gmail-accept'){const j=all().find(j=>j.id===p.jobId);gmApply(j,p)}else gmSeen()[p.id]=true;gm.pending=gm.pending.filter(x=>x.id!==p.id);save();render();break}}});
