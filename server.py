@@ -23,9 +23,9 @@ class JobInput(BaseModel):
     force:bool=False
 
     def public(self):
-        d=self.model_dump(exclude={'force'}); d['company']=d['company'].strip(); d['title']=d['title'].strip()
+        d=self.model_dump(exclude={'force','questions'}); d['company']=d['company'].strip(); d['title']=d['title'].strip()
         if not d['company'] or not d['title']: raise HTTPException(422,'회사명/공고 제목이 필요합니다.')
-        for k in ('evidence','attachments','questions'): d[k]=[x[:1200] for x in d[k]]
+        for k in ('evidence','attachments'): d[k]=[x[:1200] for x in d[k]]
         return d
 
 def company_key(name):
