@@ -23,6 +23,11 @@ class SearchTests(unittest.TestCase):
         j=self.cv(); jobs,c=merge({'jobs':[j]},{'jobs':[]},{OFF},TODAY,NOW); self.assertEqual(jobs,[j])
     def test_multiple_roles(self):
         jobs,c=merge({'jobs':[]},{'jobs':[BASE,BASE|{'role':'리서치'}]},{OFF},TODAY,NOW); self.assertEqual(len(jobs),2)
-    def test_essay_not_assumed(self): self.assertEqual(self.cv(essay_type='free')['essay']['type'],'review')
+    def test_essay_not_collected(self): self.assertNotIn('essay',self.cv(essay_type='free',essay_evidence='legacy'))
+    def test_legacy_essay_does_not_change_metadata(self):
+        j=self.cv(); j['essay']={'type':'free','questions':[]}; j['signature']='legacy'
+        jobs,c=merge({'jobs':[j]},{'jobs':[BASE]},{OFF},TODAY,NOW)
+        self.assertEqual(c['new'],0); self.assertEqual(c['changed'],0)
+        self.assertEqual(jobs[0]['id'],j['id']); self.assertEqual(jobs[0]['first_seen'],j['first_seen'])
     def test_tracking(self): self.assertEqual(url(OFF+'?utm_source=a'),OFF)
 if __name__=='__main__': unittest.main()

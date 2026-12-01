@@ -2,8 +2,8 @@ import os, tempfile, unittest, json
 from pathlib import Path
 from unittest.mock import patch
 from fastapi.testclient import TestClient
-from server import Repository, create_app, perform
-from research_engine import parse_response, utc
+from server import Repository, create_app, perform, JobInput
+from research_engine import parse_response, utc, prompt_stage, RULES
 
 ENV={'CAREER_ACCESS_TOKEN':'test-'+('x'*40),'OPENAI_API_KEY':'fake-only','OPENAI_MODEL':'test-model','RESEARCH_DAILY_LIMIT':'5'}
 JOB={'id':'kofia-123','company':'A자산운용','title':'운용지원 신입','url':'https://example.com/job','signature':'1'}
@@ -52,6 +52,11 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(parse_response(x)['text'],'근거 [출처 1]')
         x['output'][1]['content'][0]['annotations']=[]
         with self.assertRaises(RuntimeError):parse_response(x)
+    def test_legacy_question_input_not_forwarded(self):
+        p=JobInput(**JOB,questions=["LEGACY_QUESTION_TEST"]).public()
+        self.assertNotIn("questions",p)
+        self.assertNotIn("LEGACY_QUESTION_TEST",prompt_stage("role",1,{**JOB,"questions":["LEGACY_QUESTION_TEST"]}))
+        self.assertIn("문항·양식·글자 수도 조사하지 않는다",RULES)
     def test_no_search_no_result(self):
         with self.assertRaises(RuntimeError):parse_response({'status':'completed','output':[]})
 if __name__=='__main__':unittest.main()
