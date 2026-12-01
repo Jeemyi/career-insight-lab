@@ -133,6 +133,33 @@ class Repository:
             c.execute('INSERT INTO personal_sync(id,revision,payload) VALUES(1,?,?) ON CONFLICT(id) DO UPDATE SET revision=excluded.revision,payload=excluded.payload',(current+1,encode(data)))
             return {'revision':current+1,'data':data}
 
+def db_error_category(exc):
+    # Classify only: never emit the driver message, URI, password, or exception chain.
+    text=str(exc).casefold()
+    state=getattr(exc,'sqlstate',None)
+    if state=='28P01' or 'password authentication failed' in text:
+        return 'AUTH_PASSWORD'
+    if 'tenant or user not found' in text or 'tenant/user' in text or 'tenant not found' in text:
+        return 'POOLER_PROJECT_OR_HOST'
+    if 'circuit breaker' in text or 'too many authentication' in text:
+        return 'POOLER_AUTH_LIMIT'
+    if 'certificate' in text or 'sslrootcert' in text or 'ssl error' in text or 'tls' in text:
+        return 'TLS_CERTIFICATE'
+    if 'invalid connection' in text or 'invalid uri' in text or 'invalid percent' in text or 'missing "="' in text or 'invalid integer value' in text:
+        return 'CONNECTION_URI'
+    if 'could not translate host' in text or 'name or service not known' in text or 'getaddrinfo' in text or 'name resolution' in text:
+        return 'DNS_HOST'
+    if 'timeout' in text or 'timed out' in text:
+        return 'NETWORK_TIMEOUT'
+    if 'connection refused' in text or 'network is unreachable' in text or 'no route to host' in text:
+        return 'NETWORK_CONNECTION'
+    if state=='42501' or 'permission denied' in text:
+        return 'DB_PERMISSION'
+    if isinstance(exc,ImportError):return 'DRIVER_IMPORT'
+    if isinstance(state,str) and re.fullmatch(r'[0-9A-Z]{5}',state):
+        return 'POSTGRES_SQLSTATE_'+state
+    return 'UNCLASSIFIED'
+
 class PGAdapter:
     def __init__(self,conn):self.conn=conn
     def execute(self,sql,args=()):
@@ -315,8 +342,9 @@ def create_app(repo=None,run_worker=True):
     async def lifespan(app):
         dsn=os.getenv('SUPABASE_DB_URL','').strip()
         try:app.state.repo=repo or (PostgresRepository(dsn) if dsn else Repository(os.getenv('CAREER_DB','private/research.sqlite3')))
-        except Exception:
-            if dsn:raise RuntimeError('Supabase DB initialization failed. Check session pooler URL, password, project status and TLS CA.') from None
+        except Exception as exc:
+            if dsn:
+                raise RuntimeError('Supabase DB initialization failed ['+db_error_category(exc)+']. Credentials and driver message omitted.') from None
             raise
         app.state.require_durable=bool(os.getenv('RENDER') or os.getenv('CAREER_REQUIRE_DURABLE')=='1') and repo is None
         stop=threading.Event();thread=None
