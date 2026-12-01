@@ -2,7 +2,7 @@ name: Career Lab 수집 및 배포 (웹 검색)
 
 on:
   schedule:
-- cron: '7 0 * * *'
+    - cron: '7 0 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -26,11 +26,15 @@ jobs:
       pages: read
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - run: pip install -r requirements.txt -r requirements-server.txt -r requirements-test.txt
+
       - run: python -m unittest discover -s tests
+
       - name: 수집
         id: scan
         if: ${{ github.event_name != 'push' }}
@@ -38,8 +42,10 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: python search_collect.py
+
       - name: 기존 중복 정리 (API 미사용)
         run: python search_collect.py --deduplicate-only
+
       - name: 수집 결과 및 진단 저장
         run: |
           git config user.name 'github-actions[bot]'
@@ -49,10 +55,13 @@ jobs:
             git commit -m 'Update public job metadata and diagnostics'
             git push
           fi
+
       - uses: actions/configure-pages@v5
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
+
   deploy:
     needs: collect
     runs-on: ubuntu-latest
@@ -65,6 +74,7 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
       - name: 수집 실패 표시 (기존 데이터 배포 후)
         if: ${{ needs.collect.outputs.scan_outcome == 'failure' }}
         run: exit 1
