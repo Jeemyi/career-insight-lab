@@ -130,7 +130,7 @@ def worker(repo,stop):
         except Exception as e:repo.fail(row['id'],str(e) if isinstance(e,RuntimeError) else '연결 또는 서버 오류. API 설정과 서버 로그를 확인하세요.')
 
 # Single-owner Gmail OAuth, online access only. Tokens are handed to the same browser once.
-GMAIL_SCOPE = 'https://www.googleapis.com/auth/gmail.metadata'
+GMAIL_SCOPE = 'https://www.googleapis.com/auth/gmail.readonly'
 GMAIL_REDIRECT = 'https://career-insight-lab.onrender.com/api/gmail/callback'
 GMAIL_RETURN = 'https://jeemyi.github.io/career-insight-lab/?gmail_return=1#settings'
 
@@ -167,7 +167,7 @@ def install_gmail(app, auth):
             clean()
             if len(pending)>=10: raise HTTPException(429,'인증 시도가 너무 많습니다. 잠시 후 다시 연결하세요.')
             pending[state]={'proof':proof,'verifier':verifier,'until':time.monotonic()+900,'status':'waiting','cid':cid}
-        params={'client_id':cid,'redirect_uri':GMAIL_REDIRECT,'response_type':'code','scope':GMAIL_SCOPE,'state':state,'access_type':'online','prompt':'select_account','include_granted_scopes':'false','code_challenge':challenge,'code_challenge_method':'S256'}
+        params={'client_id':cid,'redirect_uri':GMAIL_REDIRECT,'response_type':'code','scope':GMAIL_SCOPE,'state':state,'access_type':'online','prompt':'consent select_account','include_granted_scopes':'false','code_challenge':challenge,'code_challenge_method':'S256'}
         return result({'url':'https://accounts.google.com/o/oauth2/v2/auth?'+urlencode(params),'state':state,'proof':proof})
     @app.get('/api/gmail/callback')
     def gmail_callback(state:str='',code:str='',error:str=''):
@@ -184,7 +184,7 @@ def install_gmail(app, auth):
                 d=r.json()
                 if r.ok and d.get('access_token') and GMAIL_SCOPE in d.get('scope','').split():
                     out={'access_token':d['access_token'],'expires_in':min(3600,int(d.get('expires_in',3600)))}
-                elif r.ok:out={'error':'Gmail 메타데이터 권한이 승인되지 않았습니다.'}
+                elif r.ok:out={'error':'Gmail 읽기 전용 권한이 승인되지 않았습니다.'}
                 else:out={'error':'Google 토큰 교환 실패 (HTTP '+str(r.status_code)+'). 클라이언트 보안 비밀번호와 리디렉션 URI를 확인하세요.'}
             except Exception:out={'error':'Google 토큰 교환 연결 실패. 다시 연결하세요.'}
         with lock:
