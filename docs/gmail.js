@@ -9,19 +9,46 @@ function gmDay(t){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}
 // Public recruitment notices only. Date-bound hints are not private application records.
 const GM_NOTICES=[
   {id:'gmail-notice-ky-20261125',company:'케이와이프라이빗에쿼티',title:'운용팀 체험형 인턴 채용',roles:['운용팀'],posted:'2026-11-25',deadline:'2026-12-04',recruit_email:'kype_op@kyprivateequity.com',url:'https://www1.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19468&intBc_idx=122&link_idx=1574&page=1&pageb=&searchoption=&searchstring=',aliases:['케이와이프라이빗에퀴티','KY Private Equity','KYPE']},
-  {id:'gmail-notice-blackboard-20261124',company:'블랙보드자산운용',title:'운용지원본부 체험형 인턴 채용',roles:['운용지원본부'],posted:'2026-11-24',deadline:'2026-12-04',recruit_email:'hr@blackboardasset.com',url:'https://epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19462&intBc_idx=122&link_idx=1573&page=1&pageb=&searchoption=&searchstring=',aliases:['Blackboard Asset Management']}
+  {id:'gmail-notice-blackboard-20261124',company:'블랙보드자산운용',title:'운용지원본부 체험형 인턴 채용',roles:['운용지원본부'],posted:'2026-11-24',deadline:'2026-12-04',recruit_email:'hr@blackboardasset.com',url:'https://epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19462&intBc_idx=122&link_idx=1573&page=1&pageb=&searchoption=&searchstring=',aliases:['Blackboard Asset Management']},
+  {"id":"gmail-notice-kofia-42435","company":"가디언자산운용","title":"운용지원 부문 신입 또는 경력 채용","roles":["운용지원"],"posted":"2026-09-28","deadline":"2026-10-02","recruit_email":"hanjaechan@guardian-invest.co.kr","url":"https://www.kofia.or.kr/brd/m_96/view.do?seq=42435","aliases":[],"subjectRule":"^입사지원서"},
+  {"id":"gmail-notice-kofia-42250","company":"아이파트너스자산운용","title":"경영관리팀 신입/경력직 채용","roles":["경영관리팀","경영지원"],"posted":"2026-09-15","deadline":"2026-09-30","recruit_email":"skkim@ipam.co.kr","url":"https://www.kofia.or.kr/brd/m_96/view.do?seq=42250","aliases":[],"subjectRule":"^입사지원경영관리팀"},
+  {"id":"gmail-notice-kofia-42263","company":"포트코리아자산운용","title":"인턴(채용 전환형) 채용","roles":["인턴","운용지원"],"posted":"2026-09-16","deadline":"2026-09-21","recruit_email":"fort_hr@fortkorea.com","url":"https://www.kofia.or.kr/brd/m_96/view.do?seq=42263","aliases":[],"subjectRule":"^입사지원인턴"},
+  {"id":"gmail-notice-kofia-42221","company":"월넛자산운용","title":"인턴(체험형) 모집","roles":["경영지원팀 운용지원파트","운용지원본부"],"posted":"2026-09-14","deadline":"2026-09-18","recruit_email":"walnut@wimco.kr, dck@wimco.kr","url":"https://www.kofia.or.kr/brd/m_96/view.do?seq=42221","aliases":[],"subjectRule":"^입사지원(?:서류재송부운용지원본부|경영지원팀운용지원본부인턴)"},
+  {"id":"gmail-notice-kofia-42188","company":"흥국자산운용","title":"운용지원실 펀드회계팀 인턴(신입) 채용공고","roles":["운용지원실 펀드회계팀"],"posted":"2026-09-10","deadline":"2026-09-17","recruit_email":"recruit@hkfund.co.kr","url":"https://www.kofia.or.kr/brd/m_96/view.do?seq=42188","aliases":[],"subjectRule":"^입사지원운용지원실펀드회계팀인턴"},
+  {"id":"gmail-notice-kofia-42099","company":"씨앗자산운용","title":"자산운용본부 채용연계형 인턴 모집","roles":["자산운용본부"],"posted":"2026-09-07","deadline":"2026-09-13","recruit_email":"recruit@ssiaat.com","url":"https://www.kofia.or.kr/brd/m_96/view.do?seq=42099","aliases":[],"subjectRule":"^입사지원자산운용본부채용연계형인턴"},
+  {"id":"gmail-notice-kofia-42123","company":"더제이자산운용","title":"자산운용팀 인턴 채용","roles":["자산운용팀"],"posted":"2026-09-08","deadline":"2026-09-18","recruit_email":"recruit@thejasset.com","url":"https://www.kofia.or.kr/brd/m_96/view.do?seq=42123","aliases":[],"subjectRule":"^입사지원자산운용팀인턴"}
 ];
 function gmBlocked(s){return /^(re|fw|fwd)\s*[:：]|문의|질문|검토\s*요청|첨삭|취소|철회|추천|전달|테스트|양식\s*요청|면접\s*(일정|안내|확인|감사)|합격\s*(안내|통보)|불합격/i.test(s)}
 function gmIntent(s){return !gmBlocked(s)&&/입사\s*지원|채용\s*지원|지원\s*서|지원\s*합니다|지원\s*메일|지원\s*제출|인턴\s*지원|신입\s*지원|서류\s*제출|이력서\s*제출|job application|apply for/i.test(s)}
 function gmFormat(s){return !gmBlocked(s)&&/(인턴|신입|경력|intern|resume|이력서|입사지원)/i.test(s)&&/[_＿]|[\[\]【】]|\bapplication\b/i.test(s)}
 function gmSameCompany(a,b){return gmCompany(a).replace(/에퀴티/g,'에쿼티')===gmCompany(b).replace(/에퀴티/g,'에쿼티')}
 function gmJobTitle(s){return gmNorm(s).replace(/체험형|채용연계형|채용공고|채용|모집|공고/g,'')}
-function gmNoticeSame(j,h){return gmSameCompany(j.company,h.company)&&gmJobTitle(j.title)===gmJobTitle(h.title)&&(j.posted?Math.abs(Date.parse(j.posted)-Date.parse(h.posted))<=2*86400000:j.deadline===h.deadline)&&(!j.deadline||j.deadline===h.deadline)}
+function gmNoticeSame(j,h){
+  if(!gmSameCompany(j.company,h.company))return false;
+  if(j.id===h.id)return true;
+  const seq=u=>{try{const x=new URL(u);return /(^|\.)kofia\.or\.kr$/.test(x.hostname)?x.searchParams.get('seq'):null}catch{return null}};
+  const a=seq(j.url),b=seq(h.url);if(a&&b&&a===b)return true;
+  const title=x=>gmJobTitle(String(x||'').replace(/\[마감\]|\(~[^)]*\)/g,''));
+  return title(j.title)===title(h.title)&&(j.posted?Math.abs(Date.parse(j.posted)-Date.parse(h.posted))<=7*86400000:j.deadline===h.deadline)&&(!j.deadline||j.deadline===h.deadline);
+}
 function gmEntries(jobs){
   const entries=jobs.map(j=>({j,h:null}));
   for(const h of GM_NOTICES){const hits=entries.filter(e=>gmNoticeSame(e.j,h));if(hits.length){for(const e of hits)e.h=h;continue}
     entries.push({j:{id:h.id,company:h.company,title:h.title,roles:h.roles,posted:h.posted,deadline:h.deadline,deadline_type:'date',recruit_email:h.recruit_email,url:h.url,source:'공개 채용공고 보완',status:'eligible',archived:true,reason:'공개 채용공고의 접수처 및 모집기간 확인',evidence:[{source:h.url,text:'공개 모집공고의 지원 이메일 및 접수기간 확인'}]},h});
   }return entries;
+}
+function gmPublicMatch(m,jobs,record,extracted=null){
+  if(gmBlocked(m.subject)||!gmIntent(m.subject))return null;
+  const day=gmDay(m.time),subject=gmNorm(m.subject);
+  const hits=gmEntries(jobs).filter(({j,h})=>{
+    if(!h?.subjectRule||day<h.posted||day>h.deadline||!new RegExp(h.subjectRule).test(subject))return false;
+    const addresses=gmEmails(h.recruit_email);
+    if(!addresses.length||!addresses.every(x=>m.to.includes(x)))return false;
+    return !extracted?.company||gmSameCompany(extracted.company,h.company);
+  });
+  if(hits.length===1)return {job:hits[0].j,auto:true,publicNotice:true};
+  if(hits.length>1){const done=hits.filter(({j})=>applied((record(j)||{}).status));if(done.length===1)return {job:done[0].j,auto:true,publicNotice:true};return {ambiguous:true,jobs:hits.map(x=>x.j)}}
+  return null;
 }
 function gmMatch(m,jobs,record){
   if(gmBlocked(m.subject))return null;
@@ -66,26 +93,33 @@ function gmValidRole(s){return s.length>=2&&s.length<=65&&!/지원하|지원자|
 function gmRoleCore(s){return gmNorm(s).replace(/체험형|채용연계형|정규직|계약직|채용공고|채용|모집|공고|신입직원|신입|인턴사원|인턴|경력직|경력|지원자|부문|본부|직원|팀|internship|intern/g,'').replace(/위험관리/g,'리스크관리')}
 function gmRoleCompatible(a,b){const x=gmRoleCore(a),y=gmRoleCore(b);if(!x||!y)return false;return x===y||(x.endsWith('운용역')&&y.endsWith('운용역'))||(Math.min(x.length,y.length)>=3&&(x.includes(y)||y.includes(x)))}
 function gmExtract(m,jobs){
-  const body=String(m.body||'').normalize('NFKC');if(gmBlocked(m.subject)||!body)return null;
+  const body=String(m.body||'').normalize('NFKC').replace(/\u200b|\u200c|\u200d|\ufeff/g,'').replace(/\r\n?/g,'\n');if(gmBlocked(m.subject)||!body)return null;
   // Only explicit submission language; inquiries and forwarded material are excluded.
   const submission=/(?:입사\s*지원서|지원\s*서류|지원서|이력서|자기소개서|입사지원\s*서류|서류).{0,35}(?:첨부|제출|송부|보내)|(?:첨부|제출|송부).{0,25}(?:지원서|이력서|서류)|(?:채용|인턴|신입|직무|부문|팀|본부).{0,25}(?:지원합니다|지원드립니다|지원하는|지원하고자)/i.test(body);
-  if(!submission)return null;
+  if(!submission&&!(gmIntent(m.subject)&&/(?:첨부|제출|송부|보내드립니다|지원합니다|지원드립니다)/.test(body)))return null;
   const names=[];const add=s=>{s=gmCleanCompany(s);if(gmValidCompany(s)&&!names.some(x=>gmSameCompany(x,s)))names.push(s)};
   for(const line of body.split(/\r?\n/).slice(0,14)){
     const hit=line.match(/^\s*(?:안녕하십니까|안녕하세요)?\s*[,，.!！]?\s*([^,，:：.!！\n]{3,55}?)\s+(?:채용\s*담당자|인사\s*담당자|채용\s*팀|인사\s*팀)\s*(?:님|귀하|께|앞)?[,.!！\s]*$/);if(hit)add(hit[1]);
+    const salutation=line.match(/(?:^|[,.!！]\s*)(?:안녕하십니까|안녕하세요)?\s*[,，.!！]?\s*([가-힣A-Za-z0-9㈜()&· .-]{2,45}?)\s*(?:채용|인사)\s*(?:담당자|팀)\s*(?:님|귀하|께|앞)/);if(salutation)add(salutation[1]);
     const explicit=line.match(/^\s*(?:지원\s*회사|회사명|지원\s*기업)\s*[:：]\s*(.+)$/);if(explicit)add(explicit[1]);
   }
   // A known company's exact name in the opening application sentences is a secondary source.
   const intro=body.split(/\r?\n/).slice(0,9).join(' ');
   if(!names.length){for(const j of jobs){const name=String(j.company||'').replace(/주식회사|㈜|\(주\)/g,'').trim();if(name.length>=3&&intro.includes(name)&&new RegExp('(?:채용|지원|담당자)').test(intro))add(name)}}
+  if(!names.length){
+    // Restrict extraction to company-form words in application sentences, not arbitrary body mentions.
+    const matches=intro.matchAll(/([가-힣A-Za-z0-9&·-]{1,30}(?:자산운용|투자자문|투자일임|자산평가|투자증권|프라이빗에[쿼퀴]티|캐피탈|증권|선물|투자운용|자산관리))(?:의|에|에서|\s|[,.])/g);
+    for(const x of matches)add(x[1]);
+    if(!names.length){for(const j of jobs){const a=gmEmails(j.recruit_email||'');if(a.some(x=>m.to.includes(x)))add(j.company)}}
+  }
   if(names.length!==1)return null;
   const company=names[0];let roles=[];
   for(const line of body.split(/\r?\n/).slice(0,18)){
-    let s=line.trim().replace(/^(?:저는|이번|금번)\s+/,'');if(s.startsWith(company))s=s.slice(company.length).replace(/^\s*(?:의\s*)?/,'');
+    let s=line.trim().replace(/^(?:저는|이번|금번)\s+/,'').replace(/^(?:안녕하십니까|안녕하세요)\s*[,，.!！]?\s*/,'');if(s.startsWith(company))s=s.slice(company.length).replace(/^\s*(?:의\s*|에서\s*|에\s*)?/,'');s=s.replace(/^(?:에서\s*)?(?:모집(?:하는|중인)|채용\s*중인|채용\s*공고의)\s*/, '');
     const h=s.match(/^(.{2,75}?)\s*(?:채용\s*)?(?:에|으로)\s*지원(?:하는|합니다|드립니다|하고자|하였습니다|하여)/);const e=s.match(/^(?:지원\s*직무|지원\s*부문)\s*[:：]\s*(.+)$/);
     if(h||e){const r=gmCleanRole((h||e)[1]);if(gmValidRole(r)&&!roles.includes(r))roles.push(r)}
   }
-  let subject=gmCleanRole(m.subject).split(/[_＿]/)[0].trim();if(subject.startsWith(company))subject=subject.slice(company.length).trim();subject=gmCleanRole(subject.replace(/\s*지원\s*$/,''));
+  let subject=gmCleanRole(m.subject.replace(/^\s*\[?입사\s*지원(?:서|\s*서류\s*재송부)?\]?\s*[_ :：-]*/, '')).split(/[_＿]/)[0].trim();subject=subject.replace(/^\((.+)\)$/,'$1').replace(/^\[(.+)\]$/,'$1');if(subject.startsWith(company))subject=subject.slice(company.length).trim();subject=gmCleanRole(subject.replace(/\s*지원\s*$/,''));
   const specific=roles.filter(r=>gmRoleCore(r).length>=2);const role=specific[0]||((gmValidRole(subject)&&gmRoleCore(subject).length>=2)?subject:roles[0]);
   if(!role||!gmValidRole(role)||gmRoleCore(role).length<2||specific.some(r=>!gmRoleCompatible(r,role)))return {company,role:'',certain:false};
   return {company,role,certain:true};
@@ -110,7 +144,7 @@ function gmPendingMarkup(p,i){
   return `<div class="listitem"><strong>${esc(p.company||'공고 미매칭')} · ${esc(p.role||'회사·직무 확인 필요')}</strong><br><small>${esc(p.subject)} · ${esc(gmDay(p.time))} · ${esc((p.to||[]).join(', '))}</small><div class="line">${p.jobId?btn('지원완료','gmail-accept',`data-value="${i}"`):btn('기존 공고 연결 / 직접 등록','gmail-register',`data-value="${i}"`)} ${btn('무시','gmail-ignore',`data-value="${i}"`)}</div></div>`;
 }
 function gmailPanel(){
-  return `<div class="section"><h2>Gmail 발신함 연동</h2><p class="muted">최근 발신 메일 최대 100건(90일 이내)의 제목·수신자·발송일을 확인하고 지원 후보의 본문에서 회사·직무를 추출합니다. 읽기 전용 권한이며 첨부파일을 별도로 조회하지 않습니다. 본문은 저장하거나 OpenAI, Render, GitHub에 전송하지 않습니다. 회사·직무가 명확하면 기존 공고 연결 또는 과거 지원 이력 자동 등록, 애매하면 직접 확인합니다. Render는 인증 코드와 일회용 토큰 교환에만 사용합니다.</p><p class="muted">팝업 없이 Google 인증 페이지로 이동합니다. 조사 서버 연결이 필요합니다.</p><div class="line"><button type="button" class="primary" onclick="gmConnect(event)">Google 계정 연결</button> ${btn('발신함 확인','gmail-scan',gm.busy?'disabled':'')} ${btn('연결 해제','gmail-disconnect')}</div><p class="muted" role="status">${esc(gm.message)}</p>${gm.pending.length?`<details open><summary>직접 확인할 지원 후보 (${gm.pending.length})</summary>${gm.pending.map(gmPendingMarkup).join('')}</details>`:''}<p class="muted">탭이 열려 있고 인증이 유효할 때 10분마다 확인합니다. 새로고침 또는 인증 만료 후에는 다시 연결해야 합니다. 채용 담당자 이메일은 공고 상세에서 직접 등록할 수 있습니다.</p></div>`;
+  return `<div class="section"><h2>Gmail 발신함 연동</h2><p class="muted">최근 발신 메일 최대 100건(90일 이내)의 제목·수신자·발송일을 확인하고 지원 후보의 본문에서 회사·직무를 추출합니다. 읽기 전용 권한이며 첨부파일을 별도로 조회하지 않습니다. 본문은 저장하거나 OpenAI, Render, GitHub에 전송하지 않습니다. 회사·직무가 명확하거나 공개 공고의 접수처·기간·직무가 일치하면 기존 공고 연결 또는 과거 지원 이력 자동 등록, 애매하면 직접 확인합니다. Render는 인증 코드와 일회용 토큰 교환에만 사용합니다.</p><p class="muted">팝업 없이 Google 인증 페이지로 이동합니다. 조사 서버 연결이 필요합니다.</p><div class="line"><button type="button" class="primary" onclick="gmConnect(event)">Google 계정 연결</button> ${btn('발신함 확인','gmail-scan',gm.busy?'disabled':'')} ${btn('연결 해제','gmail-disconnect')}</div><p class="muted" role="status">${esc(gm.message)}</p>${gm.pending.length?`<details open><summary>직접 확인할 지원 후보 (${gm.pending.length})</summary>${gm.pending.map(gmPendingMarkup).join('')}</details>`:''}<p class="muted">탭이 열려 있고 인증이 유효할 때 10분마다 확인합니다. 새로고침 또는 인증 만료 후에는 다시 연결해야 합니다. 채용 담당자 이메일은 공고 상세에서 직접 등록할 수 있습니다.</p></div>`;
 }
 function gmUpdate(message){gm.message=message;if(page==='applications'||page==='settings')render()}
 function gmailDataReady(){
@@ -163,13 +197,13 @@ async function gmScan(){
         let match=gmMatch(m,all(),rec);
         if(!gmBlocked(m.subject)&&(gmIntent(m.subject)||gmFormat(m.subject)||match||/인턴|신입|채용|이력서|resume|application/i.test(m.subject))){
           if(!m.bodyChecked){const full=await gmGet('messages/'+encodeURIComponent(m.id)+'?format=full&fields=payload',token);if(token!==gm.token)return;const b=gmExtract({...m,body:gmText(full.payload)},all());m.extracted=b;m.bodyChecked=true;}
-          const b=gmBodyMatch(m,all(),rec,m.extracted);if(b)match=b;
+          const b=gmPublicMatch(m,all(),rec,m.extracted)||gmBodyMatch(m,all(),rec,m.extracted);if(b)match=b;
         }
         if(!match)continue;
         const base={id:m.id,subject:m.subject,time:m.time,to:m.to};
         if(match.unmatched){pending.push({...base,company:match.company,role:match.role});continue}
         const targets=match.ambiguous?match.jobs:[match.job];
-        for(const j of targets){if(applied(state(j))){if(!match.ambiguous)gmSeen()[m.id]=true;continue}if(state(j)==='검토 제외'||effective(j)==='excluded')continue;
+        for(const j of targets){if(applied(state(j))){if(!match.ambiguous){gmSeen()[m.id]=true;const r=rec(j);if(match.publicNotice&&r.appliedVia==='gmail'&&r.appliedAt&&m.time<Date.parse(r.appliedAt))r.appliedAt=new Date(m.time).toISOString()}continue}if(state(j)==='검토 제외'||effective(j)==='excluded')continue;
           const p={...base,jobId:j.id,job:j,company:j.company,role:roleLabel(j)};
           if(!match.ambiguous&&match.auto){if(gmApply(j,p))marked++}else pending.push(p);
         }
