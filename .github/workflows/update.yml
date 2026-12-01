@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['docs/**','*.py','requirements*.txt','.github/workflows/update.yml']
+    paths: ['docs/**','tests/**','*.py','requirements*.txt','.github/workflows/update.yml']
 
 concurrency:
   group: career-lab-pages
