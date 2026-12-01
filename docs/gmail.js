@@ -40,10 +40,11 @@ function gmConnect(){
   if(!window.google?.accounts?.oauth2){toast('Google 인증 모듈을 불러오지 못했습니다. 새로고침 후 확인하세요.');return}
   localStorage.setItem('career-gmail-client-id',id);
   const client=google.accounts.oauth2.initTokenClient({client_id:id,scope:GMAIL_SCOPE,include_granted_scopes:false,callback:res=>{
-    if(res.error||!res.access_token||!google.accounts.oauth2.hasGrantedAllScopes(res,GMAIL_SCOPE)){gmUpdate('Gmail 메타데이터 접근이 승인되지 않았습니다.');return}
+    if(res.error){gmUpdate('Google 인증 오류: '+String(res.error));return}
+    if(!res.access_token||!google.accounts.oauth2.hasGrantedAllScopes(res,GMAIL_SCOPE)){gmUpdate('Gmail 메타데이터 접근이 승인되지 않았습니다. (scope_not_granted)');return}
     gm.token=res.access_token;gm.expiry=Date.now()+Number(res.expires_in||3600)*1000;gm.cache.clear();gm.pending=[];
     clearInterval(gm.timer);gm.timer=setInterval(()=>{if(!document.hidden&&gm.token)gmScan()},600000);gmScan();
-  },error_callback:()=>gmUpdate('Google 인증창이 닫혔거나 연결에 실패했습니다.')});
+  },error_callback:err=>gmUpdate('Google 인증창 오류: '+String(err?.type||'unknown'))});
   client.requestAccessToken({prompt:'select_account'});
 }
 async function gmGet(path,token){const res=await fetch('https://gmail.googleapis.com/gmail/v1/users/me/'+path,{headers:{Authorization:'Bearer '+token},cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!res.ok)throw new Error('Gmail HTTP '+res.status);return res.json()}
