@@ -1,10 +1,13 @@
 """Single-owner research backend. Run exactly one process/instance."""
-import os, json, sqlite3, threading, time, uuid, secrets, re, unicodedata
+import os, json, sqlite3, threading, time, uuid, secrets, re, unicodedata, hashlib, base64, logging
+from urllib.parse import urlencode
+import requests
 from contextlib import contextmanager, asynccontextmanager
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from fastapi import FastAPI, HTTPException, Header, Depends
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import RedirectResponse, JSONResponse
 from pydantic import BaseModel, Field, ConfigDict
 from research_engine import VERSION, utc, digest, search, prompt_stage, combined
 
@@ -126,6 +129,85 @@ def worker(repo,stop):
         try:perform(repo,row)
         except Exception as e:repo.fail(row['id'],str(e) if isinstance(e,RuntimeError) else '연결 또는 서버 오류. API 설정과 서버 로그를 확인하세요.')
 
+# Single-owner Gmail OAuth, online access only. Tokens are handed to the same browser once.
+GMAIL_SCOPE = 'https://www.googleapis.com/auth/gmail.metadata'
+GMAIL_REDIRECT = 'https://career-insight-lab.onrender.com/api/gmail/callback'
+GMAIL_RETURN = 'https://jeemyi.github.io/career-insight-lab/?gmail_return=1#settings'
+
+class GmailCallbackLogFilter(logging.Filter):
+    def filter(self, record):
+        return '/api/gmail/callback' not in record.getMessage()
+
+logging.getLogger('uvicorn.access').addFilter(GmailCallbackLogFilter())
+
+def install_gmail(app, auth):
+    pending = {}
+    lock = threading.Lock()
+    def clean():
+        now=time.monotonic()
+        for key in list(pending):
+            if pending[key]['until'] <= now: pending.pop(key,None)
+    def result(payload, status=200):
+        return JSONResponse(payload,status_code=status,headers={'Cache-Control':'no-store','Pragma':'no-cache','Referrer-Policy':'no-referrer'})
+    def back():
+        return RedirectResponse(GMAIL_RETURN,status_code=303,headers={'Cache-Control':'no-store','Referrer-Policy':'no-referrer'})
+    class Ticket(BaseModel):
+        state: str=Field(min_length=32,max_length=128)
+        proof: str=Field(min_length=32,max_length=128)
+    class Revoke(BaseModel):
+        token: str=Field(min_length=10,max_length=4096)
+    @app.post('/api/gmail/start',dependencies=[Depends(auth)])
+    def gmail_start():
+        cid=os.getenv('GMAIL_CLIENT_ID','').strip(); secret=os.getenv('GMAIL_CLIENT_SECRET','').strip()
+        if not cid.endswith('.apps.googleusercontent.com') or not secret:
+            raise HTTPException(503,'Render에 GMAIL_CLIENT_ID 및 GMAIL_CLIENT_SECRET 설정 필요')
+        state=secrets.token_urlsafe(32); proof=secrets.token_urlsafe(32); verifier=secrets.token_urlsafe(64)
+        challenge=base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).decode().rstrip('=')
+        with lock:
+            clean()
+            if len(pending)>=10: raise HTTPException(429,'인증 시도가 너무 많습니다. 잠시 후 다시 연결하세요.')
+            pending[state]={'proof':proof,'verifier':verifier,'until':time.monotonic()+900,'status':'waiting','cid':cid}
+        params={'client_id':cid,'redirect_uri':GMAIL_REDIRECT,'response_type':'code','scope':GMAIL_SCOPE,'state':state,'access_type':'online','prompt':'select_account','include_granted_scopes':'false','code_challenge':challenge,'code_challenge_method':'S256'}
+        return result({'url':'https://accounts.google.com/o/oauth2/v2/auth?'+urlencode(params),'state':state,'proof':proof})
+    @app.get('/api/gmail/callback')
+    def gmail_callback(state:str='',code:str='',error:str=''):
+        with lock:
+            clean(); item=pending.get(state)
+            if not item or item['status']!='waiting':return back()
+            item['status']='exchanging'
+        out={'error':'Google 인증 실패'}
+        if error:
+            out={'error':'Google 인증이 취소되었거나 권한이 거부되었습니다.'}
+        elif code and len(code)<=8192:
+            try:
+                r=requests.post('https://oauth2.googleapis.com/token',data={'client_id':item['cid'],'client_secret':os.getenv('GMAIL_CLIENT_SECRET','').strip(),'code':code,'grant_type':'authorization_code','redirect_uri':GMAIL_REDIRECT,'code_verifier':item['verifier']},timeout=25,allow_redirects=False)
+                d=r.json()
+                if r.ok and d.get('access_token') and GMAIL_SCOPE in d.get('scope','').split():
+                    out={'access_token':d['access_token'],'expires_in':min(3600,int(d.get('expires_in',3600)))}
+                elif r.ok:out={'error':'Gmail 메타데이터 권한이 승인되지 않았습니다.'}
+                else:out={'error':'Google 토큰 교환 실패 (HTTP '+str(r.status_code)+'). 클라이언트 보안 비밀번호와 리디렉션 URI를 확인하세요.'}
+            except Exception:out={'error':'Google 토큰 교환 연결 실패. 다시 연결하세요.'}
+        with lock:
+            if pending.get(state) is item:
+                item.update(status='done',out=out,until=time.monotonic()+180)
+                item.pop('verifier',None)
+        return back()
+    @app.post('/api/gmail/finish',dependencies=[Depends(auth)])
+    def gmail_finish(t:Ticket):
+        with lock:
+            clean(); item=pending.get(t.state)
+            if not item or not secrets.compare_digest(item['proof'],t.proof):raise HTTPException(400,'인증 세션이 만료되었거나 일치하지 않습니다. 다시 연결하세요.')
+            if item['status']!='done':raise HTTPException(409,'Google 인증이 완료되지 않았습니다.')
+            pending.pop(t.state,None); out=item['out']
+        if 'error' in out:return result({'detail':out['error']},400)
+        return result(out)
+    @app.post('/api/gmail/revoke',dependencies=[Depends(auth)])
+    def gmail_revoke(t:Revoke):
+        try:
+            r=requests.post('https://oauth2.googleapis.com/revoke',data={'token':t.token},timeout=15,allow_redirects=False)
+            return result({'revoked':r.ok})
+        except requests.RequestException:return result({'revoked':False})
+
 def create_app(repo=None,run_worker=True):
     @asynccontextmanager
     async def lifespan(app):
@@ -143,6 +225,7 @@ def create_app(repo=None,run_worker=True):
         token=os.getenv('CAREER_ACCESS_TOKEN','')
         if len(token)<32:raise HTTPException(503,'서버 접근 코드 설정 필요')
         if not secrets.compare_digest(authorization.encode(),('Bearer '+token).encode()):raise HTTPException(401,'접근 코드가 올바르지 않습니다.')
+    install_gmail(app, auth)
     @app.get('/health')
     def health():return {'ok':True,'version':VERSION}
     @app.get('/api/config',dependencies=[Depends(auth)])
