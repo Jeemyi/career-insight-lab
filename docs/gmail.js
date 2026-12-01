@@ -1,6 +1,6 @@
 'use strict';
-// Browser-only Gmail metadata access. No client secret, refresh token or server transfer.
-const GMAIL_SCOPE='https://www.googleapis.com/auth/gmail.metadata';
+// Browser-only Gmail candidate body analysis; no body or attachments sent to server.
+const GMAIL_SCOPE='https://www.googleapis.com/auth/gmail.readonly';
 let gm={token:'',expiry:0,busy:false,ready:false,message:'연결 전',pending:[],cache:new Map(),timer:null};
 const gmNorm=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 const gmCompany=s=>gmNorm(String(s||'').replace(/주식회사|㈜|\(주\)|유한회사/g,''));
@@ -48,11 +48,69 @@ function gmMatch(m,jobs,record){
   // Unknown employer/role: keep a review candidate, never guess the employer from an email alias.
   return explicit||formatted?{unmatched:true}:null;
 }
+// Read candidate message text locally. Never execute HTML or fetch attached parts.
+function gmText(payload){
+  const plain=[],html=[];
+  function visit(p){if(!p||p.filename||p.body?.attachmentId||p.headers?.some(h=>h.name.toLowerCase()==='content-disposition'&&/^attachment/i.test(h.value)))return;
+    if(p.mimeType==='message/rfc822')return;
+    if(/^text\/(plain|html)$/i.test(p.mimeType||'')&&p.body?.data){try{const raw=p.body.data.replace(/-/g,'+').replace(/_/g,'/');const bytes=Uint8Array.from(atob(raw),c=>c.charCodeAt(0));const type=p.headers?.find(h=>h.name.toLowerCase()==='content-type')?.value||'';const charset=type.match(/charset\s*=\s*["']?([\w-]+)/i)?.[1]||'utf-8';let text;try{text=new TextDecoder(charset).decode(bytes)}catch{text=new TextDecoder().decode(bytes)};(p.mimeType.toLowerCase()==='text/plain'?plain:html).push(text)}catch{}}
+    for(const x of p.parts||[])visit(x);
+  }visit(payload);
+  const clean=s=>s.replace(/<\s*(script|style|blockquote)\b[^>]*>[\s\S]*?<\s*\/\s*\1\s*>/gi,'').replace(/<(?:br\b[^>]*|\/(?:p|div|li|tr|h[1-6]))\s*>/gi,'\n').replace(/<[^>]*>/g,'').replace(/&(?:nbsp|#160|#xA0);/gi,' ').replace(/&amp;/gi,'&').replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/&quot;/gi,'"');
+  return (plain.length?plain.join('\n'):html.map(clean).join('\n')).split(/\n\s*(?:> |[- ]*Original Message|[- ]*Forwarded message|On .+wrote:)/i)[0].slice(0,12000);
+}
+function gmCleanCompany(s){return String(s||'').trim().replace(/^[\s,，:：.!！]+|[\s,，:：.!！]+$/g,'').replace(/^(?:안녕하십니까|안녕하세요|안녕하세요\s*[,，])\s*[,，.!！]?\s*/,'').replace(/(?:의|\s+귀중)$/,'').trim()}
+function gmValidCompany(s){return s.length>=3&&s.length<=55&&/^[\p{L}\p{N}()㈜&.· -]+$/u.test(s)&&!/(?:지원하|지원자|입사지원|채용공고|첨부|안녕|귀하|귀사|귀\s*사|당사|담당자|인사팀|채용팀|인턴|신입|감사|입니다|드립니다|합니다)/.test(s)}
+function gmCleanRole(s){return String(s||'').replace(/^\s*(?:\[?입사\s*지원\]?|\[?채용\s*지원\]?|지원\s*부문\s*[:：]|지원\s*직무\s*[:：])\s*[_\] :：-]*/,'').replace(/\s*채용\s*(?:공고)?\s*$/,'').replace(/\s*모집\s*$/,'').trim().replace(/^[\s\[【]+|[\s\]】]+$/g,'').trim()}
+function gmValidRole(s){return s.length>=2&&s.length<=65&&!/지원하|지원자|제출|첨부|안녕|감사|검토|이력서|자기소개서|입니다|드립니다|합니다|^채용$|^입사지원$/.test(s)&&/[\p{L}]/u.test(s)&&/(운용|리서치|투자|관리|마케팅|영업|지원|본부|팀|부문|인턴|신입|경력|회계|재무|사무|직원|업무|전략|분석|개발|intern|analyst|research)/i.test(s)}
+function gmRoleCore(s){return gmNorm(s).replace(/체험형|채용연계형|정규직|계약직|채용공고|채용|모집|공고|신입직원|신입|인턴사원|인턴|경력직|경력|지원자|부문|본부|직원|팀|internship|intern/g,'').replace(/위험관리/g,'리스크관리')}
+function gmRoleCompatible(a,b){const x=gmRoleCore(a),y=gmRoleCore(b);if(!x||!y)return false;return x===y||(x.endsWith('운용역')&&y.endsWith('운용역'))||(Math.min(x.length,y.length)>=3&&(x.includes(y)||y.includes(x)))}
+function gmExtract(m,jobs){
+  const body=String(m.body||'').normalize('NFKC');if(gmBlocked(m.subject)||!body)return null;
+  // Only explicit submission language; inquiries and forwarded material are excluded.
+  const submission=/(?:입사\s*지원서|지원\s*서류|지원서|이력서|자기소개서|입사지원\s*서류|서류).{0,35}(?:첨부|제출|송부|보내)|(?:첨부|제출|송부).{0,25}(?:지원서|이력서|서류)|(?:채용|인턴|신입|직무|부문|팀|본부).{0,25}(?:지원합니다|지원드립니다|지원하는|지원하고자)/i.test(body);
+  if(!submission)return null;
+  const names=[];const add=s=>{s=gmCleanCompany(s);if(gmValidCompany(s)&&!names.some(x=>gmSameCompany(x,s)))names.push(s)};
+  for(const line of body.split(/\r?\n/).slice(0,14)){
+    const hit=line.match(/^\s*(?:안녕하십니까|안녕하세요)?\s*[,，.!！]?\s*([^,，:：.!！\n]{3,55}?)\s+(?:채용\s*담당자|인사\s*담당자|채용\s*팀|인사\s*팀)\s*(?:님|귀하|께|앞)?[,.!！\s]*$/);if(hit)add(hit[1]);
+    const explicit=line.match(/^\s*(?:지원\s*회사|회사명|지원\s*기업)\s*[:：]\s*(.+)$/);if(explicit)add(explicit[1]);
+  }
+  // A known company's exact name in the opening application sentences is a secondary source.
+  const intro=body.split(/\r?\n/).slice(0,9).join(' ');
+  if(!names.length){for(const j of jobs){const name=String(j.company||'').replace(/주식회사|㈜|\(주\)/g,'').trim();if(name.length>=3&&intro.includes(name)&&new RegExp('(?:채용|지원|담당자)').test(intro))add(name)}}
+  if(names.length!==1)return null;
+  const company=names[0];let roles=[];
+  for(const line of body.split(/\r?\n/).slice(0,18)){
+    let s=line.trim().replace(/^(?:저는|이번|금번)\s+/,'');if(s.startsWith(company))s=s.slice(company.length).replace(/^\s*(?:의\s*)?/,'');
+    const h=s.match(/^(.{2,75}?)\s*(?:채용\s*)?(?:에|으로)\s*지원(?:하는|합니다|드립니다|하고자|하였습니다|하여)/);const e=s.match(/^(?:지원\s*직무|지원\s*부문)\s*[:：]\s*(.+)$/);
+    if(h||e){const r=gmCleanRole((h||e)[1]);if(gmValidRole(r)&&!roles.includes(r))roles.push(r)}
+  }
+  let subject=gmCleanRole(m.subject).split(/[_＿]/)[0].trim();if(subject.startsWith(company))subject=subject.slice(company.length).trim();subject=gmCleanRole(subject.replace(/\s*지원\s*$/,''));
+  const specific=roles.filter(r=>gmRoleCore(r).length>=2);const role=specific[0]||((gmValidRole(subject)&&gmRoleCore(subject).length>=2)?subject:roles[0]);
+  if(!role||!gmValidRole(role)||gmRoleCore(role).length<2||specific.some(r=>!gmRoleCompatible(r,role)))return {company,role:'',certain:false};
+  return {company,role,certain:true};
+}
+function gmBodyMatch(m,jobs,record,extracted=gmExtract(m,jobs)){if(!extracted)return null;const {company,role,certain}=extracted;if(!certain)return {unmatched:true,company,role};
+  const day=gmDay(m.time),entries=gmEntries(jobs),same=entries.filter(({j})=>gmSameCompany(j.company,company));
+  const fits=same.filter(({j,h})=>{const r=record(j)||{},start=j.posted||h?.posted||'',end=r.deadline||j.deadline||h?.deadline||'';const roles=[j.title,...(j.roles||[])];if(!roles.some(x=>gmRoleCompatible(x,role)))return false;
+    if(j.source==='Gmail 발신 지원 이력'){return r.appliedAt&&gmDay(Date.parse(r.appliedAt))===day}
+    if((start&&day<start)||(end&&day>end))return false;
+    const a=/인턴|intern/i.test(role+' '+m.subject),b=/인턴|intern/i.test(j.title),c=/신입|경력/.test(j.title);if(a&&!b&&c||!a&&/신입|경력/.test(role+' '+m.subject)&&b)return false;
+    const addresses=gmEmails(r.gmailRecruiter||j.recruit_email||h?.recruit_email||'');return !addresses.length||addresses.some(x=>m.to.includes(x));
+  });
+  if(fits.length>1)return {ambiguous:true,jobs:fits.map(x=>x.j)};
+  if(fits.length===1)return {job:fits[0].j,auto:true};
+  // An overlapping but incompatible vacancy must be reviewed, not silently merged.
+  const conflicts=same.filter(({j,h})=>{if(j.source==='Gmail 발신 지원 이력')return false;const r=record(j)||{},start=j.posted||h?.posted||'',end=r.deadline||j.deadline||h?.deadline||'';return !(start&&day<start||end&&day>end)&&[j.title,...(j.roles||[])].some(x=>gmRoleCompatible(x,role))});
+  if(conflicts.length)return {unmatched:true,company,role};
+  return {job:{id:'gmail-body-'+m.id,company,title:role,roles:[role],posted:'',deadline:null,status:'eligible',archived:true,source:'Gmail 발신 지원 이력',reason:'발신 지원 메일에서 회사와 직무 확인 (공개 공고 원문 미확인)',evidence:[]},auto:true};
+}
+
 function gmPendingMarkup(p,i){
   return `<div class="listitem"><strong>${esc(p.company||'공고 미매칭')} · ${esc(p.role||'회사·직무 확인 필요')}</strong><br><small>${esc(p.subject)} · ${esc(gmDay(p.time))} · ${esc((p.to||[]).join(', '))}</small><div class="line">${p.jobId?btn('지원완료','gmail-accept',`data-value="${i}"`):btn('기존 공고 연결 / 직접 등록','gmail-register',`data-value="${i}"`)} ${btn('무시','gmail-ignore',`data-value="${i}"`)}</div></div>`;
 }
 function gmailPanel(){
-  return `<div class="section"><h2>Gmail 발신함 연동</h2><p class="muted">최근 발신 메일 최대 100건(90일 이내)의 제목·수신자·발송일만 이 브라우저에서 대조합니다. 본문·첨부파일은 읽지 않고 OpenAI, Render, GitHub에 메일 정보를 보내지 않습니다. Render는 Google 인증 코드와 일회용 토큰 교환에만 사용합니다. 수집 전 발송한 지원 메일도 대조하고, 미매칭 메일은 직접 확인 목록에 남깁니다.</p><p class="muted">팝업 없이 Google 인증 페이지로 이동합니다. 조사 서버 연결이 필요합니다.</p><div class="line"><button type="button" class="primary" onclick="gmConnect(event)">Google 계정 연결</button> ${btn('발신함 확인','gmail-scan',gm.busy?'disabled':'')} ${btn('연결 해제','gmail-disconnect')}</div><p class="muted" role="status">${esc(gm.message)}</p>${gm.pending.length?`<details open><summary>직접 확인할 지원 후보 (${gm.pending.length})</summary>${gm.pending.map(gmPendingMarkup).join('')}</details>`:''}<p class="muted">탭이 열려 있고 인증이 유효할 때 10분마다 확인합니다. 새로고침 또는 인증 만료 후에는 다시 연결해야 합니다. 채용 담당자 이메일은 공고 상세에서 직접 등록할 수 있습니다.</p></div>`;
+  return `<div class="section"><h2>Gmail 발신함 연동</h2><p class="muted">최근 발신 메일 최대 100건(90일 이내)의 제목·수신자·발송일을 확인하고 지원 후보의 본문에서 회사·직무를 추출합니다. 읽기 전용 권한이며 첨부파일을 별도로 조회하지 않습니다. 본문은 저장하거나 OpenAI, Render, GitHub에 전송하지 않습니다. 회사·직무가 명확하면 기존 공고 연결 또는 과거 지원 이력 자동 등록, 애매하면 직접 확인합니다. Render는 인증 코드와 일회용 토큰 교환에만 사용합니다.</p><p class="muted">팝업 없이 Google 인증 페이지로 이동합니다. 조사 서버 연결이 필요합니다.</p><div class="line"><button type="button" class="primary" onclick="gmConnect(event)">Google 계정 연결</button> ${btn('발신함 확인','gmail-scan',gm.busy?'disabled':'')} ${btn('연결 해제','gmail-disconnect')}</div><p class="muted" role="status">${esc(gm.message)}</p>${gm.pending.length?`<details open><summary>직접 확인할 지원 후보 (${gm.pending.length})</summary>${gm.pending.map(gmPendingMarkup).join('')}</details>`:''}<p class="muted">탭이 열려 있고 인증이 유효할 때 10분마다 확인합니다. 새로고침 또는 인증 만료 후에는 다시 연결해야 합니다. 채용 담당자 이메일은 공고 상세에서 직접 등록할 수 있습니다.</p></div>`;
 }
 function gmUpdate(message){gm.message=message;if(page==='applications'||page==='settings')render()}
 function gmailDataReady(){
@@ -102,26 +160,31 @@ async function gmScan(){
       const batch=await Promise.all(ids.slice(i,i+5).map(async id=>{if(gm.cache.has(id))return gm.cache.get(id);const m=await gmGet('messages/'+encodeURIComponent(id)+'?'+query,token);const h=n=>m.payload?.headers?.find(x=>x.name.toLowerCase()===n)?.value||'';let x={id:m.id,time:Number(m.internalDate),subject:h('subject'),to:gmEmails(h('to')),sent:(m.labelIds||[]).includes('SENT')};gm.cache.set(id,x);return x}));
       if(token!==gm.token)return;
       for(const m of batch){if(!m.sent||!Number.isFinite(m.time)||m.time<cutoff||m.time>Date.now()+60000)continue;scanned++;if(gmSeen()[m.id])continue;
-        const match=gmMatch(m,all(),rec);if(!match)continue;
+        let match=gmMatch(m,all(),rec);
+        if(!gmBlocked(m.subject)&&(gmIntent(m.subject)||gmFormat(m.subject)||match||/인턴|신입|채용|이력서|resume|application/i.test(m.subject))){
+          if(!m.bodyChecked){const full=await gmGet('messages/'+encodeURIComponent(m.id)+'?format=full&fields=payload',token);if(token!==gm.token)return;const b=gmExtract({...m,body:gmText(full.payload)},all());m.extracted=b;m.bodyChecked=true;}
+          const b=gmBodyMatch(m,all(),rec,m.extracted);if(b)match=b;
+        }
+        if(!match)continue;
         const base={id:m.id,subject:m.subject,time:m.time,to:m.to};
-        if(match.unmatched){pending.push(base);continue}
+        if(match.unmatched){pending.push({...base,company:match.company,role:match.role});continue}
         const targets=match.ambiguous?match.jobs:[match.job];
-        for(const j of targets){if(applied(state(j))||state(j)==='검토 제외'||effective(j)==='excluded')continue;
+        for(const j of targets){if(applied(state(j))){if(!match.ambiguous)gmSeen()[m.id]=true;continue}if(state(j)==='검토 제외'||effective(j)==='excluded')continue;
           const p={...base,jobId:j.id,job:j,company:j.company,role:roleLabel(j)};
           if(!match.ambiguous&&match.auto){if(gmApply(j,p))marked++}else pending.push(p);
         }
       }
     }
     gm.pending=pending;save();gmUpdate(`최근 발신 ${scanned}건 확인 · 자동 지원완료 ${marked}건 · 직접 확인 ${pending.length}건${list.nextPageToken?' · 최대 100건 범위':''}`);
-  }catch(e){save();if(token!==gm.token)return;if(e.message.includes('401')){gm.token='';clearInterval(gm.timer)}gmUpdate('Gmail 확인 실패: '+e.message+' · 연결 및 Gmail API 사용 설정 확인');}
+  }catch(e){save();if(token!==gm.token)return;if(e.message.includes('401')){gm.token='';clearInterval(gm.timer)}gmUpdate('Gmail 확인 실패: '+e.message+(e.message.includes('403')?' · Google 읽기 전용 권한 승인 및 서버 업데이트 확인':' · 연결 및 Gmail API 사용 설정 확인'));}
   finally{gm.busy=false;if(page==='applications'||page==='settings')render()}
 }
 async function gmDisconnect(){const t=gm.token;gm.token='';gm.expiry=0;clearInterval(gm.timer);gm.cache.clear();gm.pending=[];sessionStorage.removeItem(GM_PENDING);if(t){try{const x=await api('/api/gmail/revoke',{method:'POST',body:JSON.stringify({token:t})});if(!x.revoked)throw Error()}catch{gmUpdate('브라우저 연결 해제됨 · Google 계정 설정에서 앱 접근을 취소할 수 있습니다.');return}}gmUpdate('연결 해제됨 · 기존 지원 기록 유지')}
 function gmRegister(p){
-  const company=prompt('지원한 회사명');if(!company?.trim())return false;
+  const company=prompt('지원한 회사명',p.company||'');if(!company?.trim())return false;
   const hits=all().filter(j=>gmSameCompany(j.company,company.trim()));
   if(hits.length){const answer=prompt('기존 공고를 연결하려면 번호를 입력하세요. 새 지원 기록은 0을 입력하세요.\n'+hits.map((j,i)=>`${i+1}. ${j.title} · ${roleLabel(j)} · ${j.posted||'등록일 미확인'}`).join('\n'),'1');if(answer===null)return false;const n=Number(answer);if(!Number.isInteger(n)||n<0||n>hits.length)return false;if(n){const j=hits[n-1];return gmApply(j,p)||applied(state(j))}}
-  const role=prompt('지원 직무 또는 공고 제목');if(!role?.trim())return false;
+  const role=prompt('지원 직무 또는 공고 제목',p.role||'');if(!role?.trim())return false;
   const j={id:'gmail-manual-'+(crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2)),company:company.trim(),title:role.trim(),roles:[role.trim()],posted:'',deadline:null,status:'eligible',archived:true,source:'Gmail 지원 이력 직접 확인',reason:'발신 메일을 확인하여 직접 등록한 지원 이력',evidence:[]};
   return gmApply(j,p);
 }
