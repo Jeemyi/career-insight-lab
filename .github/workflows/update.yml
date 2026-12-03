@@ -1,14 +1,6 @@
-name: Career Lab 수집 및 배포 (웹 검색)
+name: Career Lab 파일 변경 테스트 및 배포
 
 on:
-  schedule:
-    - cron: '0 0 * * *'
-  workflow_dispatch:
-    inputs:
-      official_links:
-        description: "Optional public external job URLs (space separated; no Telegram or private links)"
-        required: false
-        type: string
   push:
     branches: [main]
     paths: ['docs/**','tests/**','*.py','requirements*.txt','.github/workflows/update.yml']
@@ -24,8 +16,6 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    outputs:
-      scan_outcome: ${{ steps.scan.outcome }}
     permissions:
       contents: write
       pages: read
@@ -36,14 +26,6 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt -r requirements-server.txt -r requirements-test.txt
       - run: python -m unittest discover -s tests
-      - name: 수집
-        id: scan
-        if: ${{ github.event_name != 'push' }}
-        continue-on-error: true
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          CAREER_OFFICIAL_LINKS: ${{ inputs.official_links }}
-        run: python search_collect.py
       - name: 기존 중복 정리 (API 미사용)
         run: python search_collect.py --deduplicate-only
       - name: 수집 결과 및 진단 저장
@@ -71,6 +53,3 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
-      - name: 수집 실패 표시 (기존 데이터 배포 후)
-        if: ${{ needs.collect.outputs.scan_outcome == 'failure' }}
-        run: exit 1
