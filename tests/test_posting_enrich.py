@@ -1,7 +1,7 @@
 import unittest
 from datetime import date
 from unittest.mock import patch
-from posting_enrich import targets_for,apply_results,enrich
+from posting_enrich import targets_for,apply_results,enrich,company_batches,prompt_for
 from search_collect import individual_detail
 
 TODAY=date(2026,12,4); NOW='2026-12-04T09:30:00+09:00'
@@ -40,6 +40,16 @@ class EnrichmentTests(unittest.TestCase):
             data['detail_health']=info
             self.assertEqual(enrich(data,TODAY,NOW),info)
             self.assertEqual(call.call_count,1)
+    def test_company_batches(self):
+        jobs=[dict(BASE,id=str(i),company='회사'+str(i)) for i in range(10)]
+        batches=company_batches(jobs)
+        self.assertEqual(len(batches),2)
+        self.assertEqual(sum(map(len,batches)),6)
+        self.assertIn('테스트 채용',prompt_for(TODAY,[BASE]))
+    def test_link_without_body(self):
+        j=dict(BASE)
+        self.assertEqual(apply_results([j],[j],{'jobs':[dict(ROW,detail_read=False)]},{SRC},TODAY,NOW)['new_detail_links'],1)
+        self.assertNotIn('posting_details',j)
     def test_expired(self):
         self.assertFalse(targets_for([dict(BASE,deadline='2026-12-03')],TODAY))
     def test_completed(self):
