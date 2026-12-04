@@ -66,11 +66,13 @@ def build_prompt(today, links=()):
 {{"jobs":[{{"company":"","title":"","role":"","listed_date":"","deadline":"","deadline_kind":"unknown","eligibility":"unclear","evidence":"","source_url":"","official_url":"","official_read":false,"restrictions":"","restrictions_unknown":true,"student_only":false,"attachment_note":"","detail_source":"","detail_read":false,"duties":"","qualifications":"","preferred":"","conditions":"","process":"","apply_url":"","files":[{{"name":"","url":""}}],"early_close":false}}],"limitations":""}}'''
 
 def request(today):
+    links=seed_links(os.environ.get('CAREER_OFFICIAL_LINKS',''))
+    return search_request(build_prompt(today,links),8,11000)
+
+def search_request(prompt,tool_limit,output_limit):
     key=os.environ.get('OPENAI_API_KEY')
     if not key: raise ValueError('OPENAI_API_KEY Secret missing')
-    links=seed_links(os.environ.get('CAREER_OFFICIAL_LINKS',''))
-    prompt=build_prompt(today,links)
-    payload={'model':MODEL,'reasoning':{'effort':'medium'},'tools':[{'type':'web_search'}],'tool_choice':'required','max_tool_calls':8,'max_output_tokens':11000,'include':['web_search_call.action.sources'],'input':prompt,'store':False}
+    payload={'model':MODEL,'reasoning':{'effort':'medium'},'tools':[{'type':'web_search'}],'tool_choice':'required','max_tool_calls':tool_limit,'max_output_tokens':output_limit,'include':['web_search_call.action.sources'],'input':prompt,'store':False}
     req=urllib.request.Request('https://api.openai.com/v1/responses',data=json.dumps(payload).encode(),headers={'Authorization':'Bearer '+key,'Content-Type':'application/json'})
     try:
         with urllib.request.urlopen(req,timeout=600) as r: result=json.load(r)
@@ -104,6 +106,16 @@ def concrete(u):
     if re.search(r'/(?:jobs|calendar|list\.do|recruit|recruitment)$',path) or '/jobs/company/' in path: return False
     return bool(path)
 
+def individual_detail(raw):
+    u=url(raw)
+    if not u: return False
+    x=urlsplit(u); q={k.lower():v for k,v in parse_qsl(x.query) if v}
+    if q.get('mode','').lower()=='download' or 'attachno' in q: return False
+    if re.search(r'\.(?:pdf|docx?|hwp|hwpx|xlsx?|zip)$',x.path,re.I): return False
+    if posting_link(u): return True
+    if any(k in q for k in ('recruitid','rec_idx','wantedauthno')): return True
+    return bool(re.search(r'/(?:GI_Read|archives|job-offers|opp)/[^/]+',x.path,re.I))
+
 DETAIL_FIELDS=('duties','qualifications','preferred','conditions','process')
 
 def cited_public_link(value,sources):
@@ -118,7 +130,7 @@ def cited_public_link(value,sources):
 
 def add_details(j,row,sources,now):
     source=cited_public_link(row.get('detail_source'),sources)
-    if source and concrete(source) and row.get('detail_read') is True:
+    if source and individual_detail(source) and row.get('detail_read') is True:
         fields={k:text(row.get(k),120) for k in DETAIL_FIELDS}
         fields={k:v for k,v in fields.items() if v}
         if fields:
@@ -143,6 +155,8 @@ def preserve_details(j,a,b):
         j['posting_details']=max(candidates,key=lambda x:(sum(bool(x.get(k)) for k in DETAIL_FIELDS),x.get('checked_at','')))
     j['apply_url']=b.get('apply_url') or a.get('apply_url') or None
     if b.get('detail_url') or a.get('detail_url'): j['detail_url']=b.get('detail_url') or a.get('detail_url')
+    attempted=max(a.get('detail_attempted_at') or '',b.get('detail_attempted_at') or '')
+    if attempted: j['detail_attempted_at']=attempted
     j['attachments']=unique(a.get('attachments',[])+b.get('attachments',[]))
 
 def job_signature(j):

@@ -40,6 +40,11 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           CAREER_OFFICIAL_LINKS: ${{ inputs.official_links }}
         run: python search_collect.py
+      - name: 상세 공고 보완 검색 (하루 최대 1회)
+        continue-on-error: true
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python posting_enrich.py
       - name: 기존 중복 정리 (API 미사용)
         run: python search_collect.py --deduplicate-only
       - name: 수집 결과 및 진단 저장
