@@ -1,0 +1,16 @@
+name: Career Lab 예약 이벤트 진단 (API 미사용)
+
+on:
+  schedule:
+    - cron: '23 0 * * *'
+    - cron: '43 1 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: date -u

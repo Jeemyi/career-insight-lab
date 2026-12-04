@@ -2,7 +2,8 @@ name: Career Lab 자동·수동 수집 및 배포
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '17 0 * * *'
+    - cron: '37 1 * * *'
   workflow_dispatch:
     inputs:
       official_links:
@@ -23,31 +24,59 @@ jobs:
     timeout-minutes: 45
     outputs:
       scan_outcome: ${{ steps.scan.outcome }}
+      skipped: ${{ steps.guard.outputs.skip }}
     permissions:
       contents: write
       pages: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -r requirements.txt -r requirements-server.txt -r requirements-test.txt
-      - run: python -m unittest discover -s tests
+      - name: 예약 수집 중복 방지
+        id: guard
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          import os, json
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          from pathlib import Path
+          today = datetime.now(ZoneInfo('Asia/Seoul')).date().isoformat()
+          path = Path('docs/jobs.json')
+          data = json.loads(path.read_text(encoding='utf8')) if path.exists() else {}
+          last = (data.get('health') or {}).get('last_discovery') or ''
+          skip = os.environ['EVENT_NAME'] == 'schedule' and last[:10] == today
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('skip=' + str(skip).lower() + '\n')
+          print('Skip duplicate scheduled collection:', skip)
+          PY
+      - if: steps.guard.outputs.skip != 'true'
+        run: pip install -r requirements.txt -r requirements-server.txt -r requirements-test.txt
+      - if: steps.guard.outputs.skip != 'true'
+        run: python -m unittest discover -s tests
       - name: 수집
         id: scan
+        if: steps.guard.outputs.skip != 'true'
         continue-on-error: true
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           CAREER_OFFICIAL_LINKS: ${{ inputs.official_links }}
         run: python search_collect.py
       - name: 상세 공고 보완 검색 (하루 최대 1회)
+        if: steps.guard.outputs.skip != 'true'
         continue-on-error: true
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: python posting_enrich.py
       - name: 기존 중복 정리 (API 미사용)
+        if: steps.guard.outputs.skip != 'true'
         run: python search_collect.py --deduplicate-only
       - name: 수집 결과 및 진단 저장
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -57,11 +86,14 @@ jobs:
             git push
           fi
       - uses: actions/configure-pages@v5
+        if: steps.guard.outputs.skip != 'true'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.guard.outputs.skip != 'true'
         with:
           path: docs
   deploy:
     needs: collect
+    if: needs.collect.outputs.skipped != 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write
