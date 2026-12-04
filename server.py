@@ -10,6 +10,13 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import RedirectResponse, JSONResponse
 from pydantic import BaseModel, Field, ConfigDict
 from research_engine import VERSION, utc, digest, search, prompt_stage, combined
+from posting_reader import read_posting, PostingError
+
+class PostingReadInput(BaseModel):
+    model_config=ConfigDict(extra='forbid')
+    url:str=Field(min_length=1,max_length=1600)
+    title:str=Field(min_length=1,max_length=350)
+    company:str=Field(min_length=1,max_length=160)
 
 class JobInput(BaseModel):
     model_config=ConfigDict(extra='forbid')
@@ -369,6 +376,10 @@ def create_app(repo=None,run_worker=True):
     install_gmail(app, auth)
     @app.get('/health')
     def health():return {'ok':True,'version':VERSION}
+    @app.post('/api/posting/read',dependencies=[Depends(auth)])
+    def posting_read(p:PostingReadInput):
+        try:return read_posting(p.url,p.title,p.company)
+        except PostingError as exc:raise HTTPException(422,str(exc)) from None
     @app.get('/api/config',dependencies=[Depends(auth)])
     def config():return {'ready':bool(os.getenv('OPENAI_API_KEY') and os.getenv('OPENAI_MODEL')) and (app.state.repo.durable or not app.state.require_durable),'durable':app.state.repo.durable,'storage':'supabase' if app.state.repo.durable else 'local','model':os.getenv('OPENAI_MODEL',''),'daily_limit':int(os.getenv('RESEARCH_DAILY_LIMIT','5'))}
     @app.get('/api/personal',dependencies=[Depends(auth)])

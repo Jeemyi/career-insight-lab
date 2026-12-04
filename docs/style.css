@@ -138,3 +138,5 @@
 
 /* Foldable posting details; text-only, no embedded remote content. */
 .posting-fold>summary{cursor:pointer;font-weight:600;padding:7px 0}.posting-fold>summary small{font-weight:400;margin-left:6px}.posting-fields{margin:8px 0;display:grid;gap:4px}.posting-fields dt{font-size:13px;font-weight:600;margin-top:7px}.posting-fields dd{margin:0 0 3px;line-height:1.65;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}.posting-original{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.65;max-height:420px;overflow:auto}.posting-fold .listitem{overflow-wrap:anywhere}@media(max-width:900px){.posting-fold>summary{min-height:38px;padding:9px 0}.posting-fields dd{font-size:13px;word-break:keep-all}.posting-original{max-height:360px}}
+
+.posting-fold .line{margin:6px 0;gap:6px}.posting-fold .line button{font-size:12px}.posting-original{padding:10px;border:1px solid var(--line);border-radius:6px;background:#f9fbfc;max-height:560px;line-height:1.75;user-select:text}.posting-fold .muted{overflow-wrap:anywhere}
