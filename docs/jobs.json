@@ -1,6 +1,581 @@
 {
   "jobs": [
     {
+      "id": "search-fe22a405572c46f7c1231f00",
+      "company": "리딩자산운용",
+      "title": "[리딩자산운용] 체험형 인턴 채용(3개월)",
+      "roles": [],
+      "url": "https://financial-junction.com/jobs",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://financial-junction.com/jobs",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": "2026-12-13",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "파이낸셜 정션에서 서울 근무 체험형 인턴과 마감일 확인. 개별 공고 본문 미열람."
+        },
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "검색된 마감일: 2026-12-13 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "리딩자산운용",
+        "https://financial-junction.com/jobs",
+        "리딩자산운용체험형인턴채용3개월",
+        "2026-12-13"
+      ],
+      "signature": "948dc9f0291f181dcc82dfc939d19bc2bf92d875364f759ae0f58285d94d24b9"
+    },
+    {
+      "id": "search-f0167b3e0fb8b22329e5849c",
+      "company": "IBK자산운용",
+      "title": "[IBK자산운용(주)] 마케팅본부 신입/경력직 채용공고",
+      "roles": [
+        "마케팅본부"
+      ],
+      "url": "https://financial-junction.com/jobs",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://financial-junction.com/jobs",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": "2026-12-18",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "파이낸셜 정션의 12월 마감 공고에 신입·경력 병행 표기. 동일 제목의 9월 원문은 별도 공고로 제외."
+        },
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "별도 조건: 12월 개별 원문 미열람. 목록의 1년 이상 경력 표기가 어느 지원자에게 적용되는지 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "검색된 마감일: 2026-12-18 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "ibk자산운용",
+        "https://financial-junction.com/jobs",
+        "마케팅본부",
+        "2026-12-18"
+      ],
+      "signature": "6496bc64257bd7a299db32626d03d680672dc2125d1bee4e142327caecac4102"
+    },
+    {
+      "id": "search-ab6ccdf9c3e6ce43fd104526",
+      "company": "MUFG",
+      "title": "Global Corporate Banking - Intern",
+      "roles": [
+        "Global Corporate Banking - Intern"
+      ],
+      "url": "https://hiring.makerio.net/companies-hiring/interns/south-korea/",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://hiring.makerio.net/companies-hiring/interns/south-korea/",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": null,
+      "deadline_type": "unknown",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://hiring.makerio.net/companies-hiring/interns/south-korea/",
+          "text": "공개 채용 색인에 서울지점 인턴으로 표시. 공식 Workday 본문이 열리지 않았고 발견 출처별 날짜가 다르다."
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "mufg",
+        "https://hiring.makerio.net/companies-hiring/interns/south-korea/",
+        "globalcorporatebankingintern",
+        ""
+      ],
+      "signature": "3178110a3aa4bbde8a1ffd148241e31a5a71f71665179e03500eeecae4ad438f"
+    },
+    {
+      "id": "search-87f9a4f63e3aabefb634c116",
+      "company": "MUFG",
+      "title": "FX Trader Intern",
+      "roles": [
+        "FX Trader Intern"
+      ],
+      "url": "https://hiring.makerio.net/companies-hiring/interns/south-korea/",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://hiring.makerio.net/companies-hiring/interns/south-korea/",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": null,
+      "deadline_type": "unknown",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://hiring.makerio.net/companies-hiring/interns/south-korea/",
+          "text": "공개 채용 색인에 서울지점 인턴으로 표시. 공식 Workday 본문이 열리지 않았고 발견 출처별 날짜가 다르다."
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "mufg",
+        "https://hiring.makerio.net/companies-hiring/interns/south-korea/",
+        "fxtraderintern",
+        ""
+      ],
+      "signature": "900544fd9b080c352fe95ec7ea86249c7d8ef27751e277773f77df72b5327961"
+    },
+    {
+      "id": "search-724f2cbf9c9e2694af829aa6",
+      "company": "Deutsche Bank",
+      "title": "2027 Deutsche Bank Graduate Programme - Corporate Bank - Korea",
+      "roles": [
+        "Corporate Bank"
+      ],
+      "url": "https://db.recsolu.com/jobs/OscyeVO5bt11ou7uXNxFzg?locale=en",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://db.recsolu.com/jobs/OscyeVO5bt11ou7uXNxFzg?locale=en",
+      "official_url": "https://db.recsolu.com/jobs/OscyeVO5bt11ou7uXNxFzg?locale=en",
+      "verification": "search_official_candidate",
+      "posted": "",
+      "deadline": null,
+      "deadline_type": "unknown",
+      "status": "review",
+      "reason": "추가 확인 필요 · 마감 또는 별도 자격 검토",
+      "evidence": [
+        {
+          "source": "https://db.recsolu.com/jobs/OscyeVO5bt11ou7uXNxFzg?locale=en",
+          "text": "Deutsche Bank 공식 채용 플랫폼에 서울 Graduate Programme 원문이 공개되어 있다. 마감일·현재 접수 상태는 미확인."
+        },
+        {
+          "source": "https://db.recsolu.com/jobs/OscyeVO5bt11ou7uXNxFzg?locale=en",
+          "text": "별도 조건: 2026년 1월~2027년 7월 졸업자 또는 졸업예정자."
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "deutschebank",
+        "https://db.recsolu.com/jobs/OscyeVO5bt11ou7uXNxFzg?locale=en",
+        "corporatebank",
+        ""
+      ],
+      "signature": "048a67cb2acc2663f7cd6b452906e919d6ad14a6fb18e7d2f96e150d2a41ef04"
+    },
+    {
+      "id": "search-6f3d86a9f40e11e4c4f57027",
+      "company": "타임폴리오자산운용",
+      "title": "[타임폴리오자산운용] 오퍼레이션본부 단기계약직 채용공고 (~12/20)",
+      "roles": [
+        "오퍼레이션본부"
+      ],
+      "url": "https://jlab.incruit.com/jobs/2612070000733",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://jlab.incruit.com/jobs/2612070000733",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "2026-12-07",
+      "deadline": "2026-12-20",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://jlab.incruit.com/jobs/2612070000733",
+          "text": "상세 공고에 신입·경력 병행 명시. 서울 여의도 근무, 육아휴직 대체 계약직 약 15개월."
+        },
+        {
+          "source": "https://jlab.incruit.com/jobs/2612070000733",
+          "text": "별도 조건: 4년제 대학 졸업 또는 근무에 지장 없는 졸업예정자. 해외여행·금융거래 결격 및 금융업 취업 제한 없어야 함."
+        },
+        {
+          "source": "https://jlab.incruit.com/jobs/2612070000733",
+          "text": "검색된 마감일: 2026-12-20 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "타임폴리오자산운용",
+        "https://jlab.incruit.com/jobs/2612070000733",
+        "오퍼레이션본부",
+        ""
+      ],
+      "signature": "506281c9fa1a91fd79bc13a7f3be6b088f471df26499a526ce4826573ff4bc8b"
+    },
+    {
+      "id": "search-5b007f05a9992c25566ef6d5",
+      "company": "리딩투자증권",
+      "title": "[리딩투자증권] IT 개발팀 채용 (신입, 경력) (~12/7)",
+      "roles": [
+        "IT 개발팀"
+      ],
+      "url": "https://financial-junction.com/jobs",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://financial-junction.com/jobs",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": "2026-12-07",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "파이낸셜 정션에 신입·경력 병행 및 12월 7일 마감으로 표기. 개별 공고 본문과 마감 시각 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "검색된 마감일: 2026-12-07 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "리딩투자증권",
+        "https://financial-junction.com/jobs",
+        "it개발팀",
+        "2026-12-07"
+      ],
+      "signature": "48373aadc815092377459b641a92f417af36128f0d30245c96357f1852fd508d",
+      "detail_attempted_at": "2026-12-07T17:19:00+09:00",
+      "posting_details": {
+        "source": "https://zighang.com/recruitment/95100a82-14de-4d77-b6e2-ecbb8dabd26f",
+        "checked_at": "2026-12-07T17:19:00+09:00",
+        "duties": "사내 구축형 AI 에이전트 개발·유지보수, 웹 기반 금융 업무 시스템 개발·운영 지원.",
+        "qualifications": "신입·경력, 4년제 정규대학 졸업 이상. 해외여행·채용 결격사유가 없어야 하며 남성은 병역필 또는 면제.",
+        "preferred": "생성형 AI·자동화, 금융 시스템, 시스템 연동, 요구사항 분석, 업무 전산화, 컨테이너·RDBMS 경험 및 장애인·국가보훈대상자 우대.",
+        "conditions": "서울 영등포구 여의도 본사 근무. 연봉계약직, 급여는 회사 내규에 따르며 협의 가능.",
+        "process": "자사 양식을 작성해 이메일 제출. 서류→실무진 면접→임원 면접→신체검사→채용."
+      },
+      "detail_url": "https://zighang.com/recruitment/95100a82-14de-4d77-b6e2-ecbb8dabd26f"
+    },
+    {
+      "id": "search-5817fb547b52f1bd62f2c227",
+      "company": "Alcentra",
+      "title": "Intern",
+      "roles": [
+        "Intern"
+      ],
+      "url": "https://offcycle.net/internships/city/seoul/",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://offcycle.net/internships/city/seoul/",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": null,
+      "deadline_type": "unknown",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://offcycle.net/internships/city/seoul/",
+          "text": "12월 6일 공개 채용 색인에서 서울 인턴으로 발견. Franklin Templeton 채용 플랫폼의 상세 본문은 열리지 않았다."
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "alcentra",
+        "https://offcycle.net/internships/city/seoul/",
+        "intern",
+        ""
+      ],
+      "signature": "54afd29a2f0237d06af860d143a9136554a6e3921746de424075a73db3cb55a4"
+    },
+    {
+      "id": "search-552c175f32895f57bc23edd9",
+      "company": "우리자산신탁",
+      "title": "채용연계형 인턴 모집 (12/4~12/13)",
+      "roles": [
+        "채용연계형 인턴"
+      ],
+      "url": "https://financial-junction.com/jobs/calendar",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://financial-junction.com/jobs/calendar",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": "2026-12-13",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "금융투자협회 게시를 인용한 채용 달력에서 채용연계형 인턴 접수 중으로 표시. 개별 모집부문 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "검색된 마감일: 2026-12-13 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "우리자산신탁",
+        "https://financial-junction.com/jobs/calendar",
+        "채용연계형인턴",
+        "2026-12-13"
+      ],
+      "signature": "51ee21a9130609615f0bdbed16c65038defd6589d765d5f56293d73b8411e49b"
+    },
+    {
+      "id": "search-472edeaf951051569c052c3c",
+      "company": "에셋플러스자산운용",
+      "title": "[에셋플러스자산운용] 2026년도 하반기 운용지원 직무 직원 수시채용 (경력 우대 / 신입 가능)",
+      "roles": [
+        "운용지원"
+      ],
+      "url": "https://financial-junction.com/jobs",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://financial-junction.com/jobs",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": "2026-12-07",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "파이낸셜 정션 목록 제목에 경력 우대·신입 가능 명시. 12월 7일 마감 표기, 본문 및 마감 시각 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "검색된 마감일: 2026-12-07 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "에셋플러스자산운용",
+        "https://financial-junction.com/jobs",
+        "운용지원",
+        "2026-12-07"
+      ],
+      "signature": "ec522e2ab1f2633a698d1252ca3f15e1d725a6cd8fe643252acaa279069556be",
+      "detail_attempted_at": "2026-12-07T17:19:00+09:00"
+    },
+    {
+      "id": "search-30d27fc84ddb9e7b0a2c1abd",
+      "company": "Goldman Sachs",
+      "title": "2027 | APEJ | Seoul | Investment Banking | Off-Cycle Internship",
+      "roles": [
+        "Investment Banking"
+      ],
+      "url": "https://offcycle.net/internships/city/seoul/",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://offcycle.net/internships/city/seoul/",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": null,
+      "deadline_type": "unknown",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://offcycle.net/internships/city/seoul/",
+          "text": "12월 6일 공개 채용 색인에서 서울 Investment Banking 인턴으로 발견. 공식 상세 본문은 열리지 않았다."
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "goldmansachs",
+        "https://offcycle.net/internships/city/seoul/",
+        "investmentbanking",
+        ""
+      ],
+      "signature": "d8c0b15f72175bc22eabb244bf3471f7aac8086ba9b28493100a40afadb79ab0"
+    },
+    {
+      "id": "search-288f49bf914e4b2bfa31b8c7",
+      "company": "에이치알자산운용",
+      "title": "[에이치알자산운용] AX 엔지니어 채용 공고",
+      "roles": [
+        "AX 엔지니어"
+      ],
+      "url": "https://financial-junction.com/jobs",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://financial-junction.com/jobs",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": null,
+      "deadline_type": "rolling",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "파이낸셜 정션에 신입·경력 병행, 서울 정규직, 채용 시 마감으로 표기. 개별 공고 본문 미열람."
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "에이치알자산운용",
+        "https://financial-junction.com/jobs",
+        "ax엔지니어",
+        "에이치알자산운용ax엔지니어채용공고"
+      ],
+      "signature": "64dfb96640685e30914d4cf1bf0d87d63acfdac3e19bf7330630909a54540a22"
+    },
+    {
+      "id": "search-2711dbb76e814393075b35aa",
+      "company": "에셋플러스자산운용",
+      "title": "[에셋플러스자산운용] 2026년도 하반기 총무 직무 직원 채용 (경력 우대 / 신입 가능)",
+      "roles": [
+        "총무"
+      ],
+      "url": "https://financial-junction.com/jobs",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://financial-junction.com/jobs",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": "2026-12-07",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "파이낸셜 정션에 운용지원과 별도 공고로 게시. 경력 우대·신입 가능, 12월 7일 마감 표기. 본문 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs",
+          "text": "검색된 마감일: 2026-12-07 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [
+        {
+          "name": "0.입사지원서(양식).doc",
+          "url": null,
+          "status": "파일 주소 미확인 · 원문 확인"
+        }
+      ],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "에셋플러스자산운용",
+        "https://financial-junction.com/jobs",
+        "총무",
+        "2026-12-07"
+      ],
+      "signature": "d25151360cf436276d51a6ed49896e731cd16791623591f9f99167d497599c76",
+      "detail_attempted_at": "2026-12-07T17:19:00+09:00",
+      "posting_details": {
+        "source": "https://dealmatch.kr/communityposts/d5ecdd54-9468-480a-ba74-f18f7a35fe47/?page=1",
+        "checked_at": "2026-12-07T17:19:00+09:00",
+        "duties": "부동산·법인차량·사무자산 관리, 비품 구매·유지관리, 행사·사무 지원, 문서 수발.",
+        "qualifications": "신입 지원 가능. 학력·전공·연령·성별 무관, 운전 가능 필수. 성실성·책임감·소통 역량 요구.",
+        "preferred": "유사 업무 경험자, 인근 거주자, 보훈 취업보호 대상자 우대.",
+        "conditions": "인턴 3개월(경력직은 수습)과 계약직 9개월을 각각 평가해 계약직·정규직 전환. 경력직 고용형태 협의 가능.",
+        "process": "사람인 또는 회사 홈페이지 중 한 곳으로 지원. 서류→실무면접→임원면접→신체검진→입사·연수."
+      },
+      "detail_url": "https://dealmatch.kr/communityposts/d5ecdd54-9468-480a-ba74-f18f7a35fe47/?page=1"
+    },
+    {
+      "id": "search-1242d56233564447cc79940e",
+      "company": "서스틴베스트",
+      "title": "2027년 정기주주총회 시즌 의안분석 인턴 채용",
+      "roles": [
+        "의안분석"
+      ],
+      "url": "https://financial-junction.com/jobs/calendar",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://financial-junction.com/jobs/calendar",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": "2026-12-21",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "금융투자협회 게시를 인용한 채용 달력에서 의안분석 인턴 접수 중으로 표시. 개별 공고 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "검색된 마감일: 2026-12-21 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "서스틴베스트",
+        "https://financial-junction.com/jobs/calendar",
+        "의안분석",
+        "2026-12-21"
+      ],
+      "signature": "24d1da24c9ff9e594204964c813d649bfc7ed3e85969ca10a3da4606a1b056ee"
+    },
+    {
       "id": "search-d41b410d3a5401d14e9d5dde",
       "company": "ING",
       "title": "(Sec) Debt Capital Markets Intern – 2027 1H",
@@ -42,12 +617,23 @@
         "debtcapitalmarketsintern",
         ""
       ],
-      "signature": "a33749c5a64e8f55d18534ccf985b0e63a44ba91b0f812e98416c4d35e8c6c0b"
+      "signature": "b45f137620d28e58d3289c69529177ce133d0ba2c94f4cf9a148fdf51550f1a0",
+      "detail_attempted_at": "2026-12-07T17:19:00+09:00",
+      "posting_details": {
+        "source": "https://careers.ing.com/en/job/jung-gu/sec-debt-capital-markets-intern-2027-1h/3121/47196459136",
+        "checked_at": "2026-12-07T17:19:00+09:00",
+        "duties": "채권 발행과 중기채(MTN) 사모 발행 지원, 금융시장 모니터링·정량 분석, 제안·마케팅 자료 및 내부 위원회 메모 작성.",
+        "qualifications": "풀타임 학사과정 재학생. 한국어·영어 말하기와 쓰기 능통, MS Office(특히 PowerPoint·Excel) 숙련, 소통·협업 역량.",
+        "preferred": "경영학 전공 우대.",
+        "conditions": "서울 증권지점 풀타임 인턴. 2027년 1~6월, 6개월 근무.",
+        "process": "Workday에서 영문 이력서와 누적 GPA가 기재된 성적증명서 제출."
+      },
+      "detail_url": "https://careers.ing.com/en/job/jung-gu/sec-debt-capital-markets-intern-2027-1h/3121/47196459136"
     },
     {
       "id": "search-d0a0e7483c81f9f09585bccb",
       "company": "IBK자산운용",
-      "title": "[IBK자산운용(주)] 전주사무소 인턴사원(계약직) 채용공고",
+      "title": "전주사무소 인턴사원(계약직) 채용공고",
       "roles": [
         "전주사무소 인턴사원(계약직)"
       ],
@@ -65,7 +651,7 @@
       "evidence": [
         {
           "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션에 전주사무소 인턴과 12월 11일 마감이 표시됨. 연결된 금투협 상세는 열람하지 못함."
+          "text": "금융투자협회 게시를 인용한 채용 달력에서 전주사무소 계약직 인턴 접수 중으로 표시. 개별 공고 미확인."
         },
         {
           "source": "https://financial-junction.com/jobs/calendar",
@@ -73,16 +659,23 @@
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-06T16:36:54+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-06T16:36:54+09:00",
-      "history": [],
+      "history": [
+        {
+          "title": "[IBK자산운용(주)] 전주사무소 인턴사원(계약직) 채용공고",
+          "deadline": "2026-12-11",
+          "status": "review",
+          "at": "2026-12-06T16:36:54+09:00"
+        }
+      ],
       "identity": [
         "ibk자산운용",
         "https://financial-junction.com/jobs/calendar",
         "전주사무소인턴사원계약직",
         "2026-12-11"
       ],
-      "signature": "f22df8d70c9a0c698fabde63faa6bb970a9c49481d1205ca7287d7fb9e0529d0"
+      "signature": "cb00d7042771fbf588b8801be28ea14ece099e9f32beea83080b2d02710fb04e"
     },
     {
       "id": "search-39fb3fdd801f7b068ac3b6c8",
@@ -126,7 +719,8 @@
         "multiasset운용팀",
         ""
       ],
-      "signature": "15c0c5c5842ed2679a3db34b16d6dd42f7d274c587e0a651cf9bab85104a58b7"
+      "signature": "15c0c5c5842ed2679a3db34b16d6dd42f7d274c587e0a651cf9bab85104a58b7",
+      "detail_attempted_at": "2026-12-07T17:19:00+09:00"
     },
     {
       "id": "search-1d8e7b3f959fc5089ab9f880",
@@ -564,11 +1158,11 @@
       "evidence": [
         {
           "source": "https://higher.gs.com/roles/185927",
-          "text": "서울 Global Investment Research 공식 인턴 상세에 지원 링크 노출. 등록일·마감일 미확인."
+          "text": "공식 원문에 서울 Global Investment Research 학부생 대상 Off-Cycle 인턴으로 명시."
         },
         {
           "source": "https://higher.gs.com/roles/185927",
-          "text": "별도 조건: 학부 재학생 대상. 세부 학년 또는 졸업시기 요건 미확인."
+          "text": "별도 조건: 학부 재학생 대상. 채용연도당 사업부·근무지 조합 최대 4개 지원."
         },
         {
           "source": "https://higher.gs.com/roles/185927",
@@ -576,16 +1170,23 @@
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-05T16:49:24+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-05T16:49:24+09:00",
-      "history": [],
+      "history": [
+        {
+          "title": "2027 | APEJ | Seoul | Global Investment Research | Seasonal / Off Cycle Internship",
+          "deadline": null,
+          "status": "review",
+          "at": "2026-12-05T16:49:24+09:00"
+        }
+      ],
       "identity": [
         "goldmansachs",
         "https://higher.gs.com/roles/185927",
         "globalinvestmentresearch",
         ""
       ],
-      "signature": "36775b064adf86fde9cc096354acdcbd4c5ae9304e44e53c8961c52604f2d5f4"
+      "signature": "dfb6f328b816c34aeb9f3c461d3a2f4f91f8637f208a7d690a3adc473ca6ccc6"
     },
     {
       "id": "search-9bd29726f372b4b4ae33dc89",
@@ -951,11 +1552,7 @@
       "evidence": [
         {
           "source": "https://shinhan.recruiter.co.kr/career/jobs/136004",
-          "text": "공식 개별 공고 검색 결과에 체험형 청년인턴과 12월 10일 14:00 마감이 표시된다. 상세 본문은 열리지 않았다."
-        },
-        {
-          "source": "https://shinhan.recruiter.co.kr/career/jobs/136004",
-          "text": "별도 조건: 연령·학적·졸업시기 등 세부 응시 요건 미확인."
+          "text": "공식 채용 검색 결과에 신입 인턴 및 12월 10일 14시 마감으로 표시. 원문 본문은 열리지 않았다."
         },
         {
           "source": "https://shinhan.recruiter.co.kr/career/jobs/136004",
@@ -963,7 +1560,7 @@
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-06T16:36:54+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-05T16:49:24+09:00",
       "history": [
         {
@@ -971,6 +1568,12 @@
           "deadline": "2026-12-10",
           "status": "review",
           "at": "2026-12-05T16:49:24+09:00"
+        },
+        {
+          "title": "2027년 신한은행 동계 체험형 청년인턴 채용",
+          "deadline": "2026-12-10",
+          "status": "review",
+          "at": "2026-12-06T16:36:54+09:00"
         }
       ],
       "identity": [
@@ -979,7 +1582,7 @@
         "동계체험형청년인턴",
         ""
       ],
-      "signature": "8b57d1f4e5489c52d6584f31a26fa22de4eda52fdd5330e4dd4b878fa0326c4d"
+      "signature": "f4eda873a3497090a33740106e863e0d5de2eccc8cd3948cfb74bea827c13939"
     },
     {
       "id": "search-180a9695e40c41f25f15aa8d",
@@ -1122,11 +1725,7 @@
       "evidence": [
         {
           "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션 공채 달력에서 글로벌매크로운용팀 인턴 및 12월 9일 마감 확인. 상세 미열람."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 학적·졸업시기·필수 자격증 등 별도 요건 미확인."
+          "text": "파이낸셜 정션 공채 달력에 12월 9일 마감으로 표기. 개별 공고 본문 및 실제 근무지 미확인."
         },
         {
           "source": "https://financial-junction.com/jobs/calendar",
@@ -1134,7 +1733,7 @@
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-05T16:49:24+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-04T11:57:01+09:00",
       "history": [
         {
@@ -1148,6 +1747,12 @@
           "deadline": "2026-12-09",
           "status": "review",
           "at": "2026-12-04T11:57:01+09:00"
+        },
+        {
+          "title": "[로버스트자산운용] 글로벌매크로운용팀 인턴 채용(~12/09까지)",
+          "deadline": "2026-12-09",
+          "status": "review",
+          "at": "2026-12-05T16:49:24+09:00"
         }
       ],
       "identity": [
@@ -1156,7 +1761,7 @@
         "글로벌매크로운용팀",
         "2026-12-09"
       ],
-      "signature": "3965bb9c1a4e738358ffc0ca8271da1dfc23ce2c5186aa00ddcf5c215f4f39bf"
+      "signature": "e8698c9093dd5ffee4947abeb267182d4a37b7532b420a326b6718b132f72a00"
     },
     {
       "id": "search-fc8d262424d4e37f57ab9f60",
@@ -1200,10 +1805,18 @@
         {
           "source": "https://financial-junction.com/jobs/calendar",
           "text": "파이낸셜 정션에 인턴 공고와 12월 11일 마감이 표시됨. 연결된 금투협 상세는 열람하지 못함."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션 공채 달력에 인턴 및 12월 11일 마감으로 표기. 개별 공고 본문 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "금융투자협회 게시를 인용한 채용 달력에서 내부회계관리팀 인턴 접수 중으로 표시. 개별 공고 미확인."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-06T16:36:54+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-04T11:57:01+09:00",
       "history": [
         {
@@ -1217,6 +1830,18 @@
           "deadline": "2026-12-11",
           "status": "review",
           "at": "2026-12-05T16:49:24+09:00"
+        },
+        {
+          "title": "[코리아에셋투자증권] 내부회계관리팀 인턴사원 모집",
+          "deadline": "2026-12-11",
+          "status": "review",
+          "at": "2026-12-06T16:36:54+09:00"
+        },
+        {
+          "title": "[코리아에셋투자증권] 내부회계관리팀 인턴사원 모집",
+          "deadline": "2026-12-11",
+          "status": "review",
+          "at": "2026-12-07T17:16:15+09:00"
         }
       ],
       "identity": [
@@ -1225,7 +1850,7 @@
         "내부회계관리팀",
         ""
       ],
-      "signature": "f77370cedc4c48b5282fcc16a1885ca9a7ea84e0f52e2760c8927470cd573979",
+      "signature": "f472e9e07e9c2ff20fe6e518bacc9f36d51549b33d33914aa48e7d0315c74194",
       "alias_ids": [
         "search-82d498c81dd489952f17210e"
       ],
@@ -1324,31 +1949,42 @@
       "official_url": "https://careers.bankofamerica.com/en-us/students/job-detail/15134/global-investment-banking-off-cycle-analyst-2027-seoul-seoul-republic-of-korea?gh_src=Leadership+Triangle+job+board",
       "verification": "search_official_candidate",
       "posted": "",
-      "deadline": null,
-      "deadline_type": "unknown",
+      "deadline": "2026-12-20",
+      "deadline_type": "date",
       "status": "review",
       "reason": "추가 확인 필요 · 마감 또는 별도 자격 검토",
       "evidence": [
         {
           "source": "https://careers.bankofamerica.com/en-us/students/job-detail/15134/global-investment-banking-off-cycle-analyst-2027-seoul-seoul-republic-of-korea?gh_src=Leadership+Triangle+job+board",
-          "text": "공식 개별 공고에서 서울 근무 6개월 인턴십 확인. 2027년 1~2월 시작이며 등록일과 마감일은 미확인."
+          "text": "공식 원문에 서울 6개월 Off-cycle Internship 및 2027년 정규직 전환 검토 명시."
         },
         {
           "source": "https://careers.bankofamerica.com/en-us/students/job-detail/15134/global-investment-banking-off-cycle-analyst-2027-seoul-seoul-republic-of-korea?gh_src=Leadership+Triangle+job+board",
-          "text": "별도 조건: 학사·석사 과정 최종학년 또는 최근 졸업자 대상. 우수한 학업 성적 요구. 최근 졸업의 구체적 기간 기준 미확인."
+          "text": "별도 조건: 학부·석사 최종학년 또는 최근 졸업자, 만 18세 이상, 영어 유창 및 한국어 능력 필수. 2027년 1~2월 시작."
+        },
+        {
+          "source": "https://careers.bankofamerica.com/en-us/students/job-detail/15134/global-investment-banking-off-cycle-analyst-2027-seoul-seoul-republic-of-korea?gh_src=Leadership+Triangle+job+board",
+          "text": "검색된 마감일: 2026-12-20 (시각 별도 확인)"
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-04T11:57:01+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-04T11:57:01+09:00",
-      "history": [],
+      "history": [
+        {
+          "title": "Global Investment Banking Off-Cycle Analyst - 2027 - Seoul",
+          "deadline": null,
+          "status": "review",
+          "at": "2026-12-04T11:57:01+09:00"
+        }
+      ],
       "identity": [
         "bankofamerica",
         "https://careers.bankofamerica.com/en-us/students/job-detail/15134/global-investment-banking-off-cycle-analyst-2027-seoul-seoul-republic-of-korea?gh_src=Leadership+Triangle+job+board",
         "globalinvestmentbankingoffcycleanalyst",
         ""
       ],
-      "signature": "4c5ae581090f0a56ccdfbc24d724c95524d23846d5296a9dc9530d3f1e9d47b1"
+      "signature": "31ad80aa018d3d98d4dd7180e46ec4dcddf8213bfab3e5b959dc4aad43109f0e"
     },
     {
       "id": "search-68d3f2bdb78443f5feff99ac",
@@ -1456,15 +2092,15 @@
       "evidence": [
         {
           "source": "https://group.bnpparibas/en/careers/job-offer/bank-mnc-6m-intern-2",
-          "text": "서울 6개월 전일제 인턴 공식 상세에 지원 링크 노출. 11월 26일은 최종 수정일이며 등록일과 마감일은 미확인."
+          "text": "공식 원문에 서울 6개월 풀타임 인턴과 지원 링크가 표시된다. 11월 26일은 수정일로만 명시."
         },
         {
           "source": "https://group.bnpparibas/en/careers/job-offer/bank-mnc-6m-intern-2",
-          "text": "별도 조건: 6개월 전일제 근무."
+          "text": "별도 조건: 한국어·영어 구두 및 서면 의사소통 능력, MS Office 활용 능력. 학적·졸업시기 조건은 미확인."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-05T16:49:24+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-04T11:57:01+09:00",
       "history": [
         {
@@ -1472,6 +2108,12 @@
           "deadline": null,
           "status": "review",
           "at": "2026-12-04T11:57:01+09:00"
+        },
+        {
+          "title": "(Bank) MNC_6M Intern",
+          "deadline": null,
+          "status": "review",
+          "at": "2026-12-05T16:49:24+09:00"
         }
       ],
       "identity": [
@@ -1480,7 +2122,7 @@
         "mnc6mintern",
         ""
       ],
-      "signature": "b01bf370a9985f94ba4601599b1ff29cb7f7037ab3566ce376309376e42db38a"
+      "signature": "8b71a2f3631156586b172e19c7167ccbfc0bcd04c04d39085394aa77f5927ea2"
     },
     {
       "id": "search-305ee594ade86797a8b91f3c",
@@ -1582,10 +2224,18 @@
         {
           "source": "https://financial-junction.com/jobs/calendar",
           "text": "파이낸셜 정션에 인턴 공고와 12월 9일 마감이 표시됨. 연결된 금투협 상세는 열람하지 못함."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션 공채 달력에 인턴 및 12월 9일 마감으로 표기. 개별 공고 본문 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "금융투자협회 게시를 인용한 채용 달력에서 자산운용파트 인턴 접수 중으로 표시. 개별 공고 미확인."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-06T16:36:54+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-04T11:57:01+09:00",
       "history": [
         {
@@ -1599,6 +2249,18 @@
           "deadline": "2026-12-09",
           "status": "review",
           "at": "2026-12-05T16:49:24+09:00"
+        },
+        {
+          "title": "[씨스퀘어자산운용] 자산운용파트 인턴사원 채용공고",
+          "deadline": "2026-12-09",
+          "status": "review",
+          "at": "2026-12-06T16:36:54+09:00"
+        },
+        {
+          "title": "[씨스퀘어자산운용] 자산운용파트 인턴사원 채용공고",
+          "deadline": "2026-12-09",
+          "status": "review",
+          "at": "2026-12-07T17:16:15+09:00"
         }
       ],
       "identity": [
@@ -1607,7 +2269,7 @@
         "자산운용파트",
         ""
       ],
-      "signature": "4e381bb8b438f95e1c897a2298327912c162d978cf3a32b8a25515167494232f",
+      "signature": "78995425d961c05ef1882a2d057977c74a7039c8d533860106370e8962846501",
       "alias_ids": [
         "search-c73009bcb3be0bde6c75c6da"
       ],
@@ -1732,7 +2394,7 @@
       "evidence": [
         {
           "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션에 인턴 공고와 12월 7일 마감이 표시됨. 연결된 금투협 상세는 열람하지 못함."
+          "text": "파이낸셜 정션 공채 달력에 12월 7일 마감으로 표기. 개별 공고 본문과 마감 시각 미확인."
         },
         {
           "source": "https://financial-junction.com/jobs/calendar",
@@ -1740,7 +2402,7 @@
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-06T16:36:54+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-03T09:45:37+09:00",
       "history": [
         {
@@ -1766,6 +2428,12 @@
           "deadline": "2026-12-07",
           "status": "review",
           "at": "2026-12-05T16:49:24+09:00"
+        },
+        {
+          "title": "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴 채용 공고(~12/7)",
+          "deadline": "2026-12-07",
+          "status": "review",
+          "at": "2026-12-06T16:36:54+09:00"
         }
       ],
       "identity": [
@@ -1774,7 +2442,7 @@
         "대체투자운용본부부동산투자2팀",
         "2026-12-07"
       ],
-      "signature": "57f465bd31d80950f0dad27d2b593cb658474b31d381e88d7ff38ab82c487583",
+      "signature": "e2e697e6f52b455ced258a360933b045bb9c331688d936a3d8d991ce5a7d8121",
       "alternate_urls": [
         "https://inthiswork.com/archives/426160",
         "https://zighang.com/recruitment/c77132eb-f258-4569-9be3-fc691defa783",
@@ -2253,7 +2921,13 @@
           "text": "검색된 마감일: 2026-12-09 (시각 별도 확인)"
         }
       ],
-      "attachments": [],
+      "attachments": [
+        {
+          "name": "로버스트자산운용-인턴사원-채용공고중국시장_202611.pdf",
+          "url": null,
+          "status": "파일 주소 미확인 · 원문 확인"
+        }
+      ],
       "checked_at": "2026-12-03T09:45:37+09:00",
       "first_seen": "2026-12-03T09:45:37+09:00",
       "history": [],
@@ -2263,7 +2937,18 @@
         "글로벌매크로운용팀인턴",
         ""
       ],
-      "signature": "fb930a719df384f3d6b65b6d2bbed0d2a32e13e3a49ec85cad478b01a352bd3e"
+      "signature": "610b14f220cff97245cde4f8978cc5dbe9f72ed0df50055c8002d740f12a4fd5",
+      "detail_attempted_at": "2026-12-07T17:19:00+09:00",
+      "posting_details": {
+        "source": "https://robust.co.kr/news-notice/%EC%B1%84%EC%9A%A9/?board_pid=140&mode=view",
+        "checked_at": "2026-12-07T17:19:00+09:00",
+        "duties": "중화권 경제·산업·기업·상품 조사·분석, 중국어·한국어 번역 및 투자 리서치 지원.",
+        "qualifications": "관련 전공 분야를 충실히 공부한 사람. 중국어 필수, 3개월 이상 근무 가능해야 함.",
+        "preferred": "2026년 12월 14일부터 출근 가능한 사람 우대.",
+        "conditions": "여의도 본사 인턴. 한 달 개근 시 월 1회 휴가, 점심 식대 및 4대 보험 제공.",
+        "process": "자유양식 이력서·자기소개서에 근무 가능 기간을 기재해 recruit@robust.co.kr로 제출. 서류 → 실무진 면접(12월 10일 예정) → 입사."
+      },
+      "detail_url": "https://robust.co.kr/news-notice/%EC%B1%84%EC%9A%A9/?board_pid=140&mode=view"
     },
     {
       "id": "search-f3d95d5fae6d7cfadbf3eb11",
@@ -2358,10 +3043,10 @@
       "roles": [
         "관리 부문"
       ],
-      "url": "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&sm=3_2%2F1000",
+      "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3445&sm=3_2&type=R",
       "apply_url": null,
       "source": "복수 출처 웹 검색",
-      "source_url": "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&sm=3_2%2F1000",
+      "source_url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3445&sm=3_2&type=R",
       "official_url": "",
       "verification": "search_review",
       "posted": "2026-12-02",
@@ -2373,19 +3058,37 @@
         {
           "source": "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&sm=3_2%2F1000",
           "text": "한국벤처캐피탈협회 목록에 관리 부문 인턴으로 등록. 상세 원문과 접수 상태는 미확인."
+        },
+        {
+          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3445&sm=3_2&type=R",
+          "text": "한국벤처캐피탈협회 목록의 개별 공고 제목에 인턴 명시. 본문 조건과 접수 상태 미확인."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-04T11:57:01+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-04T11:57:01+09:00",
-      "history": [],
+      "history": [
+        {
+          "title": "[안다아시아벤처스] 관리 부문(인턴) 채용 공고",
+          "deadline": null,
+          "status": "review",
+          "at": "2026-12-04T11:57:01+09:00"
+        }
+      ],
       "identity": [
         "안다아시아벤처스",
-        "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&sm=3_2%2F1000",
+        "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3445&sm=3_2&type=R",
         "관리부문",
         ""
       ],
-      "signature": "33acee0c70cef465e36427e37ed726a93c6fd53c6ad79ae68047e3595d1b3440"
+      "signature": "86209b5cb2ddf7b404615521c31d56a9bdce2719ce525861695d4266250681de",
+      "alias_ids": [
+        "search-664d5717f5131017e0e17b08"
+      ],
+      "alternate_urls": [
+        "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&sm=3_2%2F1000",
+        "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3445&sm=3_2&type=R"
+      ]
     },
     {
       "id": "search-928d32e6c670c31b2eb7a721",
@@ -2445,30 +3148,18 @@
       "official_url": "",
       "verification": "search_review",
       "posted": "2026-12-02",
-      "deadline": "2027-01-11",
-      "deadline_type": "date",
+      "deadline": null,
+      "deadline_type": "unknown",
       "status": "review",
       "reason": "추가 확인 필요 · 원문 검색 미확인",
       "evidence": [
         {
           "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3443&sm=3_2&type=R",
-          "text": "한국벤처캐피탈협회 상세공고에 서울 강남 근무, 신입 1명 모집 및 경력자 지원 가능 명시."
-        },
-        {
-          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3443&sm=3_2&type=R",
-          "text": "별도 조건: 사무보조·VC 등 경력, 회계·세무 자격증, Office 활용 우대. 채용 시 조기마감 가능."
-        },
-        {
-          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3443&sm=3_2&type=R",
-          "text": "조기마감 가능"
-        },
-        {
-          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3443&sm=3_2&type=R",
-          "text": "검색된 마감일: 2027-01-11 (시각 별도 확인)"
+          "text": "한국벤처캐피탈협회 목록 제목에 신입 채용 및 경력자 지원 가능 명시. 본문 조건과 접수 상태 미확인."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-06T16:36:54+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-05T16:49:24+09:00",
       "history": [
         {
@@ -2476,6 +3167,12 @@
           "deadline": "2027-01-11",
           "status": "review",
           "at": "2026-12-05T16:49:24+09:00"
+        },
+        {
+          "title": "[코나벤처파트너스(유)]경영기획팀 신입 채용공고(경력자 지원 가능)",
+          "deadline": "2027-01-11",
+          "status": "review",
+          "at": "2026-12-06T16:36:54+09:00"
         }
       ],
       "identity": [
@@ -2484,7 +3181,7 @@
         "경영기획팀",
         ""
       ],
-      "signature": "3304dc9a3c67c998a1c84d0fc653bec2e08420934b53a951c6dd8cac53fc97b3"
+      "signature": "35bba18bb12d05dca536d5bef92d4d8517ff650c5d0938fb4916033a84480833"
     },
     {
       "id": "search-593bbdb11abe153a9b6a07c1",
@@ -2622,7 +3319,7 @@
         "신입/경력(종합직)"
       ],
       "url": "https://jlab.incruit.com/jobs/2611250002822",
-      "apply_url": null,
+      "apply_url": "https://recruit.yuantakorea.com/jobinfo/jobinfo_view.asp?ID=1961",
       "source": "복수 출처 웹 검색",
       "source_url": "https://jlab.incruit.com/jobs/2611250002822",
       "official_url": "",
@@ -2656,7 +3353,18 @@
         "신입경력종합직",
         ""
       ],
-      "signature": "36ec727d86f464e850dacf3c472a34f81a19da5307e6bed353ca11cbe25d55a7"
+      "signature": "1d1b4876dd0d219fb199bf9e64ef6fdf234929b702bf7dbddd4524d800400583",
+      "detail_attempted_at": "2026-12-07T17:19:00+09:00",
+      "posting_details": {
+        "source": "https://jlab.incruit.com/jobs/2611250002822",
+        "checked_at": "2026-12-07T17:19:00+09:00",
+        "duties": "자체 주문관리시스템(OMS)과 시장조성 관련 시스템 개발·유지보수.",
+        "qualifications": "신입·경력 지원 가능. 국내외 4년제 대학 이상 학위 소지자 또는 2027년 2월 졸업예정자. Visual Studio 2022 사용 가능자.",
+        "preferred": "정보처리기사 또는 금융 관련 자격증 소지자 우대. 장애인·국가보훈대상자는 관계 법령에 따라 우대.",
+        "conditions": "서울 영등포구 근무. 신입은 6개월 계약 종료 후 정규직 전환 심사, 경력은 계약직.",
+        "process": "회사 채용 홈페이지에서 12월 8일 23시까지 온라인 접수. 서류 → 1차 면접 → 2차 면접 → 채용검진 → 최종합격."
+      },
+      "detail_url": "https://jlab.incruit.com/jobs/2611250002822"
     },
     {
       "id": "search-955c5aec347ac08daecfc546",
@@ -2669,21 +3377,21 @@
       "apply_url": null,
       "source": "복수 출처 웹 검색",
       "source_url": "https://careers.kakao.com/jobs/S-4801",
-      "official_url": "",
-      "verification": "search_review",
+      "official_url": "https://careers.kakao.com/jobs/S-4801",
+      "verification": "search_official_candidate",
       "posted": "2026-12-01",
       "deadline": "2026-12-14",
       "deadline_type": "date",
       "status": "review",
-      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "reason": "추가 확인 필요 · 마감 또는 별도 자격 검토",
       "evidence": [
         {
           "source": "https://careers.kakao.com/jobs/S-4801",
-          "text": "카카오 공동체 공고는 채용연계형 인턴으로 명시하며 실무 경험은 우대사항이다. 잡코리아의 경력 3년 표기와 다르다."
+          "text": "카카오 공식 공동체 공고상 채용연계형 인턴이며 실무경험은 우대 사항이다. 등록일은 잡코리아 표기 기준."
         },
         {
           "source": "https://careers.kakao.com/jobs/S-4801",
-          "text": "별도 조건: 대졸 또는 2027년 2월 졸업예정, 전일제 근무 가능, 관련 전공 또는 보험계리사 시험 부분합격. 18:00 마감."
+          "text": "별도 조건: 대학 기졸업 또는 2027년 2월 졸업예정, 풀타임 가능. 관련 전공 또는 보험계리사 시험 부분합격 필요."
         },
         {
           "source": "https://careers.kakao.com/jobs/S-4801",
@@ -2691,7 +3399,7 @@
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-06T16:36:54+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-04T11:57:01+09:00",
       "history": [
         {
@@ -2699,6 +3407,12 @@
           "deadline": "2026-12-14",
           "status": "review",
           "at": "2026-12-04T11:57:01+09:00"
+        },
+        {
+          "title": "2027 채용연계형 인턴_계리 분야",
+          "deadline": "2026-12-14",
+          "status": "review",
+          "at": "2026-12-06T16:36:54+09:00"
         }
       ],
       "identity": [
@@ -2707,7 +3421,7 @@
         "계리분야",
         ""
       ],
-      "signature": "92d73f7c2888e5eeb9ba5a7981da9be30bfd9318a012cf4a6706c96a1a42f695"
+      "signature": "05caf2be9eb2a3f5824135ee2c02e377bc1d1f67d4bb51ad3cc971a3d766d927"
     },
     {
       "id": "search-834fd9449aa72f5ca11d3eb5",
@@ -2785,7 +3499,13 @@
           "text": "검색된 마감일: 2026-12-07 (시각 별도 확인)"
         }
       ],
-      "attachments": [],
+      "attachments": [
+        {
+          "name": "0.입사지원서(양식).doc",
+          "url": null,
+          "status": "파일 주소 미확인 · 원문 확인"
+        }
+      ],
       "checked_at": "2026-12-01T14:31:54+09:00",
       "first_seen": "2026-12-01T14:31:54+09:00",
       "history": [],
@@ -2795,7 +3515,18 @@
         "총무직",
         ""
       ],
-      "signature": "a907864b456374554af84ea7b6ae1ba1e36f382b875ff9adafedeff94be4763f"
+      "signature": "b1e892f53f96568a8a8270441eb8befba440822bae0f2ac798f9354989b26f3c",
+      "detail_attempted_at": "2026-12-07T17:19:00+09:00",
+      "posting_details": {
+        "source": "https://dealmatch.kr/communityposts/d5ecdd54-9468-480a-ba74-f18f7a35fe47/?page=1",
+        "checked_at": "2026-12-07T17:19:00+09:00",
+        "duties": "부동산·법인차량·사무자산 관리, 비품 구매·유지관리, 행사·사무 지원, 문서 수발.",
+        "qualifications": "신입 지원 가능. 학력·전공·연령·성별 무관, 운전 가능 필수. 성실성·책임감·소통 역량 요구.",
+        "preferred": "유사 업무 경험자, 인근 거주자, 보훈 취업보호 대상자 우대.",
+        "conditions": "인턴 3개월(경력직은 수습)과 계약직 9개월을 각각 평가해 계약직·정규직 전환. 경력직 고용형태 협의 가능.",
+        "process": "사람인 또는 회사 홈페이지 중 한 곳으로 지원. 서류→실무면접→임원면접→신체검진→입사·연수."
+      },
+      "detail_url": "https://dealmatch.kr/communityposts/d5ecdd54-9468-480a-ba74-f18f7a35fe47/?page=1"
     },
     {
       "id": "search-570e9d96187dee3a1dad4ecb",
@@ -3061,6 +3792,50 @@
       "signature": "f5d30cce972a4e34fad4705f3aa0782e965b0b45daa88873b18c1a02ddb99a8a"
     },
     {
+      "id": "search-c579eb88d7f6bdde7b008a52",
+      "company": "하나손해보험",
+      "title": "2027년 신입사원 공개채용",
+      "roles": [
+        "경영지원 / 상품개발·보험계리 / 장기보험 / 일반보험 / 영업지원 / AI·데이터"
+      ],
+      "url": "https://linkareer.com/activity/367821",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://linkareer.com/activity/367821",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "2026-11-30",
+      "deadline": "2026-12-13",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://linkareer.com/activity/367821",
+          "text": "공개 상세 공고상 신입 채용연계형 인턴. 별도 지원서 여부가 확인되지 않아 6개 모집부문을 한 건으로 통합."
+        },
+        {
+          "source": "https://linkareer.com/activity/367821",
+          "text": "별도 조건: 4년제 학사 이상 또는 동등 학력(2027년 2월 졸업예정 포함), 2027년 4월 입사 가능, 해외여행 결격 없음, 남성 군필·면제."
+        },
+        {
+          "source": "https://linkareer.com/activity/367821",
+          "text": "검색된 마감일: 2026-12-13 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "하나손해보험",
+        "https://linkareer.com/activity/367821",
+        "경영지원상품개발보험계리장기보험일반보험영업지원ai데이터",
+        ""
+      ],
+      "signature": "f37308e6e8c3cbdb47c2fc3035834823e8d75212cea804852422fff445e01f79"
+    },
+    {
       "id": "search-b9e4eadf9cef5c0e632f292c",
       "company": "크릿벤처스",
       "title": "크릿벤처스 관리팀 채용연계형 인턴 채용공고",
@@ -3106,10 +3881,18 @@
         {
           "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3439&sm=3_2&type=R",
           "text": "조기마감 가능"
+        },
+        {
+          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3439&sm=3_2&type=R",
+          "text": "한국벤처캐피탈협회 상세에 신입 또는 경력 1~2년 이내 지원 명시. 서울 근무, 3개월 이상 인턴, 채용 시 조기마감."
+        },
+        {
+          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3439&sm=3_2&type=R",
+          "text": "별도 조건: 대학 졸업자 또는 졸업예정자, 전공 무관. 벤처투자 관련 교육 수료·자격증 우대. 경력 지원자는 1~2년 이내."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-06T16:36:54+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-04T11:57:01+09:00",
       "history": [
         {
@@ -3123,6 +3906,12 @@
           "deadline": "2026-12-31",
           "status": "review",
           "at": "2026-12-05T16:49:24+09:00"
+        },
+        {
+          "title": "크릿벤처스 관리팀 채용연계형 인턴 채용공고",
+          "deadline": "2026-12-31",
+          "status": "review",
+          "at": "2026-12-06T16:36:54+09:00"
         }
       ],
       "identity": [
@@ -3131,7 +3920,7 @@
         "관리팀",
         ""
       ],
-      "signature": "fc33019ac585af999aa1126ffea1e05536812ed113b374ada0842b196aa2fc9d",
+      "signature": "ac4217a03c23aaca9c0b5c899ce9e04df1c65036645e1766723321c09594d367",
       "alias_ids": [
         "search-744ef093676077570f2448a5"
       ],
@@ -3217,6 +4006,46 @@
         ""
       ],
       "signature": "6dee07c357589ecbb3109a8d2539c9b2099c624cf930e0ad33be6b338d2a4e44"
+    },
+    {
+      "id": "search-92e6f2e2e997ef85d3c12982",
+      "company": "NH-Amundi자산운용",
+      "title": "대체투자부문 기업금융본부 인턴사원 채용공고",
+      "roles": [
+        "대체투자부문 기업금융본부"
+      ],
+      "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%9D%B8%ED%84%B4",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://www.jobkorea.co.kr/Search/?stext=%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%9D%B8%ED%84%B4",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "2026-11-30",
+      "deadline": "2026-12-14",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://www.jobkorea.co.kr/Search/?stext=%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%9D%B8%ED%84%B4",
+          "text": "잡코리아 공개 목록상 서울 영등포구 근무, 경력무관 인턴으로 접수 중."
+        },
+        {
+          "source": "https://www.jobkorea.co.kr/Search/?stext=%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%9D%B8%ED%84%B4",
+          "text": "검색된 마감일: 2026-12-14 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "nhamundi자산운용",
+        "https://www.jobkorea.co.kr/Search/?stext=%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%9D%B8%ED%84%B4",
+        "대체투자부문기업금융본부",
+        ""
+      ],
+      "signature": "aae4579ee3958ef6ccf66d11de29223efb559c0340d45cad3f8293049333c841"
     },
     {
       "id": "search-82457667fcf7d44bc301982f",
@@ -3724,6 +4553,46 @@
       ]
     },
     {
+      "id": "search-3d80f44304cac720a24d98f7",
+      "company": "NH-Amundi자산운용",
+      "title": "경영관리부문 경영지원실 인턴사원 채용공고",
+      "roles": [
+        "경영관리부문 경영지원실"
+      ],
+      "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%9D%B8%ED%84%B4",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://www.jobkorea.co.kr/Search/?stext=%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%9D%B8%ED%84%B4",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "2026-11-30",
+      "deadline": "2026-12-14",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://www.jobkorea.co.kr/Search/?stext=%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%9D%B8%ED%84%B4",
+          "text": "잡코리아 공개 목록상 서울 영등포구 근무, 경력무관 인턴으로 접수 중."
+        },
+        {
+          "source": "https://www.jobkorea.co.kr/Search/?stext=%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%9D%B8%ED%84%B4",
+          "text": "검색된 마감일: 2026-12-14 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "nhamundi자산운용",
+        "https://www.jobkorea.co.kr/Search/?stext=%EC%9E%90%EC%82%B0%EC%9A%B4%EC%9A%A9+%EC%9D%B8%ED%84%B4",
+        "경영관리부문경영지원실",
+        ""
+      ],
+      "signature": "02e1f96a1254ab7c0d5c302daf174b599ffb7eaf63cdee55e9d85824dacbeb20"
+    },
+    {
       "id": "search-28fc28f54fe15c09243be50d",
       "company": "유진자산운용",
       "title": "기업투자본부 신입직원(계약직) 채용 공고",
@@ -4166,7 +5035,18 @@
         "총무",
         ""
       ],
-      "signature": "884c4f5d3669ee0d744c9280e4683dfbe7c8c7bf5be01b90005bd8618d1d7b50"
+      "signature": "85f6d1dd53356e81087970b5625bd0bf2b5e53b66d3ffcf12df1973c7807e485",
+      "detail_attempted_at": "2026-12-07T17:19:00+09:00",
+      "posting_details": {
+        "source": "https://zighang.com/recruitment/a8b8b4cb-e00b-4455-938a-9b129b27f907",
+        "checked_at": "2026-12-07T17:19:00+09:00",
+        "duties": "총무 부문: 부동산·차량·사무자산 관리, 소모품·비품 구매 및 유지관리, 행사·사무 지원, 문서 수발.",
+        "qualifications": "총무 부문은 신입·경력 지원 가능, 학력 무관. 운전 가능 필수. 성실성·책임감·소통 역량 요구.",
+        "preferred": "총무 유사 업무 경험자, 인근 거주자, 보훈 취업보호 대상자 및 금융 관련 자격증 보유자 우대.",
+        "conditions": "경기 성남시 분당구 근무. 전환형 인턴·계약직 채용, 급여는 면접 후 결정.",
+        "process": "이력서·자기소개서를 사람인 또는 회사 홈페이지 중 한 곳에 제출. 단계별 합격자는 이메일 또는 문자로 개별 통지."
+      },
+      "detail_url": "https://zighang.com/recruitment/a8b8b4cb-e00b-4455-938a-9b129b27f907"
     },
     {
       "id": "search-4d4f135bf4b798603a4a339c",
@@ -4384,11 +5264,11 @@
       "evidence": [
         {
           "source": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812493/",
-          "text": "서울 6개월 계약직. 필수 자격에 경력 요건이 없고, 대학 학부생을 우대한다고 명시."
+          "text": "서울 6개월 계약직. 공식 필수요건에 경력 연수가 없고, 대학생 지원을 명시한다."
         },
         {
           "source": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812493/",
-          "text": "별도 조건: 한국어·영어 능통 및 회계·재무제표 기초 이해 필수. 대학 3~4학년 우대(준비된 2학년 가능), 경영·회계 전공 우대."
+          "text": "별도 조건: 한국어·영어 구두 및 서면 능력, 회계·재무제표 기초 필요. 대학교 3~4학년 선호, 준비된 2학년 지원 가능."
         },
         {
           "source": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812493/",
@@ -4396,16 +5276,23 @@
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-05T16:49:24+09:00",
+      "checked_at": "2026-12-07T17:16:15+09:00",
       "first_seen": "2026-12-05T16:49:24+09:00",
-      "history": [],
+      "history": [
+        {
+          "title": "Debt Capital Markets Origination Assistant - 6 Month Fixed Term Contract",
+          "deadline": "2026-12-31",
+          "status": "review",
+          "at": "2026-12-05T16:49:24+09:00"
+        }
+      ],
       "identity": [
         "jpmorgan",
         "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812493/",
         "debtcapitalmarketsoriginationassistant",
         ""
       ],
-      "signature": "4b94549b11e3c955226ecfe41b59cfe3133f07846754ea89d7e997d4421f92d2"
+      "signature": "c05e8923d789aa6fc3150bb8d2835bddec34f64284d69280c6dfa800d2e708c3"
     },
     {
       "id": "search-ece0fb3f411237a3274281cf",
@@ -5835,6 +6722,11 @@
           "name": "대학 게시물에 공고 이미지가 첨부돼 있다. 회사 양식의 문항은 미확인.",
           "url": null,
           "status": "검색 정보 · 파일 직접 확인 필요"
+        },
+        {
+          "name": "금화저축은행_2027_신입사원_채용공고.png",
+          "url": null,
+          "status": "파일 주소 미확인 · 원문 확인"
         }
       ],
       "essay": {
@@ -5851,7 +6743,17 @@
         "저축은행업무전반",
         ""
       ],
-      "signature": "fd95dd54e163788061fbbf6cfb3c5d5aaf67025e3cfd1119e397d0b80fa649c9"
+      "signature": "11618afc9b35a02cf015c7a1c7c977c518be8e07751824a688eab88f698ad752",
+      "detail_attempted_at": "2026-12-07T17:19:00+09:00",
+      "posting_details": {
+        "source": "https://inno.hongik.ac.kr/career/boardview/2/26059",
+        "checked_at": "2026-12-07T17:19:00+09:00",
+        "duties": "신입사원 교육 후 발령받아 저축은행 업무 전반을 담당.",
+        "qualifications": "신입, 4년제 대졸 이상. 졸업예정증명서 제출 가능. 나이·성별 무관.",
+        "conditions": "인천 부평 근무. 정규직, 수습 3개월. 월~금 09:00~18:00, 연봉 5,200만원.",
+        "process": "자사 양식으로 이메일·우편·방문 접수. 서류→인적성검사→실무자 면접→임원 면접→최종합격."
+      },
+      "detail_url": "https://inno.hongik.ac.kr/career/boardview/2/26059"
     },
     {
       "id": "search-bd73ba3ab8064ba70e5af840",
@@ -5934,7 +6836,13 @@
           "text": "검색된 마감일: 2026-12-09 (시각 별도 확인)"
         }
       ],
-      "attachments": [],
+      "attachments": [
+        {
+          "name": "로버스트자산운용-인턴사원-채용공고중국시장_202611.pdf",
+          "url": null,
+          "status": "파일 주소 미확인 · 원문 확인"
+        }
+      ],
       "checked_at": "2026-12-01T14:31:54+09:00",
       "first_seen": "2026-12-01T14:31:54+09:00",
       "history": [],
@@ -5944,7 +6852,18 @@
         "인턴채용글로벌매크로팀중국시장인턴채용",
         ""
       ],
-      "signature": "7623fce4110a53750b8110be0db5bc2b27a98a9971af156b4a2bdf19edc453b6"
+      "signature": "f67714f9b69c60dea0a82c9fb0061597533501d2edbfc89b95137be2a606bb13",
+      "detail_attempted_at": "2026-12-07T17:19:00+09:00",
+      "posting_details": {
+        "source": "https://robust.co.kr/news-notice/%EC%B1%84%EC%9A%A9/?board_pid=140&mode=view",
+        "checked_at": "2026-12-07T17:19:00+09:00",
+        "duties": "중화권 경제·산업·기업·상품 조사·분석, 중국어·한국어 번역 및 투자 리서치 지원.",
+        "qualifications": "관련 전공 분야를 충실히 공부한 사람. 중국어 필수, 3개월 이상 근무 가능해야 함.",
+        "preferred": "2026년 12월 14일부터 출근 가능한 사람 우대.",
+        "conditions": "여의도 본사 인턴. 한 달 개근 시 월 1회 휴가, 점심 식대 및 4대 보험 제공.",
+        "process": "자유양식 이력서·자기소개서에 근무 가능 기간을 기재해 recruit@robust.co.kr로 제출. 서류 → 실무진 면접(12월 10일 예정) → 입사."
+      },
+      "detail_url": "https://robust.co.kr/news-notice/%EC%B1%84%EC%9A%A9/?board_pid=140&mode=view"
     },
     {
       "id": "search-2310b587562bdc282b0eaea8",
@@ -6222,6 +7141,54 @@
       "signature": "7664a41fe0079a2ed7a5e610fd28406575e16c4c73218d71fa6abdee09001f51"
     },
     {
+      "id": "search-95873234e66f84a4f2d78216",
+      "company": "Standard Chartered",
+      "title": "Coverage Banking Internship Programme Korea 2027",
+      "roles": [
+        "Coverage Banking"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Coverage-Banking-Internship-Programme-Korea-2027/59145-en_GB",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://jobs.standardchartered.com/job/Coverage-Banking-Internship-Programme-Korea-2027/59145-en_GB",
+      "official_url": "https://jobs.standardchartered.com/job/Coverage-Banking-Internship-Programme-Korea-2027/59145-en_GB",
+      "verification": "search_official_candidate",
+      "posted": "2026-10-01",
+      "deadline": "2026-12-31",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 마감 또는 별도 자격 검토",
+      "evidence": [
+        {
+          "source": "https://jobs.standardchartered.com/job/Coverage-Banking-Internship-Programme-Korea-2027/59145-en_GB",
+          "text": "공식 원문상 서울 10주 인턴. Corporate Coverage와 Financial Institutions Coverage는 한 공고 내 배치 팀."
+        },
+        {
+          "source": "https://jobs.standardchartered.com/job/Coverage-Banking-Internship-Programme-Korea-2027/59145-en_GB",
+          "text": "별도 조건: 졸업 전 마지막 학년의 직전 학년 재학생, 2027년 6월 인턴 및 2028년 7월 풀타임 근무 가능, 한국 내 영구 취업권 필요."
+        },
+        {
+          "source": "https://jobs.standardchartered.com/job/Coverage-Banking-Internship-Programme-Korea-2027/59145-en_GB",
+          "text": "재학생·휴학생 등 학적 조건 확인 필요"
+        },
+        {
+          "source": "https://jobs.standardchartered.com/job/Coverage-Banking-Internship-Programme-Korea-2027/59145-en_GB",
+          "text": "검색된 마감일: 2026-12-31 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-07T17:16:15+09:00",
+      "first_seen": "2026-12-07T17:16:15+09:00",
+      "history": [],
+      "identity": [
+        "standardchartered",
+        "https://jobs.standardchartered.com/job/Coverage-Banking-Internship-Programme-Korea-2027/59145-en_GB",
+        "coveragebanking",
+        ""
+      ],
+      "signature": "8af73885716b075816614fb173642d11d7674921c03a2cdbed72e197b496ecc7"
+    },
+    {
       "id": "search-59bb6e83941750ab56027d79",
       "company": "Standard Chartered",
       "title": "Global Markets Internship Programme Korea 2027",
@@ -6319,31 +7286,31 @@
     }
   ],
   "health": {
-    "attempted_at": "2026-12-06T16:36:54+09:00",
+    "attempted_at": "2026-12-07T17:16:15+09:00",
     "state": "partial",
     "mode": "web_search",
     "last_success": null,
-    "last_discovery": "2026-12-06T16:36:54+09:00",
-    "list_count": 18,
+    "last_discovery": "2026-12-07T17:16:15+09:00",
+    "list_count": 32,
     "counts": {
       "eligible": 0,
-      "review": 18,
-      "excluded": 2,
+      "review": 32,
+      "excluded": 4,
       "failed": 0,
-      "new": 9,
-      "changed": 9
+      "new": 18,
+      "changed": 16
     },
     "pending": 0,
     "errors": [
       "검색 기반 후보 수집: 전체 공고를 빠짐없이 확인한 것은 아닙니다.",
-      "국내 운용·증권·대체투자: 2026-12-06 한국시간 기준. 금투협 목록과 일부 상세, 이패스코리아 최신 채용 게시판, 여신금융협회 최신 회원사 목록은 확인하지 못했다. 딜매치·한국리츠협회 및 회사별 공식 채용은 일부만 확인해 누락 가능성이 있다. 접수 시작일만 보이는 경우 등록일을 비웠으며, 목록만 확인한 공고의 국내 근무지·세부 자격·조기마감 여부와 당일 마감 공고의 현재 접수 상태는 지원 전 재확인이 필요하다.",
-      "외국계·은행·보험·기타 금융: 2026-12-06 한국시간 기준 후보 검색이다. MUFG·Goldman Sachs·JPMorgan·Morgan Stanley 등의 일부 후보와 금융투자협회 개별 게시글, 국내 금융사 전체 채용 게시판을 확인하지 못해 누락 가능성이 있다. 등록일과 접수 시작일을 구분할 수 없는 경우 등록일을 비웠다. 공식 원문 미열람 건은 마감 변경·조기마감 여부를 확인하지 못했다."
+      "국내 운용·증권·대체투자: 한국시간 2026-12-07 기준 후보 목록. 금융투자협회 일부 상세를 열지 못해 파이낸셜 정션으로 보완했으며, 접수 시작일만 보이는 경우 등록일을 비웠습니다. 이패스코리아 최신 채용 목록, 여신금융협회 최신 회원사 공고, 딜매치·한국리츠협회·회사별 공식 채용 전체는 확인하지 못해 누락 가능성이 있습니다. 목록만 확인된 후보의 별도 자격, 근무지, 조기마감 여부와 당일 마감 시각은 추가 확인이 필요합니다.",
+      "외국계·은행·보험·기타 금융: 2026-12-07 한국시간 기준 공개 검색. 금투협 일부 개별 게시글과 국내 은행·보험·금융기관의 자체 채용 게시판을 전수 확인하지 못했다. Citi·HSBC·UBS의 적격 한국 공고와 Morgan Stanley의 신입 허용 조건은 확인하지 못했다. 공식 본문 미열람 및 마감일 미공개 후보는 접수 상태·별도 자격 재확인이 필요하다. 등록일이 불명확한 경우 접수 시작일이나 수정일로 대체하지 않았다. student_only와 early_close의 false는 해당 조건을 확인하지 못한 경우도 포함한다."
     ],
     "usage": {
-      "input_tokens": 85072,
-      "output_tokens": 7689,
+      "input_tokens": 88917,
+      "output_tokens": 11205,
       "cached_tokens": 4312,
-      "reasoning_tokens": 2610,
+      "reasoning_tokens": 2603,
       "search_calls": 12,
       "model": "gpt-6.2-sol",
       "reasoning_effort": "medium",
@@ -6353,10 +7320,10 @@
       {
         "group": "국내 운용·증권·대체투자",
         "usage": {
-          "input_tokens": 42482,
-          "output_tokens": 4077,
+          "input_tokens": 42372,
+          "output_tokens": 5094,
           "cached_tokens": 0,
-          "reasoning_tokens": 1241,
+          "reasoning_tokens": 1065,
           "search_calls": 6,
           "model": "gpt-6.2-sol",
           "reasoning_effort": "medium"
@@ -6364,20 +7331,20 @@
         "state": "complete",
         "counts": {
           "eligible": 0,
-          "review": 10,
-          "excluded": 2,
+          "review": 14,
+          "excluded": 4,
           "failed": 0,
-          "new": 3,
+          "new": 7,
           "changed": 7
         }
       },
       {
         "group": "외국계·은행·보험·기타 금융",
         "usage": {
-          "input_tokens": 42590,
-          "output_tokens": 3612,
+          "input_tokens": 46545,
+          "output_tokens": 6111,
           "cached_tokens": 4312,
-          "reasoning_tokens": 1369,
+          "reasoning_tokens": 1538,
           "search_calls": 6,
           "model": "gpt-6.2-sol",
           "reasoning_effort": "medium"
@@ -6385,11 +7352,11 @@
         "state": "complete",
         "counts": {
           "eligible": 0,
-          "review": 8,
+          "review": 20,
           "excluded": 0,
           "failed": 0,
-          "new": 6,
-          "changed": 2
+          "new": 11,
+          "changed": 9
         }
       }
     ],
@@ -6397,19 +7364,19 @@
   },
   "source": "복수 출처 웹 검색 (검색 결과 기반, 전체 수집 아님)",
   "detail_health": {
-    "attempted_at": "2026-12-06T16:39:03+09:00",
+    "attempted_at": "2026-12-07T17:19:00+09:00",
     "state": "complete",
-    "targets": 12,
-    "improved": 11,
-    "new_detail_links": 10,
+    "targets": 11,
+    "improved": 9,
+    "new_detail_links": 9,
     "with_file_links": 0,
     "batches": 2,
     "successful_batches": 2,
     "usage": {
-      "input_tokens": 126019,
-      "output_tokens": 7681,
+      "input_tokens": 121603,
+      "output_tokens": 7419,
       "search_calls": 18
     },
-    "limitations": "OK금융그룹 4건은 동일한 통합모집이다. 공식 공고 본문은 열리지 않아 공개 개별 게시글과 직무별 요강을 대조했다. 일부 게시글의 정규직 입사 연도는 인턴 일정과 맞지 않아 해당 연도 표기를 그대로 옮기지 않았다. ([pknujob.pknu.ac.kr](https://pknujob.pknu.ac.kr/42/37?action=view&bbsId=11&no=29617&utm_source=openai)) 한양증권은 회사·금융투자협회 상세 본문을 열지 / 금화저축은행은 대학 게시물에 실린 공고 이미지 본문을 확인했으며, 공식 개별 지원 URL은 확인하지 못했다. 에셋플러스자산운용은 공식 홈페이지 본문을 열람하지 못해 공개 개별 게시글을 사용했다. 운용지원·총무 개별 공고는 같은 사람인 통합 공고로 연결되며, 통합 공고 행은 입력의 대상 직무인 운용지원만 요약했다. 첨부 URL은 게시물에 표시된 주소이며 실제 다운로드 성공 여부는 확인하지 못했다. ([kunsan.ac.kr](https://"
+    "limitations": "에셋플러스 총무 단독 2건은 동일 공고이며, 통합 공고는 입력 모집부문인 총무를 중심으로 정리했다. 금융투자협회 본문을 열람하지 못한 건은 공개 개별 게시글로 대조했다. 총무 양식은 공개 게시글에 표시된 다운로드 주소이며 파일 자체는 열지 못했다. 리딩투자증권은 접수 경로별 마감 시각 표기가 달라 확인된 날짜만 기재했다. 금화저축은행은 대학 게시글에 첨부된 공고 이미지와 고용24 상세를 대조했으며, 회사 채용 목록은 개별 지원 주소로 넣지 않았 / 유안타증권 두 항목은 동일 공고다. 회사 지원 링크가 회사 홈페이지로 이동해 고용24와 인크루트의 개별 본문을 대조했다. ([work24.go.kr](https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=187024)) ING는 Workday 상단에 2026-12-09가 표시되지만, 공식"
   }
 }
