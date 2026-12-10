@@ -46,16 +46,65 @@ function status(j,v){const r=edit(j);r.snapshot=j;r.status=v;if(applied(v)&&!r.a
 function isSkipped(j){return rec(j).listHidden===true}
 function canScreen(j){return isSkipped(j)||data.jobs.some(x=>x.id===j.id)}
 function candidate(j){return effective(j)==='eligible'&&!isSkipped(j)}
-function visibleJob(j){return !j.archived&&(!filters.hide||!(applied(state(j))||state(j)==='검토 제외'||(days(j)!==null&&days(j)<0)))}
+// A recruitment campaign can have multiple role rows and different source titles.
+// This is a display-level relation, not a claim that every role was applied to.
+function campaignTitle(j){
+ const t=String(j.title||'').normalize('NFKC').replace(/채용\s*(?:연계|전환)형\s*인턴|공개\s*(?:채용|모집)|신입\s*사원/g,m=>/신입/.test(m)?'신입':'').replace(/공채/g,'');
+ return personalTitle({...j,title:t});
+}
+function campaignMatch(a,b){
+ if(!a||!b||!personalCompany(a)||personalCompany(a)!==personalCompany(b))return false;
+ if(a.id===b.id||(a.alias_ids||[]).includes(b.id)||(b.alias_ids||[]).includes(a.id))return true;
+ if(a.deadline&&b.deadline&&a.deadline!==b.deadline||a.posted&&b.posted&&a.posted!==b.posted)return false;
+ const x=campaignTitle(a),y=campaignTitle(b);
+ const dates=!!(a.deadline&&a.deadline===b.deadline||a.posted&&a.posted===b.posted);
+ const shared=[...jobLinks(a)].some(k=>jobLinks(b).has(k));
+ const broad=/^(?:20\d{2}(?:년도|년)?)?(?:상반기|하반기|동계|하계|상시|수시)?(?:각부문별|각부문|부문별)?신입(?:계약직|정규직|인턴)?$/;
+ // Matching specific titles or a dated company-wide intake; no company-only match.
+ if(x&&x===y&&(dates||shared))return true;
+ if(shared&&dates&&broad.test(x)&&broad.test(y))return true;
+ return false;
+}
+function submittedCampaign(j){
+ if(applied(state(j)))return true;
+ for(const [id,r] of Object.entries(store.records)){
+  if(!applied(r.status))continue;
+  const a=data.jobs.find(x=>x.id===id)||r.snapshot||store.manual.find(x=>x.id===id);
+  if(!a)continue;
+  // Preserve separate applications across different recruitment periods.
+  const d=String(r.appliedAt||'').slice(0,10);
+  if(d&&(j.posted&&d<j.posted||j.deadline&&d>j.deadline))continue;
+  if(campaignMatch(a,j))return true;
+ }
+ return false;
+}
+// Filter only the job dashboard, never erase applications or report records.
+function unsuitableLanguage(j){
+ if(j.language_fit==='written_ok')return false;
+ if(j.language_fit==='spoken_required')return true;
+ const req=[...(j.evidence||[]).map(x=>x.text||''),j.posting_details?.qualifications||'',j.posting_details?.duties||''].join(' ');
+ const foreign=/goldman\s*sachs|골드만삭스|mufg|미쓰비시ufj|deutsche\s*bank|도이치은행|soci[eé]t[eé]\s*g[eé]n[eé]rale|소시에테제네랄|bnp\s*paribas|비엔피파리바|bank\s*of\s*america|뱅크오브아메리카|standard\s*chartered|스탠다드차타드|j\.?\s*p\.?\s*morgan|morgan\s*stanley|모건스탠리|제이피모건|citibank|^citi$|씨티은행|hsbc|ubs|외국계/i.test(j.company||'');
+ const spoken=/(?:영어|외국어|english).{0,35}(?:원어민|네이티브|유창|능통|구두|회화|스피킹|oral|spoken|verbal|fluency|fluent|native|bilingual)|(?:원어민|네이티브|유창|능통|구두|회화|스피킹|oral|spoken|verbal|fluency|fluent|native|bilingual).{0,35}(?:영어|외국어|english)/i;
+ const written=/(?:영어|english|외국어).{0,25}(?:독해|문서|서면|작문|읽기|쓰기|reading|writing|written)|(?:독해|문서|서면|작문|읽기|쓰기|reading|writing|written).{0,25}(?:영어|english|외국어)/i;
+ if(spoken.test(req)&&!/(?:회화|구두|speaking|spoken).{0,12}(?:불필요|필요 없음|not required)/i.test(req)){
+  // A written-only high proficiency requirement is not a speaking requirement.
+  if(!written.test(req)||/(?:구두|회화|스피킹|oral|spoken|verbal|말하기|대화|영어\s*소통)/i.test(req))return true;
+ }
+ if(!foreign)return false;
+ if(written.test(req)&&!spoken.test(req))return false;
+ const role=[j.title,...(j.roles||[])].join(' ');
+ return /investment\s*banking|corporate\s*bank(?:ing)?|coverage\s*banking|global\s*markets|fx\s*trader|trading\s*trainee|wealth\s*&?\s*retail\s*banking|mergers\s*&?\s*acquisitions|\bMNC\b|global\s*investment\s*research|client\s*(?:service|coverage|relationship)|sales|세일즈|기업금융|트레이딩|고객\s*응대/i.test(role);
+}
+function visibleJob(j){return !j.archived&&!unsuitableLanguage(j)&&(!filters.hide||!(submittedCampaign(j)||state(j)==='검토 제외'||(days(j)!==null&&days(j)<0)))}
 // Count only current automatically collected role records, independent of search and view.
 function collectionCounts(){
   const n={total:0,remaining:0,applied:0,closed:0,hidden:0,excluded:0};
   for(const j of new Map(data.jobs.map(j=>[j.id,j])).values()){
     n.total++;
-    if(applied(state(j)))n.applied++;
+    if(submittedCampaign(j))n.applied++;
     else if(isSkipped(j))n.hidden++;
     else if(days(j)!==null&&days(j)<0||j.archived)n.closed++;
-    else if(state(j)==='검토 제외'||effective(j)==='excluded')n.excluded++;
+    else if(unsuitableLanguage(j)||state(j)==='검토 제외'||effective(j)==='excluded')n.excluded++;
     else n.remaining++;
   }
   return n;
@@ -93,7 +142,7 @@ function cleanKey(x){return String(x||'').normalize('NFKC').toLowerCase().replac
 function companyKey(j){return cleanKey(String(j.company||'').normalize('NFKC').replace(/주식회사|\(주\)|㈜|유한회사|\(유\)/g,''))||String(j.id)}
 function postingLink(raw){try{let u=new URL(raw);let host=u.hostname.toLowerCase().replace(/^www\./,'');let path=u.pathname.replace(/\/+$/,'')||'/';if(!['http:','https:'].includes(u.protocol))return '';if(host==='kofia.or.kr'||host==='m.kofia.or.kr'){let seq=u.searchParams.get('seq');return seq&&/view\.do$/.test(path)?'kofia:seq:'+seq:''}let idKeys=['p','articleNo','rec_idx','intB_idx','jobId','recruitId','seq','id','postingId'];let found=idKeys.find(k=>u.searchParams.has(k));if(found)return host+path+'?'+found+'='+u.searchParams.get(found);if(path==='/'||/\/(?:jobs|calendar|list(?:\.do)?|recruit(?:ment)?|careers|recruitList\.do)$/i.test(path)||/\/jobs\/company\//.test(path))return '';if(!/\/(?:job_posting|communityposts|recruitment|jobs|job|posting|recruit|careers|view)\/[^/]+/i.test(path))return '';return host+path}catch{return ''}}
 function jobLinks(j){return new Set([j.official_url,j.url,j.source_url].map(postingLink).filter(Boolean))}
-function samePosting(a,b){if(companyKey(a)!==companyKey(b))return false;if(a.id===b.id)return true;if(a.posted&&b.posted&&a.posted!==b.posted)return false;if(a.deadline&&b.deadline&&a.deadline!==b.deadline)return false;let links=jobLinks(a);if([...jobLinks(b)].some(v=>links.has(v)))return true;let sameTitle=cleanKey(a.title)&&cleanKey(a.title)===cleanKey(b.title);let sameDate=(a.posted&&b.posted&&a.posted===b.posted)||(a.deadline&&b.deadline&&a.deadline===b.deadline);return Boolean(sameTitle&&sameDate)}
+function samePosting(a,b){if(campaignMatch(a,b))return true;if(companyKey(a)!==companyKey(b))return false;if(a.id===b.id)return true;if(a.posted&&b.posted&&a.posted!==b.posted)return false;if(a.deadline&&b.deadline&&a.deadline!==b.deadline)return false;let links=jobLinks(a);if([...jobLinks(b)].some(v=>links.has(v)))return true;let sameTitle=cleanKey(a.title)&&cleanKey(a.title)===cleanKey(b.title);let sameDate=(a.posted&&b.posted&&a.posted===b.posted)||(a.deadline&&b.deadline&&a.deadline===b.deadline);return Boolean(sameTitle&&sameDate)}
 function groupPostings(js){const companies=new Map();for(const j of js){let key=companyKey(j);if(!companies.has(key))companies.set(key,{name:j.company||'회사 미확인',postings:[]});let c=companies.get(key);let g=c.postings.find(g=>g.jobs.every(x=>samePosting(x,j)));if(g)g.jobs.push(j);else c.postings.push({jobs:[j]})}return [...companies.values()]}
 const expandedPostings=new Set();let renderedPostingGroups=new Map();
 function postingKey(g){return g.jobs.map(j=>String(j.id)).sort()[0]}
@@ -146,7 +195,7 @@ const researchPrompt=j=>`다음 공고의 지원 준비용 조사 보고서를 �
 const prepareSorts=[['deadline','마감 임박순'],['company','회사명순'],['status','지원 상태순'],['report','조사 완료 우선']];
 let prepareSort='deadline',prepareExternal=null;
 try{const v=localStorage.getItem('career-prepare-sort-v1');if(prepareSorts.some(([k])=>k===v))prepareSort=v}catch{}
-function prepareCandidate(j){return !!j&&!j.archived&&candidate(j)&&['지원 예정','작성 중'].includes(state(j))&&!(days(j)<0)}
+function prepareCandidate(j){return !!j&&!j.archived&&!submittedCampaign(j)&&!unsuitableLanguage(j)&&candidate(j)&&['지원 예정','작성 중'].includes(state(j))&&!(days(j)<0)}
 function prepareRows(jobs,sort){const due=j=>{const n=days(j);return Number.isFinite(n)&&n>=0?n:Number.MAX_SAFE_INTEGER};const stage=j=>({'작성 중':0,'지원 예정':1,'미지원':2})[state(j)]??3;return jobs.filter(prepareCandidate).sort((a,b)=>{const d=due(a)-due(b),name=String(a.company||'').localeCompare(String(b.company||''),'ko'),s=stage(a)-stage(b),r=Number(hasSavedReport(b))-Number(hasSavedReport(a));return (sort==='company'?name:sort==='status'?s:sort==='report'?r:d)||d||name||String(a.id).localeCompare(String(b.id))})}
 function prepareView(){
  const rows=prepareRows(all(),prepareSort),active=job(),outside=active&&active.id===prepareExternal&&!prepareCandidate(active);
