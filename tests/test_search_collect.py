@@ -57,4 +57,26 @@ class SearchTests(unittest.TestCase):
         jobs,c=merge({'jobs':[a]},{'jobs':[row]},{OTHER},TODAY,NOW)
         self.assertEqual(len(jobs),1); self.assertEqual(c['new'],0); self.assertEqual(jobs[0]['id'],a['id'])
         self.assertEqual(deduplicate(jobs),jobs)
+
+    def test_title_company_prefix_and_date_range(self):
+        a=self.cv(company='우리자산신탁',title='채용연계형 인턴 모집',role='')
+        b=self.cv(company='우리자산신탁',title='[우리자산신탁] 채용연계형 인턴 모집 (12/4~12/13)',role='채용연계형 인턴',source_url=OTHER,official_url='')
+        self.assertTrue(same_job(a,b))
+        rows=deduplicate([a,b])
+        self.assertEqual(len(rows),1)
+        self.assertIn(next(j['id'] for j in (a,b) if j['id']!=rows[0]['id']),rows[0]['alias_ids'])
+    def test_title_and_role_suffixes(self):
+        a=self.cv(company='코리아에셋투자증권',title='내부회계관리팀 인턴사원 모집',role='내부회계관리팀')
+        b=self.cv(company='코리아에셋투자증권',title='[코리아에셋투자증권] 내부회계관리팀 인턴사원 모집',role='내부회계관리팀 인턴사원',source_url=OTHER,official_url='')
+        self.assertTrue(same_job(a,b))
+    def test_distinct_roles_in_group(self):
+        a=self.cv(title='각 부문별 신입 채용',role='해외영업')
+        b=self.cv(title='각 부문별 신입 채용',role='기관영업')
+        self.assertFalse(same_job(a,b))
+        self.assertFalse(same_job(a,self.cv(title='각 부문별 신입 채용',role='')))
+    def test_recruitment_location_distinction(self):
+        a=self.cv(title='[주식리서치] 동계 체험형 인턴 채용',role='주식리서치')
+        b=self.cv(title='[주식리서치(전주사무소)] 동계 체험형 인턴 채용',role='주식리서치(전주사무소)',source_url=OTHER,official_url='')
+        self.assertFalse(same_job(a,b))
+
 if __name__=='__main__': unittest.main()
