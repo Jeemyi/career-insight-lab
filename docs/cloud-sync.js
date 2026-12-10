@@ -31,6 +31,7 @@ async function cloudSync(prefer=''){if(!cloudEnabled()||!researchURL||!accessTok
     if(!sameCloud(merged.data,remote.data)){try{committed=await api('/api/personal',{method:'POST',body:JSON.stringify({revision:remote.revision,data:merged.data})})}catch(e){if(e.message.includes('다른 기기의 변경'))continue;throw e}}
     if(!active())return;const current=cloudSnapshot();const final=cloudMerge(before,current,committed.data,'local').data;const changed=!sameCloud(current,final);
     if(!cloudApply(final)||!cloudSetBase(committed.data))throw Error('브라우저 저장 공간 부족 · 개인 백업 필요');
+    migrateAliasRecords();
     cloudConflicts=[];cloudLast=new Date().toLocaleTimeString('ko-KR');cloudLabel('동기화 완료 · '+cloudLast);if(!sameCloud(final,committed.data))cloudAgain=true;
     if(changed){const el=document.activeElement;if(el&&['INPUT','TEXTAREA','SELECT'].includes(el.tagName)){cloudDeferredRender=true}else render();if(page==='prepare'){restoredResearch.clear();if(job())restoreResearch(job())}}
     return;

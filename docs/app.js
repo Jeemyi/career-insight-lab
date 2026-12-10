@@ -5,9 +5,40 @@ const filterVersion=6;const defaultFilters=()=>({view:'eligible',q:'',role:'',hi
 let data={jobs:[],health:{state:'not_run'}}, page='jobs', selected=null, tab='research', limit=40, filters={...defaultFilters(),...store.filters};if(store.filterVersion!==filterVersion){filters={...filters,view:['eligible','new','star','soon','skipped'].includes(filters.view)?filters.view:'eligible',role:'',sort:filters.sort==='deadline'?'deadline':'posted'};store.filters={...filters};store.filterVersion=filterVersion;try{localStorage.setItem(KEY,JSON.stringify(store))}catch{}}
 const statusList=['미지원','지원 예정','작성 중','지원완료','서류합격','면접예정','최종합격','불합격','검토 제외'];const applied=s=>['지원완료','서류합격','면접예정','최종합격','불합격'].includes(s);const navs={jobs:'채용공고',applications:'지원 관리',prepare:'지원 준비',materials:'내 자료',settings:'설정'};
 function save(){try{localStorage.setItem(KEY,JSON.stringify(store));cloudSchedule();return true}catch{toast('저장 공간 부족 또는 브라우저 저장 제한. 백업을 내려받으세요.');return false}}function toast(t){$('toast').textContent=t;$('toast').style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').style.display='none',2600)}
-function all(){const aliases=new Set(data.jobs.flatMap(j=>j.alias_ids||[]));const m=new Map(data.jobs.map(j=>[j.id,j]));for(const j of store.manual)m.set(j.id,j);for(const [id,r] of Object.entries(store.records))if(!m.has(id)&&!aliases.has(id)&&r.snapshot)m.set(id,{...r.snapshot,archived:true});return [...m.values()]}
-// Preserve old records in backups; copy missing fields to surviving IDs once.
-function migrateAliasRecords(){let changed=false;for(const j of data.jobs){let aliases=(j.alias_ids||[]).filter(id=>store.records[id]);if(!aliases.length)continue;let current=store.records[j.id];let done=new Set(current?.migratedAliases||[]);let todo=aliases.filter(id=>!done.has(id));if(!todo.length)continue;let r=current||{snapshot:j};for(const id of todo){let old=store.records[id];for(const [k,v] of Object.entries(old)){if(k==='snapshot'||k==='migratedAliases')continue;if(k==='star'||k==='read'){r[k]=Boolean(r[k]||v);continue}if(r[k]===undefined||r[k]===''||r[k]===null||(k==='status'&&r[k]==='미지원'))r[k]=v}done.add(id)}r.snapshot=j;r.migratedAliases=[...done];store.records[j.id]=r;changed=true}if(changed)save()}
+// Link personal snapshots to one unambiguous live vacancy; never delete original records.
+function personalCore(v){return cleanKey(v).replace(/채용공고|채용연계형|채용전환형|체험형|인턴사원|인턴|신입사원|신입|경력직|경력|계약직|정규직|담당자|직무|분야|직원|사원|모집|채용|지원자|지원$/g,'')}
+function personalTitle(j){let t=String(j.title||'').normalize('NFKC').replace(/\d{1,2}\s*[/.월]\s*\d{1,2}(?:일)?(?:까지|마감)?/g,'').replace(/주식회사|\(주\)|㈜|유한회사|\(유\)/g,'');t=cleanKey(t);for(const c of [companyKey(j),cleanKey(j.company),companyKey(j)==='아이엠증권'?'im증권':''].sort((a,b)=>b.length-a.length)){if(c&&t.startsWith(c)){t=t.slice(c.length);break}}return t.replace(/채용공고|채용안내|공개채용|공개모집|채용|모집|공고|담당자|팀원|직원|사원/g,'')}
+function personalCompany(j){let k=companyKey(j);return ({im증권:'아이엠증권',mufgbank서울지점:'mufg',mufgbank:'mufg'})[k]||k}
+function personalRoles(j){return [...new Set((j.roles||[]).map(personalCore).filter(x=>x.length>=3&&!/^(?:본사|종합직|각부문|전체|미확인|지원직무미확인|\d+개월)$/.test(x)))]}
+function personalMatch(a,b,r){
+ if(!a||!b||personalCompany(a)!==personalCompany(b))return false;
+ if((a.deadline&&b.deadline&&a.deadline!==b.deadline)||(a.posted&&b.posted&&a.posted!==b.posted))return false;
+ const day=String(r?.appliedAt||'').slice(0,10);if(day&&(b.posted&&day<b.posted||b.deadline&&day>b.deadline))return false;
+ const ta=personalTitle(a),tb=personalTitle(b),ra=personalRoles(a),rb=personalRoles(b);
+ const exact=ta&&ta===tb, shared=[...jobLinks(a)].some(x=>jobLinks(b).has(x));
+ const dates=!!(a.deadline&&a.deadline===b.deadline||a.posted&&a.posted===b.posted);
+ const timely=!!(day&&b.deadline&&day<=b.deadline&&Date.parse(b.deadline)-Date.parse(day)<=30*86400000&&(!b.posted||day>=b.posted));
+ const multi=/각\s*부문|부문별|여러\s*직무/.test(a.title+' '+b.title)||[a,b].some(j=>(j.roles||[]).length>1||(j.roles||[]).some(x=>/\s[/,]\s|,\s/.test(x)));
+ const role=ra.some(x=>rb.includes(x));
+ if(ra.length&&rb.length&&!role&&!(exact&&!multi&&ra.some(x=>tb.includes(x))&&rb.some(x=>tb.includes(x))))return false;
+ if(multi&&(!role||ra.length!==rb.length))return false;
+ if(shared&&(role||exact&&!multi))return true;
+ if(dates&&(exact||role))return true;
+ // Gmail records often have no dates except actual submission day. Require a
+ // specific role or a sufficiently descriptive title, never employer alone.
+ if(timely&&(role||exact&&ta.length>=7&&!multi))return true;
+ return false;
+}
+function linkPersonalJobs(){
+ const live=data.jobs,known=new Set(live.flatMap(j=>[j.id,...(j.alias_ids||[])]));
+ for(const [id,r] of Object.entries(store.records)){
+  if(known.has(id)||!r?.snapshot)continue;
+  const hits=live.filter(j=>personalMatch(r.snapshot,j,r));
+  if(hits.length===1){const j=hits[0];j.alias_ids=[...new Set([...(j.alias_ids||[]),id])];known.add(id)}
+ }
+}
+function all(){const aliases=new Set(data.jobs.flatMap(j=>j.alias_ids||[]));const m=new Map(data.jobs.map(j=>[j.id,j]));for(const j of store.manual)if(!aliases.has(j.id))m.set(j.id,j);for(const [id,r] of Object.entries(store.records))if(!m.has(id)&&!aliases.has(id)&&r.snapshot)m.set(id,{...r.snapshot,archived:true});return [...m.values()]}
+function migrateAliasRecords(){linkPersonalJobs();let changed=false;for(const j of data.jobs){let aliases=(j.alias_ids||[]).filter(id=>store.records[id]);if(!aliases.length)continue;let current=store.records[j.id];let done=new Set(current?.migratedAliases||[]);let todo=aliases.filter(id=>!done.has(id));if(!todo.length)continue;let r=current||{snapshot:j};for(const id of todo){let old=store.records[id];if(applied(old.status)&&!applied(r.status)){r.status=old.status;if(old.appliedAt)r.appliedAt=old.appliedAt;if(old.appliedVia)r.appliedVia=old.appliedVia}for(const [k,v] of Object.entries(old)){if(k==='snapshot'||k==='migratedAliases')continue;if(k==='star'||k==='read'||k==='listHidden'){r[k]=Boolean(r[k]||v);continue}if(r[k]===undefined||r[k]===''||r[k]===null||(k==='status'&&r[k]==='미지원'))r[k]=v}done.add(id)}r.snapshot=j;r.migratedAliases=[...done];store.records[j.id]=r;changed=true}if(changed)save()}
 function job(){return all().find(j=>j.id===selected)}function rec(j){return store.records[j.id]||{}}function edit(j){return store.records[j.id]||(store.records[j.id]={snapshot:j,status:'미지원',star:false})}function set(j,k,v){const r=edit(j);r.snapshot=j;r[k]=v;save();return r}function effective(j){const decision=rec(j).decision||j.status||'review';return decision==='excluded'?'excluded':'eligible'}function deadline(j){return rec(j).deadline||j.deadline}function days(j){const d=deadline(j);return d?Math.round((Date.parse(d)-Date.parse(today()))/86400000):null}function dtext(j){let d=days(j);return d===null?(j.deadline_type==='rolling'?'채용 시 마감':'미확인'):d<0?'마감':d===0?'D-day':'D-'+d}function state(j){return rec(j).status||'미지원'}function options(a,v){return a.map(x=>`<option ${x===v?'selected':''} value="${esc(x)}">${esc(x)}</option>`).join('')}
 function btn(label,action,extra='',cls=''){return `<button class="${cls}" data-act="${action}" ${extra}>${esc(label)}</button>`}function go(p,explicit=false){page=p;if(p==='prepare'){if(!explicit)restorePrepareSelection();else prepareExternal=job()&&!prepareCandidate(job())?selected:null;rememberPrepare();}location.hash=p;render();if(p==='prepare')restoreResearch(job());if(p==='applications'||p==='prepare')loadApplicationReports()}let mobileListScroll=0;const isMobileJobs=()=>window.matchMedia("(max-width: 900px)").matches;function open(id){const mobile=page==='jobs'&&isMobileJobs();if(mobile&&!selected)mobileListScroll=window.scrollY;selected=id;let j=job();if(j)set(j,'read',true);render();if(mobile)window.scrollTo(0,0);autoPosting(j)}function closeJob(){selected=null;render();if(page==='jobs'&&isMobileJobs())requestAnimationFrame(()=>window.scrollTo(0,mobileListScroll))}
 function status(j,v){const r=edit(j);r.snapshot=j;r.status=v;if(applied(v)&&!r.appliedAt)r.appliedAt=now();if(!applied(v))delete r.appliedAt;save();render()}
@@ -15,7 +46,7 @@ function status(j,v){const r=edit(j);r.snapshot=j;r.status=v;if(applied(v)&&!r.a
 function isSkipped(j){return rec(j).listHidden===true}
 function canScreen(j){return isSkipped(j)||data.jobs.some(x=>x.id===j.id)}
 function candidate(j){return effective(j)==='eligible'&&!isSkipped(j)}
-function visibleJob(j){return !filters.hide||!(applied(state(j))||state(j)==='검토 제외'||(days(j)!==null&&days(j)<0)||j.archived)}
+function visibleJob(j){return !j.archived&&(!filters.hide||!(applied(state(j))||state(j)==='검토 제외'||(days(j)!==null&&days(j)<0)))}
 // Count only current automatically collected role records, independent of search and view.
 function collectionCounts(){
   const n={total:0,remaining:0,applied:0,closed:0,hidden:0,excluded:0};
