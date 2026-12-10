@@ -292,7 +292,7 @@ def title_key(j):
     t=re.sub(r'\d{1,2}\s*[/.월]\s*\d{1,2}(?:\s*일)?(?:\s*(?:까지|마감))?','',t)
     t=re.sub(r'주식회사|\(주\)|㈜|유한회사|\(유\)', '',t)
     t=norm(t)
-    for c in {company_key(j),norm(j.get('company')), 'im증권' if company_key(j)=='아이엠증권' else ''}:
+    for c in sorted({company_key(j),norm(j.get('company')), 'im증권' if company_key(j)=='아이엠증권' else ''},key=len,reverse=True):
         if c and t.startswith(c): t=t[len(c):]; break
     return re.sub(r'채용공고|채용안내|직원모집|사원모집|공개채용|공개모집|채용|모집|공고|담당자|팀원|직원|사원','',t)
 
@@ -324,9 +324,9 @@ def near_seen(a,b):
 
 def same_job(a,b):
     if not company_key(a) or company_key(a)!=company_key(b): return False
-    if a.get('id')==b.get('id') or a.get('id') in b.get('alias_ids',[]) or b.get('id') in a.get('alias_ids',[]): return True
     if a.get('deadline') and b.get('deadline') and a['deadline']!=b['deadline']: return False
     if a.get('posted') and b.get('posted') and a['posted']!=b['posted']: return False
+    if a.get('id')==b.get('id') or a.get('id') in b.get('alias_ids',[]) or b.get('id') in a.get('alias_ids',[]): return True
     ta,tb=title_key(a),title_key(b)
     ra,rb=role_core(a),role_core(b)
     same_title=bool(ta and ta==tb)
@@ -346,6 +346,10 @@ def same_job(a,b):
         return False
     if same_title:
         return bool(shared or dates or (near_seen(a,b) and (title_specific(ta) or ra and rb)))
+    # Different sources often omit a generic hiring suffix; a single known role
+    # plus a corroborated date can identify the same vacancy.
+    if not multi and not ra and not rb and dates and ta and tb and (ta in tb or tb in ta) and min(len(ta),len(tb))>=4:
+        return True
     if role_overlap(ra,rb) and (shared or dates):
         # Different role labels can be a prefix/suffix, but do not combine two
         # different named roles with only a common company or broad category.
@@ -364,7 +368,12 @@ def combine(a,b):
     # Keep the existing oldest identity; never discard source links or alias IDs.
     best=max((a,b),key=lambda j:(j.get('verification')=='search_official_candidate',bool(posting_link(j.get('url'))),bool(j.get('posted')),j.get('checked_at') or ''))
     j=dict(best)
-    if not j.get('roles'): j['roles']=a.get('roles') or b.get('roles') or []
+    if not role_core(j):
+        precise=next((x for x in (a,b) if role_core(x)),None)
+        if precise: j['roles']=precise.get('roles') or []
+    for field in ('posted','deadline'):
+        if not j.get(field): j[field]=a.get(field) or b.get(field) or j.get(field)
+    if j.get('deadline'): j['deadline_type']='date'
     j['id']=a['id']; j['first_seen']=min(x for x in (a.get('first_seen'),b.get('first_seen')) if x) if a.get('first_seen') or b.get('first_seen') else ''
     j['checked_at']=max(a.get('checked_at') or '',b.get('checked_at') or '')
     j['alias_ids']=sorted((set(a.get('alias_ids',[]))|set(b.get('alias_ids',[]))|{b['id']})-{a['id']})
@@ -397,7 +406,8 @@ def merge(old,parsed,sources,today,now):
         if prev and prev.get('posted') and j.get('posted') and prev['posted']!=j['posted']:
             j['id']='search-'+digest(j['identity']+[j['posted']])[:24]; prev=existing.get(j['id'])
         if not prev:
-            matches=[p for p in existing.values() if same_job(p,j)]
+            aliases=[p for p in existing.values() if j['id'] in p.get('alias_ids',[]) and same_job(p,j)]
+            matches=aliases or [p for p in existing.values() if same_job(p,j)]
             if len(matches)==1: prev=matches[0]
         if prev:
             incoming=j
