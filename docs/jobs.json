@@ -1,6 +1,221 @@
 {
   "jobs": [
     {
+      "id": "search-c3c606c697fdf6791f529457",
+      "company": "유진자산운용",
+      "title": "[유진자산운용] 채권운용본부 ESG리서치팀 신규직원 채용 공고",
+      "roles": [
+        "ESG 리서치팀 (사원~과장급)"
+      ],
+      "url": "https://eugene.recruiter.co.kr/career/jobs/137061",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://eugene.recruiter.co.kr/career/jobs/137061",
+      "official_url": "https://eugene.recruiter.co.kr/career/jobs/137061",
+      "verification": "search_official_candidate",
+      "posted": "",
+      "deadline": "2026-12-31",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 마감 또는 별도 자격 검토",
+      "evidence": [
+        {
+          "source": "https://eugene.recruiter.co.kr/career/jobs/137061",
+          "text": "유진그룹 공식 상세에 신입·경력 병행 명시. 신용분석·리서치 중심이며 영어 회화 필수 조건 없음."
+        },
+        {
+          "source": "https://eugene.recruiter.co.kr/career/jobs/137061",
+          "text": "별도 조건: 경제·경영·재무 관련 전공 또는 금융권 리서치 경력 필요. 금융업계 경험 및 관련 자격 우대. 채용 시 조기마감."
+        },
+        {
+          "source": "https://eugene.recruiter.co.kr/career/jobs/137061",
+          "text": "조기마감 가능"
+        },
+        {
+          "source": "https://eugene.recruiter.co.kr/career/jobs/137061",
+          "text": "검색된 마감일: 2026-12-31 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-27T14:48:12+09:00",
+      "first_seen": "2026-12-27T14:48:12+09:00",
+      "history": [],
+      "identity": [
+        "유진자산운용",
+        "https://eugene.recruiter.co.kr/career/jobs/137061",
+        "esg리서치팀사원과장급",
+        ""
+      ],
+      "language_fit": "written_ok",
+      "signature": "856038ccfd51cf178bd453983ece137921839ebed7c562aea03779e34bd4869c",
+      "detail_attempted_at": "2026-12-27T14:50:52+09:00"
+    },
+    {
+      "id": "search-8354eea9c8bac698eebe91d6",
+      "company": "키움캐피탈",
+      "title": "키움캐피탈 신입사원 공개채용",
+      "roles": [
+        "투자금융 / 기업금융 / 경영기획"
+      ],
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": "2027-01-03",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
+          "text": "회사 명의 공개 상세 공고에 서울 영등포 근무, 6주 평가 후 정규직 전환 검토 명시."
+        },
+        {
+          "source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
+          "text": "별도 조건: 4년제 대학 학위 이상(2027년 2월 졸업예정자 포함). 공개 플랫폼에 조기마감 가능 안내. 공식 세부 요건 미확인."
+        },
+        {
+          "source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
+          "text": "조기마감 가능"
+        },
+        {
+          "source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
+          "text": "검색된 마감일: 2027-01-03 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-27T14:48:12+09:00",
+      "first_seen": "2026-12-27T14:48:12+09:00",
+      "history": [],
+      "identity": [
+        "키움캐피탈",
+        "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
+        "투자금융기업금융경영기획",
+        ""
+      ],
+      "signature": "02c50b3740afe8ad405f2a2dd712efbbb748d040183558c3b76f22d51eb9e991",
+      "detail_attempted_at": "2026-12-27T14:50:52+09:00",
+      "posting_details": {
+        "source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
+        "checked_at": "2026-12-27T14:50:52+09:00",
+        "duties": "투자금융: 상품 결성·집행·사후관리. 기업금융: 기업여신·담보대출·PF 검토·실행·사후관리. 경영관리: 자금·유동성, 공시·예산·실적 관리, AI 활용 업무 개선.",
+        "qualifications": "국내외 4년제 대학 학위 이상(2027년 2월 졸업예정자 포함), 해외여행 결격사유 없음, 해당자는 병역필 또는 면제.",
+        "preferred": "직무 관련 자격증·전공(상경·이공·금융공학 등), 영어 능통자, 취업지원대상자 및 장애인 우대.",
+        "conditions": "서울 여의도, 6주 계약직 인턴. 세전 월 250만원(식대 포함), 08:30~18:00, 유연근무제. 평가에 따라 정규직 전환, 미전환 시 계약 종료.",
+        "process": "채용사이트 온라인 접수(마감일 23:59). 서류→1차 면접→2차 면접→6주 인턴십→정규직 전환 평가. 증빙서류는 서류 합격자에게 별도 안내."
+      },
+      "detail_url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192"
+    },
+    {
+      "id": "search-5c7781a34d44fa9822d8ec5c",
+      "company": "카카오뱅크",
+      "title": "연체채권 협력사 운영 담당자 (계약직)",
+      "roles": [
+        "연체채권 협력사 운영 담당자"
+      ],
+      "url": "https://recruit.kakaobank.com/jobs/275990?recruitClassName=HIGHLIGHT+%EC%B1%84%EC%9A%A9",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://recruit.kakaobank.com/jobs/275990?recruitClassName=HIGHLIGHT+%EC%B1%84%EC%9A%A9",
+      "official_url": "https://recruit.kakaobank.com/jobs/275990?recruitClassName=HIGHLIGHT+%EC%B1%84%EC%9A%A9",
+      "verification": "search_official_candidate",
+      "posted": "",
+      "deadline": "2027-01-04",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 마감 또는 별도 자격 검토",
+      "evidence": [
+        {
+          "source": "https://recruit.kakaobank.com/jobs/275990?recruitClassName=HIGHLIGHT+%EC%B1%84%EC%9A%A9",
+          "text": "공식 개별 공고에 1월 4일 23:59 마감. 은행·저축은행 근무 경험은 필수가 아닌 우대."
+        },
+        {
+          "source": "https://recruit.kakaobank.com/jobs/275990?recruitClassName=HIGHLIGHT+%EC%B1%84%EC%9A%A9",
+          "text": "별도 조건: 12개월 풀타임 근무 가능해야 함. 협력사 문의 대응이 있으나 필수 영어 회화 조건은 확인되지 않음."
+        },
+        {
+          "source": "https://recruit.kakaobank.com/jobs/275990?recruitClassName=HIGHLIGHT+%EC%B1%84%EC%9A%A9",
+          "text": "검색된 마감일: 2027-01-04 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-27T14:48:12+09:00",
+      "first_seen": "2026-12-27T14:48:12+09:00",
+      "history": [],
+      "identity": [
+        "카카오뱅크",
+        "https://recruit.kakaobank.com/jobs/275990?recruitClassName=HIGHLIGHT+%EC%B1%84%EC%9A%A9",
+        "연체채권협력사운영담당자",
+        ""
+      ],
+      "signature": "c1707a0a6c5ff6da89b6c83663b65ae5ba5af65688ae0ddd5181453224ed95a7",
+      "detail_attempted_at": "2026-12-27T14:50:52+09:00"
+    },
+    {
+      "id": "search-2315db1cce01959e31ad9be9",
+      "company": "부국증권",
+      "title": "[부국증권] 금융솔루션부문 신입 채용 공고",
+      "roles": [
+        "금융솔루션부문(채권 중개 및 운용)"
+      ],
+      "url": "https://kr.indeed.com/q-%EA%B8%88%EC%9C%B5-%EC%9D%B8%ED%84%B4-l-%EC%9D%B8%EC%B2%9C-%EC%8B%A0%ED%98%84%EB%8F%99-%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.html?l=%EC%9D%B8%EC%B2%9C+%EC%8B%A0%ED%98%84%EB%8F%99&q=%EA%B8%88%EC%9C%B5+%EC%9D%B8%ED%84%B4",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://kr.indeed.com/q-%EA%B8%88%EC%9C%B5-%EC%9D%B8%ED%84%B4-l-%EC%9D%B8%EC%B2%9C-%EC%8B%A0%ED%98%84%EB%8F%99-%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.html?l=%EC%9D%B8%EC%B2%9C+%EC%8B%A0%ED%98%84%EB%8F%99&q=%EA%B8%88%EC%9C%B5+%EC%9D%B8%ED%84%B4",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": "2026-12-31",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://kr.indeed.com/q-%EA%B8%88%EC%9C%B5-%EC%9D%B8%ED%84%B4-l-%EC%9D%B8%EC%B2%9C-%EC%8B%A0%ED%98%84%EB%8F%99-%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.html?l=%EC%9D%B8%EC%B2%9C+%EC%8B%A0%ED%98%84%EB%8F%99&q=%EA%B8%88%EC%9C%B5+%EC%9D%B8%ED%84%B4",
+          "text": "공개 공고에 신입 사원급 계약직, 전공 제한 없음, 12월 31일 17시 마감 명시."
+        },
+        {
+          "source": "https://kr.indeed.com/q-%EA%B8%88%EC%9C%B5-%EC%9D%B8%ED%84%B4-l-%EC%9D%B8%EC%B2%9C-%EC%8B%A0%ED%98%84%EB%8F%99-%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.html?l=%EC%9D%B8%EC%B2%9C+%EC%8B%A0%ED%98%84%EB%8F%99&q=%EA%B8%88%EC%9C%B5+%EC%9D%B8%ED%84%B4",
+          "text": "별도 조건: 금융 관련 규정상 결격사유가 없어야 함. 금융기관 경력·금융자격증 우대. 공식 원문과 정확한 근무지 미확인."
+        },
+        {
+          "source": "https://kr.indeed.com/q-%EA%B8%88%EC%9C%B5-%EC%9D%B8%ED%84%B4-l-%EC%9D%B8%EC%B2%9C-%EC%8B%A0%ED%98%84%EB%8F%99-%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.html?l=%EC%9D%B8%EC%B2%9C+%EC%8B%A0%ED%98%84%EB%8F%99&q=%EA%B8%88%EC%9C%B5+%EC%9D%B8%ED%84%B4",
+          "text": "검색된 마감일: 2026-12-31 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [
+        {
+          "name": "부국증권 입사지원서 양식.docx",
+          "url": null,
+          "status": "파일 주소 미확인 · 원문 확인"
+        }
+      ],
+      "checked_at": "2026-12-27T14:48:12+09:00",
+      "first_seen": "2026-12-27T14:48:12+09:00",
+      "history": [],
+      "identity": [
+        "부국증권",
+        "https://kr.indeed.com/q-%EA%B8%88%EC%9C%B5-%EC%9D%B8%ED%84%B4-l-%EC%9D%B8%EC%B2%9C-%EC%8B%A0%ED%98%84%EB%8F%99-%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.html?l=%EC%9D%B8%EC%B2%9C+%EC%8B%A0%ED%98%84%EB%8F%99&q=%EA%B8%88%EC%9C%B5+%EC%9D%B8%ED%84%B4",
+        "금융솔루션부문채권중개및운용",
+        ""
+      ],
+      "signature": "caaea926a13634d6860409507857bbbb2c54567847bb3af35aaf3e97e98ad06b",
+      "detail_attempted_at": "2026-12-27T14:50:52+09:00",
+      "posting_details": {
+        "source": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43658&srchFr=&srchTo=&srchTp=&srchWord=",
+        "checked_at": "2026-12-27T14:50:52+09:00",
+        "duties": "채권 중개 및 운용.",
+        "qualifications": "신입 사원급. 전공 제한 없으며 학력·졸업 시기 요건은 명시되지 않음. 금융 관련 규정상 채용 결격사유가 없어야 함.",
+        "preferred": "국가보훈대상자, 금융기관 경력자, 금융 관련 자격증 보유자 우대.",
+        "conditions": "계약직, 서울 여의도 부국증권 본사 근무.",
+        "process": "17시까지 지정 양식을 이메일(master@bookook.co.kr)로 제출. 파일명에 성명·부서명 기재. 서류→면접→채용검진→합격 발표."
+      },
+      "detail_url": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43658&srchFr=&srchTo=&srchTp=&srchWord="
+    },
+    {
       "id": "search-f50366e7bc8174cd1377adb3",
       "company": "미래손해사정",
       "title": "[KB손해보험] 인보험 서면심사/접수입력/세부입력 신입 및 경력 채용",
@@ -62,14 +277,14 @@
     {
       "id": "search-e4ef9941d4788ca8793be894",
       "company": "케이알투자증권",
-      "title": "[케이알투자증권] 채권부문 전략금융본부 인턴(채권세틀업무) 채용",
+      "title": "채권부문 전략금융본부 인턴(채권세틀업무) 채용",
       "roles": [
         "채권부문 전략금융본부 인턴(채권세틀업무)"
       ],
-      "url": "https://financial-junction.com/jobs/calendar",
+      "url": "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc",
       "apply_url": null,
       "source": "복수 출처 웹 검색",
-      "source_url": "https://financial-junction.com/jobs/calendar",
+      "source_url": "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc",
       "official_url": "",
       "verification": "search_review",
       "posted": "",
@@ -89,19 +304,46 @@
         {
           "source": "https://financial-junction.com/jobs/calendar",
           "text": "검색된 마감일: 2027-01-08 (시각 별도 확인)"
+        },
+        {
+          "source": "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc",
+          "text": "서울 영등포 근무 인턴. 공개 공고에 경력무관, 채권 결제·전산 입력·문서관리 업무로 표시."
+        },
+        {
+          "source": "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc",
+          "text": "별도 조건: MS Office 활용능력 우수자 관련 조건이 기재됨. 공식 개별 원문은 미확인."
+        },
+        {
+          "source": "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc",
+          "text": "검색된 마감일: 2027-01-08 (시각 별도 확인)"
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-26T14:55:09+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-26T14:55:09+09:00",
-      "history": [],
+      "history": [
+        {
+          "title": "[케이알투자증권] 채권부문 전략금융본부 인턴(채권세틀업무) 채용",
+          "deadline": "2027-01-08",
+          "status": "review",
+          "at": "2026-12-26T14:55:09+09:00"
+        }
+      ],
       "identity": [
         "케이알투자증권",
-        "https://financial-junction.com/jobs/calendar",
+        "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc",
         "채권부문전략금융본부인턴채권세틀업무",
-        "2027-01-08"
+        ""
       ],
-      "signature": "db97f7932d85ccffb6785c22bd5ac2ffcc99529e35a0e046f9055280be991e48"
+      "language_fit": "written_ok",
+      "signature": "b850871fe40bf71e999a4df7b24b60372fe0cb3b708b60eef29ce013b91f6cd8",
+      "alias_ids": [
+        "search-bd0e19c8bcbc6b4b978261a9"
+      ],
+      "alternate_urls": [
+        "https://financial-junction.com/jobs/calendar",
+        "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc"
+      ]
     },
     {
       "id": "search-f65e7cf6fb7c0167afc1e503",
@@ -181,6 +423,22 @@
         {
           "source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
           "text": "검색된 마감일: 2027-01-03 (시각 별도 확인)"
+        },
+        {
+          "source": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190197",
+          "text": "고용24 상세에 서울 근무 투자금융 부문 신입 채용형 인턴 명시."
+        },
+        {
+          "source": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190197",
+          "text": "별도 조건: 4년제 대학 졸업자 또는 2027년 2월 졸업예정자. 6주 인턴. 회사 원문의 추가 자격과 영어 요건 미확인."
+        },
+        {
+          "source": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190197",
+          "text": "검색된 마감일: 2027-01-03 (시각 별도 확인)"
+        },
+        {
+          "source": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190197",
+          "text": "고용24 상세에 서울 근무 기업금융 부문 신입 채용형 인턴 명시. 부동산 PF 포함."
         }
       ],
       "attachments": [
@@ -190,16 +448,29 @@
           "status": "파일 주소 미확인 · 원문 확인"
         }
       ],
-      "checked_at": "2026-12-25T15:01:58+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-25T15:01:58+09:00",
-      "history": [],
+      "history": [
+        {
+          "title": "키움캐피탈 신입사원 공개채용",
+          "deadline": "2027-01-03",
+          "status": "review",
+          "at": "2026-12-25T15:01:58+09:00"
+        },
+        {
+          "title": "키움캐피탈 신입사원 공개채용",
+          "deadline": "2027-01-03",
+          "status": "review",
+          "at": "2026-12-27T14:48:12+09:00"
+        }
+      ],
       "identity": [
         "키움캐피탈",
         "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
         "투자금융기업금융경영관리",
         ""
       ],
-      "signature": "8224c30da8b3798ae93aa9a7b0b21ed01138047cc6eec8e2272384fd4989736c",
+      "signature": "d63c6c3fee3c832e56d42096c12d351568fd3c3cc66ff5cefec4e6df61945dc1",
       "detail_attempted_at": "2026-12-25T15:03:54+09:00",
       "posting_details": {
         "source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
@@ -210,7 +481,16 @@
         "conditions": "서울 영등포구, 6주 채용형 인턴. 세전 월 250만원(식대 포함·일할 계산), 평일 08:30~18:00. 평가 우수자만 정규직 전환.",
         "process": "채용사이트 온라인 접수. 서류→1차 면접→2차 면접→6주 인턴십→평가 후 정규직 전환. 증빙서류는 서류합격자에게 별도 안내."
       },
-      "detail_url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192"
+      "detail_url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
+      "language_fit": "unknown",
+      "alias_ids": [
+        "search-28c29d723c7d0d9fd0570459",
+        "search-e9e278f5faf65888dfcb1533"
+      ],
+      "alternate_urls": [
+        "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192",
+        "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190197"
+      ]
     },
     {
       "id": "search-f9b198b48429973f5c25b7f0",
@@ -343,12 +623,13 @@
         "데이터센터운영관리자",
         "2027-01-04"
       ],
-      "signature": "951336c69f49a0bcb4c2454401158bbf25f44093767258bcd2747aee00906193"
+      "signature": "951336c69f49a0bcb4c2454401158bbf25f44093767258bcd2747aee00906193",
+      "detail_attempted_at": "2026-12-27T14:50:52+09:00"
     },
     {
       "id": "search-28756090e685ab97410536c4",
       "company": "메리츠대체투자운용",
-      "title": "투자운용본부 채용공고 (인턴, 사원, 대리급)",
+      "title": "[메리츠대체투자운용(주)] 투자운용본부 채용공고 (인턴, 사원, 대리급 ~27.01.03)",
       "roles": [
         "투자운용본부"
       ],
@@ -366,11 +647,11 @@
       "evidence": [
         {
           "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43677",
-          "text": "금융투자협회 개별 공고에 인턴 모집과 마감일 명시. 사원·대리급은 후보에서 제외."
+          "text": "금융투자협회 회원사 게시글에 투자운용본부 인턴 모집과 1월 3일 마감 명시. 경력직은 후보에서 제외."
         },
         {
           "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43677",
-          "text": "별도 조건: 해외출장 결격사유 없어야 함. 투자자산운용사·MS Office 숙련 우대. 인턴 세부 자격과 영어 회화 수준 미확인."
+          "text": "별도 조건: 해외 출장 결격사유 없어야 함. MS Office 능숙자·투자자산운용사 우대. 인턴 세부 자격과 영어 회화 조건은 미확인."
         },
         {
           "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43677",
@@ -378,17 +659,29 @@
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-24T15:07:43+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-24T15:07:43+09:00",
-      "history": [],
+      "history": [
+        {
+          "title": "투자운용본부 채용공고 (인턴, 사원, 대리급)",
+          "deadline": "2027-01-03",
+          "status": "review",
+          "at": "2026-12-24T15:07:43+09:00"
+        },
+        {
+          "title": "[메리츠대체투자운용(주)] 투자운용본부 채용공고 (인턴, 사원, 대리급 ~27.01.03)",
+          "deadline": "2027-01-03",
+          "status": "review",
+          "at": "2026-12-27T14:48:12+09:00"
+        }
+      ],
       "identity": [
         "메리츠대체투자운용",
         "https://www.kofia.or.kr/brd/m_96/view.do?seq=43677",
         "투자운용본부",
         ""
       ],
-      "signature": "2c77c23de00cfd04f0cf7f66d53375e6b2d8134c363b7343f285dfd3eb08e77c",
-      "detail_attempted_at": "2026-12-25T15:03:54+09:00",
+      "signature": "2a701a1e66f35678beda655e9c0b159b9817ebecff5ec1d6ae7cbe393eb30d79",
       "posting_details": {
         "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43677",
         "checked_at": "2026-12-25T15:03:54+09:00",
@@ -398,7 +691,8 @@
         "conditions": "인턴·사원·대리급 모집. 급여는 회사 내규에 따르며, 인턴 기간과 근무시간은 공고에 명시되지 않음.",
         "process": "이력서·자기소개서(국문 또는 영문, 자유양식, PDF)를 meritzaim@meritz.co.kr 또는 우편으로 마감일까지 제출. 서류→1차 실무면접→2차 임원면접."
       },
-      "detail_url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43677"
+      "detail_url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43677",
+      "detail_attempted_at": "2026-12-25T15:03:54+09:00"
     },
     {
       "id": "search-163675a925495cd4b297e554",
@@ -588,15 +882,15 @@
       "company": "와이드크릭자산운용",
       "title": "[와이드크릭자산운용] 투자운용부문 PM&IR팀 전환형인턴 채용공고 (~12/31)",
       "roles": [
-        "투자운용부문 PM&IR팀"
+        "투자운용부문 Portfolio Management & Investor Relations팀 인턴"
       ],
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664",
+      "url": "https://dealmatch.kr/en-us/communityposts/6ca759e0-1ff1-46c5-b9a3-3662b0acf403/?page=1",
       "apply_url": null,
       "source": "복수 출처 웹 검색",
-      "source_url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664",
+      "source_url": "https://dealmatch.kr/en-us/communityposts/6ca759e0-1ff1-46c5-b9a3-3662b0acf403/?page=1",
       "official_url": "",
       "verification": "search_review",
-      "posted": "",
+      "posted": "2026-12-23",
       "deadline": "2026-12-31",
       "deadline_type": "date",
       "status": "review",
@@ -625,6 +919,26 @@
         {
           "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664",
           "text": "검색된 마감일: 2026-12-31 (시각 별도 확인)"
+        },
+        {
+          "source": "https://dealmatch.kr/en-us/communityposts/6ca759e0-1ff1-46c5-b9a3-3662b0acf403/?page=1",
+          "text": "딜매치 개별 게시글에 PM&IR팀 전환형 인턴과 12월 31일 자정 마감 명시."
+        },
+        {
+          "source": "https://dealmatch.kr/en-us/communityposts/6ca759e0-1ff1-46c5-b9a3-3662b0acf403/?page=1",
+          "text": "별도 조건: 영문 투자설명서 작성·검토와 LP 대응이 함께 기재됨. 영어 회화 필수 여부 및 세부 자격 미확인."
+        },
+        {
+          "source": "https://dealmatch.kr/en-us/communityposts/6ca759e0-1ff1-46c5-b9a3-3662b0acf403/?page=1",
+          "text": "검색된 마감일: 2026-12-31 (시각 별도 확인)"
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664",
+          "text": "금융투자협회 회원사 개별 게시글에 PM&IR팀 전환형 인턴과 12월 31일 마감 명시."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664",
+          "text": "별도 조건: 학적·필수 자격과 IR 업무에서 영어 회화가 필요한지는 미확인."
         }
       ],
       "attachments": [
@@ -634,7 +948,7 @@
           "status": "파일 주소 미확인 · 원문 확인"
         }
       ],
-      "checked_at": "2026-12-26T14:55:09+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-23T15:02:30+09:00",
       "history": [
         {
@@ -647,21 +961,29 @@
           "title": "[와이드크릭자산운용] 투자운용부문 PM&IR팀 전환형인턴 채용공고 (~12/31)",
           "deadline": "2026-12-31",
           "status": "review",
-          "at": "2026-12-23T15:02:30+09:00"
+          "at": "2026-12-26T14:55:09+09:00"
+        },
+        {
+          "title": "[와이드크릭자산운용] 투자운용부문 PM&IR팀 전환형인턴 채용공고 (~12/31)",
+          "deadline": "2026-12-31",
+          "status": "review",
+          "at": "2026-12-27T14:48:12+09:00"
         }
       ],
       "identity": [
         "와이드크릭자산운용",
-        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664",
-        "투자운용부문pmir팀",
+        "https://dealmatch.kr/en-us/communityposts/6ca759e0-1ff1-46c5-b9a3-3662b0acf403/?page=1",
+        "투자운용부문portfoliomanagementinvestorrelations팀인턴",
         ""
       ],
-      "signature": "42a6601edae5d4ea2ff4fd681aeb1b947b4016aad7ed1b3ebd037108cab1c1e7",
+      "signature": "815e1826e533bc1781d9d966a61b9e9d228fb7eb646db7c5a7bd12e7e5ba1df9",
       "language_fit": "unknown",
       "alias_ids": [
+        "search-777728e5e954cc4bfefaf47c",
         "search-78d82f8982cd0456c5c0ff9d"
       ],
       "alternate_urls": [
+        "https://dealmatch.kr/en-us/communityposts/6ca759e0-1ff1-46c5-b9a3-3662b0acf403/?page=1",
         "https://financial-junction.com/jobs/calendar",
         "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664"
       ],
@@ -771,114 +1093,6 @@
         ""
       ],
       "signature": "49a53d206a1b1110160de35736adf3fdf28d12ca89b6b290ed5030831e9e7615"
-    },
-    {
-      "id": "search-6ff4bdca622074def64bd66b",
-      "company": "에프앤자산평가",
-      "title": "평가사업본부(주식파생실) 인턴직원 채용",
-      "roles": [
-        "평가사업본부 주식파생실"
-      ],
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
-      "apply_url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55905045&view_type=etc",
-      "source": "복수 출처 웹 검색",
-      "source_url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
-      "official_url": "",
-      "verification": "search_review",
-      "posted": "",
-      "deadline": "2027-01-03",
-      "deadline_type": "date",
-      "status": "review",
-      "reason": "추가 확인 필요 · 원문 검색 미확인",
-      "evidence": [
-        {
-          "source": "https://www.fnpricing.com/fr/pc/recruitPost/list",
-          "text": "회사 공식 채용 목록에 12월 22일 접수 시작, 1월 3일 마감, 접수중으로 표시."
-        },
-        {
-          "source": "https://www.fnpricing.com/fr/pc/recruitPost/list",
-          "text": "별도 조건: 공식 목록만 열람. 상세 근무지·학력·전공·언어 조건 미확인."
-        },
-        {
-          "source": "https://www.fnpricing.com/fr/pc/recruitPost/list",
-          "text": "검색된 마감일: 2027-01-03 (시각 별도 확인)"
-        },
-        {
-          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
-          "text": "신입 인턴 명시. 장외파생 평가데이터 산출·검증 및 시장데이터 관리 중심."
-        },
-        {
-          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
-          "text": "별도 조건: 4년제 대학 또는 대학원 졸업(예정)자. 관련 전공·프로그래밍 이해·금융 자격증은 우대."
-        },
-        {
-          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
-          "text": "검색된 마감일: 2027-01-03 (시각 별도 확인)"
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "공개 채용 달력에서 12월 22일 시작으로 표시된 인턴 공고와 마감일 확인. ([financial-junction.com](https://financial-junction.com/jobs/calendar))"
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 개별 원문 미열람. 정확한 근무지, 학적·자격 및 접수 상태 재확인 필요."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "검색된 마감일: 2027-01-03 (시각 별도 확인)"
-        }
-      ],
-      "attachments": [
-        {
-          "name": "FnP_입사지원양식.doc",
-          "url": null,
-          "status": "파일 주소 미확인 · 원문 확인"
-        }
-      ],
-      "checked_at": "2026-12-26T14:55:09+09:00",
-      "first_seen": "2026-12-23T15:02:30+09:00",
-      "history": [
-        {
-          "title": "에프앤자산평가 평가사업본부(주식파생실) 인턴사원 채용(~27/01/03)",
-          "deadline": "2027-01-03",
-          "status": "review",
-          "at": "2026-12-23T15:02:30+09:00"
-        },
-        {
-          "title": "평가사업본부(주식파생실) 인턴직원 채용",
-          "deadline": "2027-01-03",
-          "status": "review",
-          "at": "2026-12-24T15:07:43+09:00"
-        }
-      ],
-      "identity": [
-        "에프앤자산평가",
-        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
-        "평가사업본부주식파생실",
-        ""
-      ],
-      "language_fit": "written_ok",
-      "signature": "e9c86068a9e03993194edf37b100bcc7d41117deff3fdaa87c41a8660988f3f1",
-      "alias_ids": [
-        "search-96d39497af7dd23580683575",
-        "search-f98137f47d60d3fdc93bc75d"
-      ],
-      "alternate_urls": [
-        "https://financial-junction.com/jobs/calendar",
-        "https://www.fnpricing.com/fr/pc/recruitPost/list",
-        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655"
-      ],
-      "detail_attempted_at": "2026-12-26T14:57:34+09:00",
-      "posting_details": {
-        "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
-        "checked_at": "2026-12-26T14:57:34+09:00",
-        "duties": "주식·ETF 스왑, TRS 등 장외파생상품의 평가 데이터 산출·검증과 시장 데이터 수집·관리.",
-        "qualifications": "신입 대상. 4년제 대학 또는 대학원 졸업자·졸업예정자.",
-        "preferred": "수학·통계학·산업공학·금융수학·금융공학 전공, 금융상품 평가모형 이해, MS Office 활용, VBA·파이썬 이해, 금융 자격증 우대.",
-        "conditions": "서울 강서구 근무 인턴. 급여는 회사 내규에 따르며, 건강검진·교육훈련비·지정식당 식비 지원 등이 제공됨.",
-        "process": "사람인 또는 7215351@fnpricing.com으로 이력서·자기소개서·성적증명서 제출. 지원서 상단에 부문 기재. 서류 → 면접 → 최종합격."
-      },
-      "detail_url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655"
     },
     {
       "id": "search-6b9a33ff60893ef9fbd88e69",
@@ -1131,10 +1345,18 @@
         {
           "source": "https://financial-junction.com/jobs/calendar",
           "text": "별도 조건: 12월 개별 공고 미열람. 근무지·학적·영어 회화 요건 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션 달력의 금융투자협회 연계 공고에 인턴 및 12월 28일 마감 표시."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 개별 상세 미확인. 근무지·세부 지원자격·실제 영어 회화 비중 미확인."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-23T15:02:30+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-22T15:45:39+09:00",
       "history": [
         {
@@ -1142,6 +1364,12 @@
           "deadline": "2026-12-28",
           "status": "review",
           "at": "2026-12-22T15:45:39+09:00"
+        },
+        {
+          "title": "[보고펀드자산운용]글로벌대체투자부문 인턴 채용 공고",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-23T15:02:30+09:00"
         },
         {
           "title": "[보고펀드자산운용]글로벌대체투자부문 인턴 채용 공고",
@@ -1156,7 +1384,7 @@
         "글로벌대체투자부문",
         "2026-12-28"
       ],
-      "signature": "fd3cf3a51b1a61908b7e965076fda77d140c106da98e21e4f47b6e560f18d743",
+      "signature": "85b7e84275f98ba34762b6cc26960f8169b0c63336d9a0063d92984b6eac134a",
       "language_fit": "unknown",
       "alias_ids": [
         "search-f8337f0bd912c97394642fd5"
@@ -1477,6 +1705,187 @@
       "detail_url": "https://dealmatch.kr/en-us/communityposts/52b82cf0-dd5a-49d9-8005-682f10e6dac9/?page=1"
     },
     {
+      "id": "search-6ff4bdca622074def64bd66b",
+      "company": "에프앤자산평가",
+      "title": "에프앤자산평가 평가사업본부(주식파생실) 인턴직원 채용(~27/01/03)",
+      "roles": [
+        "평가사업본부 [주식파생실]"
+      ],
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+      "apply_url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55905045&view_type=etc",
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "2026-12-22",
+      "deadline": "2027-01-03",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://www.fnpricing.com/fr/pc/recruitPost/list",
+          "text": "회사 공식 채용 목록에 12월 22일 접수 시작, 1월 3일 마감, 접수중으로 표시."
+        },
+        {
+          "source": "https://www.fnpricing.com/fr/pc/recruitPost/list",
+          "text": "별도 조건: 공식 목록만 열람. 상세 근무지·학력·전공·언어 조건 미확인."
+        },
+        {
+          "source": "https://www.fnpricing.com/fr/pc/recruitPost/list",
+          "text": "검색된 마감일: 2027-01-03 (시각 별도 확인)"
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+          "text": "신입 인턴 명시. 장외파생 평가데이터 산출·검증 및 시장데이터 관리 중심."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+          "text": "별도 조건: 4년제 대학 또는 대학원 졸업(예정)자. 관련 전공·프로그래밍 이해·금융 자격증은 우대."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+          "text": "검색된 마감일: 2027-01-03 (시각 별도 확인)"
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "공개 채용 달력에서 12월 22일 시작으로 표시된 인턴 공고와 마감일 확인. ([financial-junction.com](https://financial-junction.com/jobs/calendar))"
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 개별 원문 미열람. 정확한 근무지, 학적·자격 및 접수 상태 재확인 필요."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "검색된 마감일: 2027-01-03 (시각 별도 확인)"
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+          "text": "상세 공고에 신입 인턴 명시. 평가데이터 산출·검증 중심이며 영어 회화 필수 조건은 기재되지 않음."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+          "text": "별도 조건: 4년제 대학 또는 대학원 졸업·졸업예정자. 관련 전공·프로그래밍·금융 자격증은 우대."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+          "text": "금융투자협회 회원사 개별 게시글에서 주식파생실 인턴 모집과 1월 3일 제출기한 확인."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+          "text": "별도 조건: 문서 또는 발표로 의견을 표현할 수 있는 사람을 명시. 학적·필수 자격과 영어 회화 조건은 미확인."
+        }
+      ],
+      "attachments": [
+        {
+          "name": "FnP_입사지원양식.doc",
+          "url": null,
+          "status": "파일 주소 미확인 · 원문 확인"
+        }
+      ],
+      "checked_at": "2026-12-27T14:48:12+09:00",
+      "first_seen": "2026-12-23T15:02:30+09:00",
+      "history": [
+        {
+          "title": "에프앤자산평가 평가사업본부(주식파생실) 인턴사원 채용(~27/01/03)",
+          "deadline": "2027-01-03",
+          "status": "review",
+          "at": "2026-12-23T15:02:30+09:00"
+        },
+        {
+          "title": "평가사업본부(주식파생실) 인턴직원 채용",
+          "deadline": "2027-01-03",
+          "status": "review",
+          "at": "2026-12-24T15:07:43+09:00"
+        },
+        {
+          "title": "평가사업본부(주식파생실) 인턴직원 채용",
+          "deadline": "2027-01-03",
+          "status": "review",
+          "at": "2026-12-26T14:55:09+09:00"
+        },
+        {
+          "title": "에프앤자산평가 평가사업본부(주식파생실) 인턴직원 채용(~27/01/03)",
+          "deadline": "2027-01-03",
+          "status": "review",
+          "at": "2026-12-27T14:48:12+09:00"
+        }
+      ],
+      "identity": [
+        "에프앤자산평가",
+        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+        "평가사업본부주식파생실",
+        ""
+      ],
+      "language_fit": "written_ok",
+      "signature": "8bf6ede66131d88475709cec73434e675158ef82eb177d2fd536e04c0e2d3515",
+      "alias_ids": [
+        "search-96d39497af7dd23580683575",
+        "search-f98137f47d60d3fdc93bc75d"
+      ],
+      "alternate_urls": [
+        "https://financial-junction.com/jobs/calendar",
+        "https://www.fnpricing.com/fr/pc/recruitPost/list",
+        "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655"
+      ],
+      "posting_details": {
+        "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+        "checked_at": "2026-12-26T14:57:34+09:00",
+        "duties": "주식·ETF 스왑, TRS 등 장외파생상품의 평가 데이터 산출·검증과 시장 데이터 수집·관리.",
+        "qualifications": "신입 대상. 4년제 대학 또는 대학원 졸업자·졸업예정자.",
+        "preferred": "수학·통계학·산업공학·금융수학·금융공학 전공, 금융상품 평가모형 이해, MS Office 활용, VBA·파이썬 이해, 금융 자격증 우대.",
+        "conditions": "서울 강서구 근무 인턴. 급여는 회사 내규에 따르며, 건강검진·교육훈련비·지정식당 식비 지원 등이 제공됨.",
+        "process": "사람인 또는 7215351@fnpricing.com으로 이력서·자기소개서·성적증명서 제출. 지원서 상단에 부문 기재. 서류 → 면접 → 최종합격."
+      },
+      "detail_url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+      "detail_attempted_at": "2026-12-26T14:57:34+09:00"
+    },
+    {
+      "id": "search-4b5905a7d3d47e2b1423b863",
+      "company": "주택도시보증공사",
+      "title": "2027년 상반기 주택도시보증공사 체험형 청년인턴 채용공고",
+      "roles": [
+        "경영전략 / 금융·기금·안심신탁 / 자산관리 / 사회형평전형"
+      ],
+      "url": "https://www.khug.or.kr/hug/web/ci/re/cire000051.jsp?articleId=38841&currentPage=1&id=1171&mode=S&t_title=%EA%B2%8C%EC%8B%9C%EB%AC%BC+%EC%9D%BD%EA%B8%B0+%282027%EB%85%84+%EC%83%81%EB%B0%98%EA%B8%B0+%EC%A3%BC%ED%83%9D%EB%8F%84%EC%8B%9C%EB%B3%B4%EC%A6%9D%EA%B3%B5%EC%82%AC+%EC%B2%B4%ED%97%98%ED%98%95+%EC%B2%AD%EB%85%84%EC%9D%B8%ED%84%B4+%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0%29",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://job.alio.go.kr/recruitview.do?idx=308283",
+      "official_url": "https://www.khug.or.kr/hug/web/ci/re/cire000051.jsp?articleId=38841&currentPage=1&id=1171&mode=S&t_title=%EA%B2%8C%EC%8B%9C%EB%AC%BC+%EC%9D%BD%EA%B8%B0+%282027%EB%85%84+%EC%83%81%EB%B0%98%EA%B8%B0+%EC%A3%BC%ED%83%9D%EB%8F%84%EC%8B%9C%EB%B3%B4%EC%A6%9D%EA%B3%B5%EC%82%AC+%EC%B2%B4%ED%97%98%ED%98%95+%EC%B2%AD%EB%85%84%EC%9D%B8%ED%84%B4+%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0%29",
+      "verification": "search_review",
+      "posted": "2026-12-22",
+      "deadline": "2026-12-31",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://job.alio.go.kr/recruitview.do?idx=308283",
+          "text": "공사 공식 게시일 12월 22일. ALIO에 체험형 청년인턴 132명, 서울 등 국내 근무로 공시."
+        },
+        {
+          "source": "https://job.alio.go.kr/recruitview.do?idx=308283",
+          "text": "별도 조건: 마감일 기준 만 15~34세(제대군인 상한 예외). 입사예정일부터 근무 가능해야 함. 전형별 추가 자격 미확인."
+        },
+        {
+          "source": "https://job.alio.go.kr/recruitview.do?idx=308283",
+          "text": "검색된 마감일: 2026-12-31 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-27T14:48:12+09:00",
+      "first_seen": "2026-12-27T14:48:12+09:00",
+      "history": [],
+      "identity": [
+        "주택도시보증공사",
+        "https://www.khug.or.kr/hug/web/ci/re/cire000051.jsp?articleId=38841&currentPage=1&id=1171&mode=S&t_title=%EA%B2%8C%EC%8B%9C%EB%AC%BC+%EC%9D%BD%EA%B8%B0+%282027%EB%85%84+%EC%83%81%EB%B0%98%EA%B8%B0+%EC%A3%BC%ED%83%9D%EB%8F%84%EC%8B%9C%EB%B3%B4%EC%A6%9D%EA%B3%B5%EC%82%AC+%EC%B2%B4%ED%97%98%ED%98%95+%EC%B2%AD%EB%85%84%EC%9D%B8%ED%84%B4+%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0%29",
+        "경영전략금융기금안심신탁자산관리사회형평전형",
+        ""
+      ],
+      "signature": "a9ac4542227b3be0b90da901e6c34112fd9454f89dd7e62740784dae8bd2236b",
+      "detail_attempted_at": "2026-12-27T14:50:52+09:00"
+    },
+    {
       "id": "search-296ade46c702725c124645b8",
       "company": "데브시스터즈벤처스",
       "title": "[데브시스터즈벤처스] 관리팀 채용 공고(재공고)",
@@ -1614,10 +2023,18 @@
         {
           "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43639",
           "text": "검색된 마감일: 2027-01-20 (시각 별도 확인)"
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43639",
+          "text": "금융투자협회 회원사 개별 게시글에서 사업개발팀 인턴 모집 확인. 공개 일정에 1월 20일 마감 표시."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43639",
+          "text": "별도 조건: 학적·졸업시기·별도 자격과 영어 회화 조건 미확인."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-26T14:55:09+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-22T15:45:39+09:00",
       "history": [
         {
@@ -1642,7 +2059,7 @@
           "title": "[신한자산운용] 사업개발팀 채용(인턴)",
           "deadline": "2027-01-20",
           "status": "review",
-          "at": "2026-12-24T15:07:43+09:00"
+          "at": "2026-12-26T14:55:09+09:00"
         }
       ],
       "identity": [
@@ -1651,7 +2068,7 @@
         "사업개발팀",
         ""
       ],
-      "signature": "65ba13b41ccb72d9d640fb79a99b505c09ce51d62a76b83975f7233db407dba7",
+      "signature": "520f2035ecd87101fd5043ec32bf585328e1d1448137d37db87c37b20dda8997",
       "language_fit": "written_ok",
       "alias_ids": [
         "search-1c02bd938d2bd7e6b5025a17",
@@ -1859,10 +2276,22 @@
         {
           "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3459&sm=3_2&type=R",
           "text": "별도 조건: 학력·필수 자격증·외국어 등 상세 자격 미확인."
+        },
+        {
+          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&po_no=3459&sm=3_2&type=R",
+          "text": "한국벤처캐피탈협회 상세에 서울 근무 신입 심사역과 1월 22일 마감 명시."
+        },
+        {
+          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&po_no=3459&sm=3_2&type=R",
+          "text": "별도 조건: 주 5일 풀타임. 졸업예정자는 수습 6개월. 유관 인턴·근무 경력 및 관련 자격은 우대. 영어 회화 요건 미확인."
+        },
+        {
+          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&po_no=3459&sm=3_2&type=R",
+          "text": "검색된 마감일: 2027-01-22 (시각 별도 확인)"
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-26T14:55:09+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-22T15:45:39+09:00",
       "history": [
         {
@@ -1882,6 +2311,12 @@
           "deadline": "2027-01-22",
           "status": "review",
           "at": "2026-12-25T15:01:58+09:00"
+        },
+        {
+          "title": "타임웍스인베스트먼트㈜ 심사역(신입) 채용",
+          "deadline": "2027-01-22",
+          "status": "review",
+          "at": "2026-12-26T14:55:09+09:00"
         }
       ],
       "identity": [
@@ -1890,16 +2325,18 @@
         "심사역신입",
         ""
       ],
-      "signature": "d9724089cadacb0962169f299c69abe6d894f0fb432a9d730b04538230021ebb",
+      "signature": "650a642bee570c7b216ed3ee4f07300fff54e6d3dce71873d673a7661bc20588",
       "language_fit": "written_ok",
       "alias_ids": [
         "search-0e218062048fbe2068ebe213",
-        "search-1bed8f8cfc3385ba0ae82628"
+        "search-1bed8f8cfc3385ba0ae82628",
+        "search-73f59b32002d512fa51cef17"
       ],
       "alternate_urls": [
         "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&sm=3_2",
         "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&sm=3_2%2F1000",
-        "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3459&sm=3_2&type=R"
+        "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3459&sm=3_2&type=R",
+        "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&po_no=3459&sm=3_2&type=R"
       ]
     },
     {
@@ -2738,10 +3175,18 @@
         {
           "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43612",
           "text": "별도 조건: 별도 학적·필수 자격과 업무상 영어 회화 요구 수준 미확인."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43612",
+          "text": "금융투자협회 회원사 개별 게시글에서 주식운용본부 인턴 모집 확인. 공개 일정에 1월 15일 마감 표시."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43612",
+          "text": "별도 조건: 학적·졸업시기·별도 자격과 영어 회화 조건 미확인."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-26T14:55:09+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-18T14:26:18+09:00",
       "history": [
         {
@@ -2791,6 +3236,12 @@
           "deadline": "2027-01-15",
           "status": "review",
           "at": "2026-12-26T14:55:09+09:00"
+        },
+        {
+          "title": "주식운용본부 인턴 채용공고",
+          "deadline": "2027-01-15",
+          "status": "review",
+          "at": "2026-12-26T14:55:09+09:00"
         }
       ],
       "identity": [
@@ -2800,7 +3251,7 @@
         ""
       ],
       "language_fit": "written_ok",
-      "signature": "e26226ffe305ad933fdec942eda7540da5caeb5f415fee259b0fba06195327cd",
+      "signature": "37013ac9805bab53afc22ea66d9432446279d930790f2846441cd95e0eacc50d",
       "alias_ids": [
         "search-1b99a1081e6fa8f12c8e2d25",
         "search-1ecf24f34a31d465ae1267fc",
@@ -3239,10 +3690,22 @@
         {
           "source": "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&sm=3_2",
           "text": "별도 조건: 개별 공고 미열람. 마감일·현재 접수 여부·근무지·학적·언어 조건 미확인."
+        },
+        {
+          "source": "https://roadshow.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3455&sm=3_2&type=R",
+          "text": "한국벤처캐피탈협회 상세에 투자 심사역 인턴 2명과 12월 31일 마감 명시."
+        },
+        {
+          "source": "https://roadshow.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3455&sm=3_2&type=R",
+          "text": "별도 조건: 2027년 1월 25일~7월 24일 풀타임 필수. 전공 무관. 영어회화와 인턴 경험은 우대이며 실제 회화 비중 미확인."
+        },
+        {
+          "source": "https://roadshow.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3455&sm=3_2&type=R",
+          "text": "검색된 마감일: 2026-12-31 (시각 별도 확인)"
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-22T15:45:39+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-17T14:54:00+09:00",
       "history": [
         {
@@ -3268,6 +3731,12 @@
           "deadline": "2026-12-31",
           "status": "review",
           "at": "2026-12-21T14:42:35+09:00"
+        },
+        {
+          "title": "한국투자파트너스(주) 심사역 인턴 채용",
+          "deadline": "2026-12-31",
+          "status": "review",
+          "at": "2026-12-22T15:45:39+09:00"
         }
       ],
       "identity": [
@@ -3276,13 +3745,15 @@
         "투자심사역인턴",
         ""
       ],
-      "signature": "9f2a7cc2e6e2d72fa679009870c11acaef994165141e1589444b939fdc1dbe8e",
+      "signature": "a844b9f60dbc44ebfc40149d6d9e4c4c04f1b24f314768bd56793e8520efa0a0",
       "language_fit": "unknown",
       "alias_ids": [
+        "search-16d74b12d3593ab4b1be8b35",
         "search-73d476cdfda9813e04863fba",
         "search-f933e1cdf10f982d3ae62d22"
       ],
       "alternate_urls": [
+        "https://roadshow.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3455&sm=3_2&type=R",
         "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&sm=3_2",
         "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3455&sm=3_2&type=R",
         "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&po_no=3455&sm=3_2&type=R"
@@ -3399,216 +3870,6 @@
         "process": "첨부 양식 작성 후 hanais.recruit@hanafn.com으로 제출. 서류 → 실무전형 → 인성검사 → 임원면접 → 최종 합격. 조기 마감 가능."
       },
       "detail_url": "https://kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43531&srchFr=&srchTo=&srchTp=0&srchWord=%ED%95%98%EB%82%98%ED%8E%80%EB%93%9C%EC%84%9C%EB%B9%84%EC%8A%A4"
-    },
-    {
-      "id": "search-eeb28484a469043a240e707b",
-      "company": "와이앤피자산운용",
-      "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
-      "roles": [
-        "부동산 투자본부"
-      ],
-      "url": "https://financial-junction.com/jobs/calendar",
-      "apply_url": null,
-      "source": "복수 출처 웹 검색",
-      "source_url": "https://financial-junction.com/jobs/calendar",
-      "official_url": "",
-      "verification": "search_review",
-      "posted": "",
-      "deadline": "2026-12-28",
-      "deadline_type": "date",
-      "status": "review",
-      "reason": "추가 확인 필요 · 원문 검색 미확인",
-      "evidence": [
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션 공채 달력에서 부동산 투자본부 채용전환형 인턴과 12월 28일 마감을 확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 금투협 상세 미열람. 학적·졸업·자격증·언어 조건 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "검색된 마감일: 2026-12-28 (시각 별도 확인)"
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션에 채용전환형 인턴 및 12월 28일 마감 표시. 개별 원문 미열람."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 개별 원문 미열람으로 근무지·학적·필수 자격·언어 조건 및 조기마감 여부 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션 달력에 채용전환형 인턴으로 표시. 표시된 접수기간은 12월 15~28일."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 금융투자협회 상세 미열람. 근무지·별도 자격·영어 조건·조기마감 여부 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션에 부동산 투자본부 채용전환형 인턴으로 표시."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 금융투자협회 상세 미열람. 학적·자격증·운전·언어 요건과 조기마감 여부 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "금융투자협회 연결 채용 달력에 채용전환형 인턴 및 12월 15일~28일 일정 표시."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 개별 원문 미열람. 근무지, 학적·졸업 조건, 필수 자격 및 조기마감 여부 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션 공채 달력에 채용전환형 인턴, 접수 시작 12월 15일로 표시."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 상세 원문 미열람. 근무지·학적·필수 자격 및 조기마감 여부 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션 달력에 채용전환형 인턴 및 12월 28일 마감 표기. 금투협 상세 열람 실패."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 상세 원문 미열람으로 학적·필수 자격·근무지·어학 조건 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션 달력에 채용전환형 인턴 및 12월 28일 마감 표시. 개별 상세 공고 미열람."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 학적·졸업시기·필수 자격·근무지·언어 조건 및 조기마감 여부 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션 달력에서 부동산 투자본부 채용전환형 인턴과 12월 28일 마감 확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 개별 원문 미열람. 근무지·학적·운전·자격증·언어 조건 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "금융투자협회 공고를 연결한 공개 달력에 12월 15일~28일 접수 채용전환형 인턴으로 표시. 상세 원문 미열람."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 근무지, 학적, 경력, 영어 요건 및 마감일 원문 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션에 채용전환형 인턴 및 12월 28일 마감으로 표시. 상세 원문 미열람."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 세부 지원자격과 영어 요건 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "공개 채용 달력의 12월 15~28일 접수 구간에 채용전환형 인턴으로 표시."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 금융투자협회 개별 게시글 미열람. 근무지·학적·자격증·언어 조건 미확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "파이낸셜 정션의 금융투자협회 연계 목록에서 부동산 투자본부 채용전환형 인턴과 마감일 확인."
-        },
-        {
-          "source": "https://financial-junction.com/jobs/calendar",
-          "text": "별도 조건: 개별 공고 미열람. 등록일·근무지·학적·필수 자격·언어 조건 미확인."
-        }
-      ],
-      "attachments": [],
-      "checked_at": "2026-12-24T15:07:43+09:00",
-      "first_seen": "2026-12-15T01:19:14+09:00",
-      "history": [
-        {
-          "title": "부동산 투자본부 인턴(채용전환형) 채용",
-          "deadline": "2026-12-28",
-          "status": "review",
-          "at": "2026-12-15T01:19:14+09:00"
-        },
-        {
-          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
-          "deadline": "2026-12-28",
-          "status": "review",
-          "at": "2026-12-16T04:34:06+09:00"
-        },
-        {
-          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
-          "deadline": "2026-12-28",
-          "status": "review",
-          "at": "2026-12-17T14:54:00+09:00"
-        },
-        {
-          "title": "부동산 투자본부 '인턴' (채용전환형) 채용",
-          "deadline": "2026-12-28",
-          "status": "review",
-          "at": "2026-12-18T14:26:18+09:00"
-        },
-        {
-          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
-          "deadline": "2026-12-28",
-          "status": "review",
-          "at": "2026-12-19T14:15:10+09:00"
-        },
-        {
-          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
-          "deadline": "2026-12-28",
-          "status": "review",
-          "at": "2026-12-20T14:03:25+09:00"
-        },
-        {
-          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
-          "deadline": "2026-12-28",
-          "status": "review",
-          "at": "2026-12-21T14:42:35+09:00"
-        },
-        {
-          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
-          "deadline": "2026-12-28",
-          "status": "review",
-          "at": "2026-12-22T15:45:39+09:00"
-        },
-        {
-          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
-          "deadline": "2026-12-28",
-          "status": "review",
-          "at": "2026-12-23T15:02:30+09:00"
-        },
-        {
-          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
-          "deadline": "2026-12-28",
-          "status": "review",
-          "at": "2026-12-23T15:02:30+09:00"
-        }
-      ],
-      "identity": [
-        "와이앤피자산운용",
-        "https://financial-junction.com/jobs/calendar",
-        "부동산투자본부",
-        "2026-12-28"
-      ],
-      "signature": "f18d762cf3cf8b4fb4b932b3cabf7a3927d205b270169e55e1e5a67c472045bf",
-      "language_fit": "unknown",
-      "alias_ids": [
-        "search-274087a4735c68218dc9b997",
-        "search-f68949f2e04a3510123f66f7"
-      ],
-      "alternate_urls": [
-        "https://financial-junction.com/jobs/calendar"
-      ],
-      "detail_attempted_at": "2026-12-20T14:05:27+09:00"
     },
     {
       "id": "search-bf6873397bd4a17a0b77302d",
@@ -4274,10 +4535,18 @@
         {
           "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556",
           "text": "별도 조건: 4년제 졸업·졸업예정 또는 동등 이상 학위, 합격 후 즉시 입사 필수. 졸업예정자는 전일제 근무 필수. 영어·회계 자격증은 우대."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556",
+          "text": "금융투자협회 회원사 개별 게시글에서 펀드회계팀 채용연계형 인턴 확인. 공개 일정에 1월 14일 마감 표시."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556",
+          "text": "별도 조건: 학적·졸업시기·별도 자격과 영어 회화 조건 미확인."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-26T14:55:09+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-14T23:09:30+09:00",
       "history": [
         {
@@ -4350,7 +4619,7 @@
           "title": "[페블스톤자산운용] 펀드회계팀 채용연계형 인턴 채용",
           "deadline": "2027-01-14",
           "status": "review",
-          "at": "2026-12-24T15:07:43+09:00"
+          "at": "2026-12-26T14:55:09+09:00"
         }
       ],
       "identity": [
@@ -4359,8 +4628,8 @@
         "펀드회계팀",
         ""
       ],
+      "signature": "65398fe5256c92a2c1e518a72cdb853abbb0bfa987ee03a19b5b9e7799e1981c",
       "language_fit": "written_ok",
-      "signature": "d00c99a21a0e7b3e8dcfbdee721cd2fa8ebba1b8603c15d355aac29ee37e2ea5",
       "alias_ids": [
         "search-26997bba87abf2305aab6a86",
         "search-60ffff01cfcdcb63f9f9b9d0",
@@ -4377,6 +4646,230 @@
         "https://financial-junction.com/jobs/calendar",
         "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556"
       ]
+    },
+    {
+      "id": "search-eeb28484a469043a240e707b",
+      "company": "와이앤피자산운용",
+      "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+      "roles": [
+        "부동산 투자본부"
+      ],
+      "url": "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=input&intB_idx=18748&intBc_idx=122&link_idx=1102&page=2&pageb=&searchoption=&searchstring=",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=input&intB_idx=18748&intBc_idx=122&link_idx=1102&page=2&pageb=&searchoption=&searchstring=",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "2026-12-14",
+      "deadline": "2026-12-28",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션 공채 달력에서 부동산 투자본부 채용전환형 인턴과 12월 28일 마감을 확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 금투협 상세 미열람. 학적·졸업·자격증·언어 조건 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "검색된 마감일: 2026-12-28 (시각 별도 확인)"
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션에 채용전환형 인턴 및 12월 28일 마감 표시. 개별 원문 미열람."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 개별 원문 미열람으로 근무지·학적·필수 자격·언어 조건 및 조기마감 여부 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션 달력에 채용전환형 인턴으로 표시. 표시된 접수기간은 12월 15~28일."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 금융투자협회 상세 미열람. 근무지·별도 자격·영어 조건·조기마감 여부 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션에 부동산 투자본부 채용전환형 인턴으로 표시."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 금융투자협회 상세 미열람. 학적·자격증·운전·언어 요건과 조기마감 여부 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "금융투자협회 연결 채용 달력에 채용전환형 인턴 및 12월 15일~28일 일정 표시."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 개별 원문 미열람. 근무지, 학적·졸업 조건, 필수 자격 및 조기마감 여부 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션 공채 달력에 채용전환형 인턴, 접수 시작 12월 15일로 표시."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 상세 원문 미열람. 근무지·학적·필수 자격 및 조기마감 여부 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션 달력에 채용전환형 인턴 및 12월 28일 마감 표기. 금투협 상세 열람 실패."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 상세 원문 미열람으로 학적·필수 자격·근무지·어학 조건 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션 달력에 채용전환형 인턴 및 12월 28일 마감 표시. 개별 상세 공고 미열람."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 학적·졸업시기·필수 자격·근무지·언어 조건 및 조기마감 여부 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션 달력에서 부동산 투자본부 채용전환형 인턴과 12월 28일 마감 확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 개별 원문 미열람. 근무지·학적·운전·자격증·언어 조건 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "금융투자협회 공고를 연결한 공개 달력에 12월 15일~28일 접수 채용전환형 인턴으로 표시. 상세 원문 미열람."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 근무지, 학적, 경력, 영어 요건 및 마감일 원문 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션에 채용전환형 인턴 및 12월 28일 마감으로 표시. 상세 원문 미열람."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 세부 지원자격과 영어 요건 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "공개 채용 달력의 12월 15~28일 접수 구간에 채용전환형 인턴으로 표시."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 금융투자협회 개별 게시글 미열람. 근무지·학적·자격증·언어 조건 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션의 금융투자협회 연계 목록에서 부동산 투자본부 채용전환형 인턴과 마감일 확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 개별 공고 미열람. 등록일·근무지·학적·필수 자격·언어 조건 미확인."
+        },
+        {
+          "source": "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=input&intB_idx=18748&intBc_idx=122&link_idx=1102&page=2&pageb=&searchoption=&searchstring=",
+          "text": "이패스코리아 12월 14일 게시 목록에 전환형 인턴 명시. 파이낸셜 정션 달력에 12월 28일 마감."
+        },
+        {
+          "source": "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=input&intB_idx=18748&intBc_idx=122&link_idx=1102&page=2&pageb=&searchoption=&searchstring=",
+          "text": "별도 조건: 개별 상세 미확인. 세부 지원자격과 영어 요건 미확인."
+        },
+        {
+          "source": "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=input&intB_idx=18748&intBc_idx=122&link_idx=1102&page=2&pageb=&searchoption=&searchstring=",
+          "text": "검색된 마감일: 2026-12-28 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2026-12-27T14:48:12+09:00",
+      "first_seen": "2026-12-15T01:19:14+09:00",
+      "history": [
+        {
+          "title": "부동산 투자본부 인턴(채용전환형) 채용",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-15T01:19:14+09:00"
+        },
+        {
+          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-16T04:34:06+09:00"
+        },
+        {
+          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-17T14:54:00+09:00"
+        },
+        {
+          "title": "부동산 투자본부 '인턴' (채용전환형) 채용",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-18T14:26:18+09:00"
+        },
+        {
+          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-19T14:15:10+09:00"
+        },
+        {
+          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-20T14:03:25+09:00"
+        },
+        {
+          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-21T14:42:35+09:00"
+        },
+        {
+          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-22T15:45:39+09:00"
+        },
+        {
+          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-23T15:02:30+09:00"
+        },
+        {
+          "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-24T15:07:43+09:00"
+        }
+      ],
+      "identity": [
+        "와이앤피자산운용",
+        "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=input&intB_idx=18748&intBc_idx=122&link_idx=1102&page=2&pageb=&searchoption=&searchstring=",
+        "부동산투자본부",
+        ""
+      ],
+      "signature": "67f53628b88d36ed5a2fff53d326f16d76c3259a6547cb5063f677afdeb9ff36",
+      "language_fit": "unknown",
+      "alias_ids": [
+        "search-23775bf11bb0d4add215f002",
+        "search-274087a4735c68218dc9b997",
+        "search-f68949f2e04a3510123f66f7"
+      ],
+      "alternate_urls": [
+        "https://financial-junction.com/jobs/calendar",
+        "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=input&intB_idx=18748&intBc_idx=122&link_idx=1102&page=2&pageb=&searchoption=&searchstring="
+      ],
+      "detail_attempted_at": "2026-12-20T14:05:27+09:00"
     },
     {
       "id": "search-d6350e587167ca4371f2e964",
@@ -4766,6 +5259,14 @@
         {
           "source": "https://financial-junction.com/jobs/calendar",
           "text": "별도 조건: 신입 인턴 기준 후보. 개별 게시글 미열람으로 별도 지원 단위·근무지·자격 조건 미확인."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "파이낸셜 정션 달력의 금융투자협회 연계 공고에 신입 인턴과 12월 27일 마감 표시."
+        },
+        {
+          "source": "https://financial-junction.com/jobs/calendar",
+          "text": "별도 조건: 개별 상세 미확인. 마감 시각, 학력·졸업 조건과 영어 요건 미확인."
         }
       ],
       "attachments": [
@@ -4775,7 +5276,7 @@
           "status": "파일 주소 미확인 · 원문 확인"
         }
       ],
-      "checked_at": "2026-12-23T15:02:30+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-14T23:09:30+09:00",
       "history": [
         {
@@ -4837,6 +5338,12 @@
           "deadline": "2026-12-27",
           "status": "review",
           "at": "2026-12-23T15:02:30+09:00"
+        },
+        {
+          "title": "[지수사업본부] 경력 및 신입(인턴)직원 채용 공고",
+          "deadline": "2026-12-27",
+          "status": "review",
+          "at": "2026-12-23T15:02:30+09:00"
         }
       ],
       "identity": [
@@ -4845,7 +5352,7 @@
         "지수사업본부",
         ""
       ],
-      "signature": "d21c6fa76438cfc1bb73c00604942709294ab47a43615ca6096e11ce708d53c6",
+      "signature": "f10aa31de7b003c0857350ff77e3a0af18f90f931fad5754dcf721dbe830aaa1",
       "language_fit": "written_ok",
       "alias_ids": [
         "search-1917408ac6d2792bf0d942a6",
@@ -5136,10 +5643,18 @@
         {
           "source": "https://job.incruit.com/hh_info/jobpost.asp?job=2612140000313",
           "text": "검색된 마감일: 2027-01-13 (시각 별도 확인)"
+        },
+        {
+          "source": "https://job.incruit.com/hh_info/jobpost.asp?job=2612140000313",
+          "text": "인크루트 개별 공고에 한화생명 신입 특별채용 및 1월 13일 15시 마감 표시."
+        },
+        {
+          "source": "https://job.incruit.com/hh_info/jobpost.asp?job=2612140000313",
+          "text": "별도 조건: 공식 개별 공고를 열람하지 못해 세부 모집부문·학적·자격 미확인. 공개 플랫폼에 조기마감 가능 안내."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-20T14:03:25+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-15T01:19:14+09:00",
       "history": [
         {
@@ -5147,6 +5662,12 @@
           "deadline": "2027-01-13",
           "status": "review",
           "at": "2026-12-15T01:19:14+09:00"
+        },
+        {
+          "title": "2027년 한화생명 신입 특별채용",
+          "deadline": "2027-01-13",
+          "status": "review",
+          "at": "2026-12-20T14:03:25+09:00"
         }
       ],
       "identity": [
@@ -5155,7 +5676,7 @@
         "2027년한화생명신입특별채용",
         ""
       ],
-      "signature": "a591f9c27b6e22690a10de4c9f9a83b20cb4b95f62802108000fa676f1bc6e52",
+      "signature": "bfe05b7ac027f86fb63fa23756252d87050b5f22df6ce19d5ba90757553e9713",
       "language_fit": "unknown",
       "alias_ids": [
         "search-188de8c2f86698f98afcf2a4"
@@ -6059,6 +6580,14 @@
         {
           "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43521",
           "text": "별도 조건: 별도 학적·필수 자격과 업무상 영어 회화 요구 수준 미확인."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43521",
+          "text": "금융투자협회 회원사 개별 게시글에 주식운용본부 인턴 및 수정 표시. 공개 일정에 12월 31일 마감 표시."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43521",
+          "text": "별도 조건: 수정일, 학적·졸업시기·별도 자격 및 영어 회화 조건 미확인."
         }
       ],
       "attachments": [
@@ -6068,7 +6597,7 @@
           "status": "파일 주소 미확인 · 원문 확인"
         }
       ],
-      "checked_at": "2026-12-26T14:55:09+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-12T00:09:15+09:00",
       "history": [
         {
@@ -6141,7 +6670,7 @@
           "title": "[토브자산운용] 주식운용본부 인턴 채용",
           "deadline": "2026-12-31",
           "status": "review",
-          "at": "2026-12-23T15:02:30+09:00"
+          "at": "2026-12-26T14:55:09+09:00"
         }
       ],
       "identity": [
@@ -6150,7 +6679,7 @@
         "주식운용본부인턴",
         ""
       ],
-      "signature": "8acdf651333fae9bd23c7e1e2141ffa802f4483caba1532c662f4bb3c1e62b8b",
+      "signature": "a9b0608cb9b048f25dbcd524497f577852eed4e12edb2a0a97e6e75702ccc36a",
       "language_fit": "unknown",
       "alias_ids": [
         "search-291016b36d92704570c1dbb3",
@@ -6760,10 +7289,10 @@
       "roles": [
         "인프라 및 정보보호(디지털부문)"
       ],
-      "url": "https://www1.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
+      "url": "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
       "apply_url": "https://recruit.korfp.com/job_posting/eW8HuP3X",
       "source": "복수 출처 웹 검색",
-      "source_url": "https://www1.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
+      "source_url": "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
       "official_url": "",
       "verification": "search_review",
       "posted": "2026-12-11",
@@ -6827,10 +7356,22 @@
         {
           "source": "https://www1.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
           "text": "검색된 마감일: 2026-12-27 (시각 별도 확인)"
+        },
+        {
+          "source": "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
+          "text": "이패스코리아 상세 공고에 신입 또는 경력 지원과 12월 27일 마감 명시."
+        },
+        {
+          "source": "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
+          "text": "별도 조건: 2027년 2월 졸업예정자는 입사일 협의 가능. 상세 지원자격과 영어 요건 미확인."
+        },
+        {
+          "source": "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
+          "text": "검색된 마감일: 2026-12-27 (시각 별도 확인)"
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-24T15:07:43+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-12T00:09:15+09:00",
       "history": [
         {
@@ -6856,23 +7397,31 @@
           "deadline": "2026-12-27",
           "status": "review",
           "at": "2026-12-22T15:45:39+09:00"
+        },
+        {
+          "title": "[한국펀드파트너스(舊 미래에셋펀드서비스)] 인프라 및 정보보호(디지털부문) 신입 또는 경력직원 채용(~12/27)",
+          "deadline": "2026-12-27",
+          "status": "review",
+          "at": "2026-12-24T15:07:43+09:00"
         }
       ],
       "identity": [
         "한국펀드파트너스",
-        "https://www1.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
+        "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
         "인프라및정보보호디지털부문",
         ""
       ],
-      "signature": "83d861d5ef6154b08a2a65572ce1b2b93aa2ced224f524bef7b7685f360e61cc",
+      "signature": "7c5f446b878f51a1d21ee7fb0c35e75337a3b63e3785953949f85e698457d85c",
       "language_fit": "unknown",
       "alias_ids": [
+        "search-11e2263fcffc9012453495af",
         "search-47beedb6acc037f55b0f99c7",
         "search-4c137fea626080896ec0bda5",
         "search-afd43a5303f02cddd69d943a",
         "search-eda4e09855833ac97da9cce5"
       ],
       "alternate_urls": [
+        "https://www.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
         "https://www.korfp.com/notice/540",
         "https://www1.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_IDX=19496&intBc_idx=122&link_idx=5199&page=2&pageb=&searchoption=&searchstring=",
         "https://www1.epasskorea.com/Customer/employment_news.asp?Cate_IDX=&LEC_IDX=&TEA_IDX=&bcs_idx=&bg_idx=9&bmode=detail&intB_idx=19496&intBc_idx=122&link_idx=5199&page=1&pageb=&searchoption=&searchstring=",
@@ -9742,7 +10291,8 @@
       "alternate_urls": [
         "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55781173&referNonce=&t_category=job_recruit&t_content=generic",
         "https://www.crefia.or.kr/portal/news/hire/hireList.xx?isAdmin=false&isLogin=false"
-      ]
+      ],
+      "detail_attempted_at": "2026-12-27T14:50:52+09:00"
     },
     {
       "id": "search-74e7a7deb2196079f76cc913",
@@ -10206,13 +10756,13 @@
       "company": "한국콘텐츠공제조합",
       "title": "2027년 한국콘텐츠공제조합 직원 채용공고(신입)",
       "roles": [
-        "공제사업본부 공제사업팀"
+        "공제사업본부 공제사업팀(대리)"
       ],
-      "url": "https://www.theteams.kr/recruit_big/detail/1099390",
+      "url": "https://recruit.incruit.com/kocfc/job/2612040016",
       "apply_url": "https://recruit.incruit.com/kocfc/job/2612040016",
       "source": "복수 출처 웹 검색",
-      "source_url": "https://www.theteams.kr/recruit_big/detail/1099390",
-      "official_url": "",
+      "source_url": "https://lab.incruit.com/jobs/2612070000142",
+      "official_url": "https://recruit.incruit.com/kocfc/job/2612040016",
       "verification": "search_review",
       "posted": "2026-12-07",
       "deadline": "2026-12-28",
@@ -10231,20 +10781,47 @@
         {
           "source": "https://www.theteams.kr/recruit_big/detail/1099390",
           "text": "검색된 마감일: 2026-12-28 (시각 별도 확인)"
+        },
+        {
+          "source": "https://lab.incruit.com/jobs/2612070000142",
+          "text": "조합 공식 접수 페이지에 모집 중 표시. 공개 상세 원문에 서울 강서구 근무 정규직 신입으로 명시."
+        },
+        {
+          "source": "https://lab.incruit.com/jobs/2612070000142",
+          "text": "별도 조건: 학사 이상 소지자. 남성은 병역필 또는 면제. 기업금융·보증심사 경력과 금융자격증은 우대."
+        },
+        {
+          "source": "https://lab.incruit.com/jobs/2612070000142",
+          "text": "검색된 마감일: 2026-12-28 (시각 별도 확인)"
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-26T14:55:09+09:00",
+      "checked_at": "2026-12-27T14:48:12+09:00",
       "first_seen": "2026-12-26T14:55:09+09:00",
-      "history": [],
+      "history": [
+        {
+          "title": "2027년 한국콘텐츠공제조합 직원 채용공고(신입)",
+          "deadline": "2026-12-28",
+          "status": "review",
+          "at": "2026-12-26T14:55:09+09:00"
+        }
+      ],
       "identity": [
         "한국콘텐츠공제조합",
-        "https://www.theteams.kr/recruit_big/detail/1099390",
-        "공제사업본부공제사업팀",
+        "https://recruit.incruit.com/kocfc/job/2612040016",
+        "공제사업본부공제사업팀대리",
         ""
       ],
-      "signature": "b71fe5b47634fb0561c0047afedca0f073d0a70976a23e3f3dc868d6f6294f63",
-      "detail_attempted_at": "2026-12-26T14:57:34+09:00",
+      "signature": "1b4e8006fd90faec28083fdd1f735d2bf430bb632a7cec46135254de137096d8",
+      "language_fit": "unknown",
+      "alias_ids": [
+        "search-3711161d37eeeac7ebc7cd98"
+      ],
+      "alternate_urls": [
+        "https://lab.incruit.com/jobs/2612070000142",
+        "https://recruit.incruit.com/kocfc/job/2612040016",
+        "https://www.theteams.kr/recruit_big/detail/1099390"
+      ],
       "posting_details": {
         "source": "https://jlab.incruit.com/jobs/2612070000142",
         "checked_at": "2026-12-26T14:57:34+09:00",
@@ -10254,7 +10831,8 @@
         "conditions": "서울 강서구, 정규직(수습 3개월 평가 후 임용). 주 5일 09:00~18:00. 연봉 4,300만원 이상(제수당 포함, 성과연봉 제외).",
         "process": "12월 28일 18시까지 온라인 접수. 지원서·자기소개서·학위 및 성적증명서 제출, 해당자 경력·자격 증빙. 서류 1월 6일, 면접 1월 13일."
       },
-      "detail_url": "https://jlab.incruit.com/jobs/2612070000142"
+      "detail_url": "https://jlab.incruit.com/jobs/2612070000142",
+      "detail_attempted_at": "2026-12-26T14:57:34+09:00"
     },
     {
       "id": "search-724f2cbf9c9e2694af829aa6",
@@ -18762,31 +19340,31 @@
     }
   ],
   "health": {
-    "attempted_at": "2026-12-26T14:55:09+09:00",
+    "attempted_at": "2026-12-27T14:48:12+09:00",
     "state": "partial",
     "mode": "web_search",
     "last_success": null,
-    "last_discovery": "2026-12-26T14:55:09+09:00",
-    "list_count": 19,
+    "last_discovery": "2026-12-27T14:48:12+09:00",
+    "list_count": 22,
     "counts": {
       "eligible": 0,
-      "review": 19,
-      "excluded": 8,
+      "review": 22,
+      "excluded": 6,
       "failed": 0,
-      "new": 6,
-      "changed": 14
+      "new": 5,
+      "changed": 21
     },
     "pending": 0,
     "errors": [
       "검색 기반 후보 수집: 전체 공고를 빠짐없이 확인한 것은 아닙니다.",
-      "국내 운용·증권·대체투자: 2026-12-26 한국시간 기준. 여신금융협회 회원사 채용 상세는 확인하지 못했고, 한국리츠협회에서 접수 중인 적합 공고는 찾지 못함. 검색에 잡히지 않은 회사 공고·수정일·실시간 조기마감은 누락될 수 있음. 등록일과 접수 시작일이 구분되지 않으면 등록일을 비웠으며, 확인된 조기마감·재학생 한정 문구가 없다고 해서 해당 조건이 없음을 보장하지 않음.",
-      "외국계·은행·보험·기타 금융: 2026-12-26 한국시간 기준. 등록일 확인 건은 날짜순이며, 나머지는 최근 시작이 표시된 후보를 먼저 배치했다. 접수 시작일·수정일을 등록일로 대체하지 않았다. 채용 달력만 확인한 건은 예비 후보이며, HUG는 확인한 수원 지원 단위만 수록했다. 국내 은행·보험사 자체 채용 페이지와 MUFG·HSBC·Citi·BNP Paribas·Deutsche Bank·JPMorgan·Morgan Stanley·UBS 등의 공식 채용 목록을 전수 열람하지 못해 누락 가능성이 있다. false는 해당 제한이나 조기마감이 없다는 보장이 아니라 확인되지 않았을 수 있다는 뜻이다."
+      "국내 운용·증권·대체투자: 2026-12-27 한국시간 기준. 확인된 최근 등록·접수 공고를 우선했으며, 접수 시작일만 확인된 경우 등록일로 쓰지 않았습니다. 여신금융협회 회원사 게시판은 최신 페이지를 열지 못했고, 한국리츠협회는 공개 목록 위주로 확인했습니다. 금융투자협회·딜매치·이패스코리아 및 회사별 공식 채용을 전수 확인하지 못해 신규·수정 공고가 누락될 수 있습니다. 일부 후보는 상세 조건이나 근무지 미확인 상태이며, 당일 마감·조기마감 공고의 실시간 접수 여부는 확인하지 못했습니다.",
+      "외국계·은행·보험·기타 금융: 한국시간 2026-12-27 기준 공개 검색. 확인한 외국계 공고 중 접수 상태·신입 자격·영어 회화 부담을 종합해 포함할 후보는 없었음. MUFG·HSBC·UBS·Morgan Stanley 등 일부 외국계와 국내 은행·보험사 전체의 공식 개별 공고를 전수 확인하지 못해 누락 가능. 키움캐피탈 공식 채용 페이지는 열리지 않았고, 금융투자협회 회원사 게시물은 회사 자체 원문으로 표시하지 않음. 접수 시작일만 확인된 경우 등록일은 비워 두었으며, 조기마감 false는 조기마감이 없다는 보장이 아님."
     ],
     "usage": {
-      "input_tokens": 94194,
-      "output_tokens": 10617,
+      "input_tokens": 94600,
+      "output_tokens": 11756,
       "cached_tokens": 4312,
-      "reasoning_tokens": 2742,
+      "reasoning_tokens": 2927,
       "search_calls": 12,
       "model": "gpt-6.2-sol",
       "reasoning_effort": "medium",
@@ -18796,10 +19374,10 @@
       {
         "group": "국내 운용·증권·대체투자",
         "usage": {
-          "input_tokens": 47177,
-          "output_tokens": 5465,
+          "input_tokens": 46990,
+          "output_tokens": 6289,
           "cached_tokens": 0,
-          "reasoning_tokens": 1210,
+          "reasoning_tokens": 1475,
           "search_calls": 6,
           "model": "gpt-6.2-sol",
           "reasoning_effort": "medium"
@@ -18807,20 +19385,20 @@
         "state": "complete",
         "counts": {
           "eligible": 0,
-          "review": 8,
-          "excluded": 8,
+          "review": 11,
+          "excluded": 6,
           "failed": 0,
-          "new": 2,
-          "changed": 6
+          "new": 1,
+          "changed": 11
         }
       },
       {
         "group": "외국계·은행·보험·기타 금융",
         "usage": {
-          "input_tokens": 47017,
-          "output_tokens": 5152,
+          "input_tokens": 47610,
+          "output_tokens": 5467,
           "cached_tokens": 4312,
-          "reasoning_tokens": 1532,
+          "reasoning_tokens": 1452,
           "search_calls": 6,
           "model": "gpt-6.2-sol",
           "reasoning_effort": "medium"
@@ -18828,11 +19406,11 @@
         "state": "complete",
         "counts": {
           "eligible": 0,
-          "review": 12,
+          "review": 14,
           "excluded": 0,
           "failed": 0,
           "new": 4,
-          "changed": 8
+          "changed": 10
         }
       }
     ],
@@ -18840,19 +19418,19 @@
   },
   "source": "복수 출처 웹 검색 (검색 결과 기반, 전체 수집 아님)",
   "detail_health": {
-    "attempted_at": "2026-12-26T14:57:34+09:00",
+    "attempted_at": "2026-12-27T14:50:52+09:00",
     "state": "complete",
     "targets": 7,
-    "improved": 6,
-    "new_detail_links": 6,
+    "improved": 2,
+    "new_detail_links": 2,
     "with_file_links": 0,
     "batches": 2,
     "successful_batches": 2,
     "usage": {
-      "input_tokens": 124112,
-      "output_tokens": 6427,
+      "input_tokens": 129500,
+      "output_tokens": 6351,
       "search_calls": 18
     },
-    "limitations": "한국펀드파트너스 두 직무는 공식 공고 이미지와 동일 회차의 고용24 상세를 대조했다. ([recruit.korfp.com](https://recruit.korfp.com/job_posting/o7a54aaF)) 한국콘텐츠공제조합은 공식 접수 페이지에서 마감을 확인하고, 모집요강은 동일 공고의 인크루트 공개 본문에서 확인했다. ([recruit.incruit.com](https://recruit.incruit.com/kocfc/job/261204 / 미래손해사정은 직행 개별 게시글의 상세 본문을 열람하고 사람인에서 동일 공고의 회사·직무·마감일을 대조했다. ([zighang.com](https://zighang.com/recruitment/582ff847-e5cd-4415-917e-1a6670c99fc0)) 리젠트파트너스는 협회 상세의 상단 마감일이 2027-01-31이나, 본문 접수 안내에 명시된 2027-01-01을 적용했다. ([kvca.or.kr](https://www.kvca"
+    "limitations": "부국증권은 금융투자협회 상세, 주택도시보증공사는 공식 채용 상세와 잡알리오에서 대조했다. 유진자산운용은 공식 페이지 직접 열람 시 본문이 표시되지 않아 동일 공고의 고용24 상세를 읽고 공식 검색 색인과 대조했다. 첨부 URL은 공개 공고에 표시된 주소이며 실제 다운로드 성공 여부는 확인하지 못했다. ([kofia.or.kr](https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&i / 키움캐피탈 공식 모집부문명은 ‘경영관리’이며 경영기획은 그 안의 업무입니다. 공식 본문을 열람하지 못해 사람인 개별 공고를 사용했습니다. ([saramin.co.kr](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878192)) 카카오뱅크 연체채권 공고 본문은 ‘영입 완료 시 마감’으로 안내하며, 2027-01-04는 공식 목록 표시일입니다. 데이터센터 인턴은 고용24 개별 본문과 회사 "
   }
 }
