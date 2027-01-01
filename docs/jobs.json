@@ -1,6 +1,90 @@
 {
   "jobs": [
     {
+      "id": "search-b14202de313c70d23588aa57",
+      "company": "한국투자증권",
+      "title": "제10회 리서치 챌린지 채용연계형 인턴십 채용",
+      "roles": [
+        "투자전략 / 기업분석"
+      ],
+      "url": "https://job.hufs.ac.kr/job/ncEm/job/rcrt/nor/rcrt/view.do?dataSeq=1114160",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://job.hufs.ac.kr/job/ncEm/job/rcrt/nor/rcrt/view.do?dataSeq=1114160",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "",
+      "deadline": "2027-01-15",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://job.hufs.ac.kr/job/ncEm/job/rcrt/nor/rcrt/view.do?dataSeq=1114160",
+          "text": "한국외대 취업지원 상세에 12월 28일 접수 개시 및 리서치본부 채용연계형 인턴십 명시. ([job.hufs.ac.kr](https://job.hufs.ac.kr/job/ncEm/job/rcrt/nor/rcrt/view.do?dataSeq=1114160&utm_source=openai))"
+        },
+        {
+          "source": "https://job.hufs.ac.kr/job/ncEm/job/rcrt/nor/rcrt/view.do?dataSeq=1114160",
+          "text": "별도 조건: 2026년 이후 졸업자 또는 2027년 2월·8월 졸업예정자. 리포트 심사 중심. 회사 원문과 별도 영어 요건 미확인."
+        },
+        {
+          "source": "https://job.hufs.ac.kr/job/ncEm/job/rcrt/nor/rcrt/view.do?dataSeq=1114160",
+          "text": "검색된 마감일: 2027-01-15 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2027-01-01T15:57:05+09:00",
+      "first_seen": "2027-01-01T15:57:05+09:00",
+      "history": [],
+      "identity": [
+        "한국투자증권",
+        "https://job.hufs.ac.kr/job/ncEm/job/rcrt/nor/rcrt/view.do?dataSeq=1114160",
+        "투자전략기업분석",
+        ""
+      ],
+      "signature": "284dda51ff487c55a18a9f5f035a27c52a88b9d6ac78f43bb5c6258a5e7a7bfe"
+    },
+    {
+      "id": "search-7ba90c624f10eadbecb29bc2",
+      "company": "BNP Paribas",
+      "title": "(Bank) M&A 6M Intern",
+      "roles": [
+        "M&A 6M Intern"
+      ],
+      "url": "https://group.bnpparibas/en/careers/job-offer/bank-m-a-6m-intern-2",
+      "apply_url": null,
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://group.bnpparibas/en/careers/job-offer/bank-m-a-6m-intern-2",
+      "official_url": "https://group.bnpparibas/en/careers/job-offer/bank-m-a-6m-intern-2",
+      "verification": "search_official_candidate",
+      "posted": "",
+      "deadline": null,
+      "deadline_type": "unknown",
+      "status": "review",
+      "reason": "추가 확인 필요 · 마감 또는 별도 자격 검토",
+      "evidence": [
+        {
+          "source": "https://group.bnpparibas/en/careers/job-offer/bank-m-a-6m-intern-2",
+          "text": "공식 서울 채용 목록과 개별 공고에 지원 링크 표시. 2026-12-31은 등록일이 아닌 수정일. ([group.bnpparibas](https://group.bnpparibas/en/careers/job-offer/bank-m-a-6m-intern-2))"
+        },
+        {
+          "source": "https://group.bnpparibas/en/careers/job-offer/bank-m-a-6m-intern-2",
+          "text": "별도 조건: 서울 6개월 풀타임. 학적·경력 세부 요건과 영어 회화 필수 여부 미확인. M&A 직무로 언어 적합성 확인 필요."
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2027-01-01T15:57:05+09:00",
+      "first_seen": "2027-01-01T15:57:05+09:00",
+      "history": [],
+      "identity": [
+        "bnpparibas",
+        "https://group.bnpparibas/en/careers/job-offer/bank-m-a-6m-intern-2",
+        "ma6mintern",
+        ""
+      ],
+      "signature": "3142355cc548ccfc4b7363fde6a9283e198e774d46ef01fe3b069d6e6dd19cd8"
+    },
+    {
       "id": "search-aa1e6cf16c1f70855de4214c",
       "company": "하나자산운용",
       "title": "펀드오퍼레이션(운용지원) 채용 (인턴, 육아휴직 대체)",
@@ -66,6 +150,71 @@
         "process": "회사 양식의 국문 이력서·소개서 및 개인정보 동의서를 hanaam_hr@hanafn.com으로 제출. 접수순 서류 검토 후 합격자 면접."
       },
       "detail_url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43716"
+    },
+    {
+      "id": "search-c94d533da9cc6d716058f1a9",
+      "company": "우리펀드서비스",
+      "title": "신입 및 경력사원 채용",
+      "roles": [
+        "IT(IIS)"
+      ],
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+      "apply_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55966562&view_type=etc",
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "2026-12-30",
+      "deadline": "2027-01-13",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+          "text": "금융투자협회 회원사 공고에 서울 상암 근무, IT(IIS) 정규직 신입·경력 병행 명시. ([kofia.or.kr](https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=))"
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+          "text": "별도 조건: 학력·연령 제한 없음. 유관 경력 2년은 경력 지원자만 해당. IT·전산 전공 우대. 부문 중복지원 불가, 조기마감 가능. 별도 영어 요건 미기재."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+          "text": "조기마감 가능"
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+          "text": "검색된 마감일: 2027-01-13 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [
+        {
+          "name": "우리펀드서비스 입사지원서_성명.docx",
+          "url": null,
+          "status": "파일 주소 미확인 · 원문 확인"
+        }
+      ],
+      "checked_at": "2027-01-01T15:57:05+09:00",
+      "first_seen": "2027-01-01T15:57:05+09:00",
+      "history": [],
+      "identity": [
+        "우리펀드서비스",
+        "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+        "itiis",
+        ""
+      ],
+      "signature": "f192c07e6cfeda04d0a2850eba60912133430ac1f4bb23c7ac1c87907ae7ca77",
+      "detail_attempted_at": "2027-01-01T15:58:58+09:00",
+      "posting_details": {
+        "source": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+        "checked_at": "2027-01-01T15:58:58+09:00",
+        "duties": "펀드사무관리용 운용지원시스템(IIS) 개발 및 유지보수. 환경: Unix C, ProC, SQL·PL/SQL(Oracle), Xplatform.",
+        "qualifications": "신입·경력 모두 학력·연령 제한 없음. 경력 지원자는 관련 업무 경력 2년 이상.",
+        "preferred": "IT·전산 전공, 금융권 경력, 성과평가·컴플라이언스 점검 코드·보고서 개발 경험, 국가보훈대상자 및 등록장애인 우대.",
+        "conditions": "서울 상암동 근무, 정규직, 수습 3개월.",
+        "process": "회사 양식으로 사람인 제출. 부문 간 중복지원 불가, 조기 마감 가능. 서류 → 면접(필요시 2차) → 채용검진 → 최종합격."
+      },
+      "detail_url": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord="
     },
     {
       "id": "search-b78be7b0ff54be2f96e13f40",
@@ -339,6 +488,72 @@
         ""
       ],
       "signature": "89aedb2c2df78b2d83f35178da43e27f775e5d1ddb9cc51e665f3ca93fcad568"
+    },
+    {
+      "id": "search-3bb1ef5d5e551717c72ba2af",
+      "company": "우리펀드서비스",
+      "title": "신입 및 경력사원 채용",
+      "roles": [
+        "펀드회계"
+      ],
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+      "apply_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55966562&view_type=etc",
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "2026-12-30",
+      "deadline": "2027-01-13",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+          "text": "금융투자협회 회원사 공고에 서울 상암 근무, 정규직 신입·경력 병행 명시. ([kofia.or.kr](https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=))"
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+          "text": "별도 조건: 학력·연령 제한 없음. 유관 경력 2년은 경력 지원자만 해당. 자격증 우대. 부문 중복지원 불가, 조기마감 가능. 회계처리 중심이며 별도 영어 회화 요건 미기재."
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+          "text": "조기마감 가능"
+        },
+        {
+          "source": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+          "text": "검색된 마감일: 2027-01-13 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [
+        {
+          "name": "우리펀드서비스 입사지원서_성명.docx",
+          "url": null,
+          "status": "파일 주소 미확인 · 원문 확인"
+        }
+      ],
+      "checked_at": "2027-01-01T15:57:05+09:00",
+      "first_seen": "2027-01-01T15:57:05+09:00",
+      "history": [],
+      "identity": [
+        "우리펀드서비스",
+        "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+        "펀드회계",
+        ""
+      ],
+      "language_fit": "written_ok",
+      "signature": "8920172b694b9eaf5e36e18a94041f916134b173c45de45f59f4379dbc7dd94b",
+      "detail_attempted_at": "2027-01-01T15:58:58+09:00",
+      "posting_details": {
+        "source": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord=",
+        "checked_at": "2027-01-01T15:58:58+09:00",
+        "duties": "펀드 회계처리, 기준가격 산출 및 기타 펀드 일반사무관리.",
+        "qualifications": "신입·경력 모두 학력·연령 제한 없음. 경력 지원자는 관련 업무 경력 2년 이상.",
+        "preferred": "일반사무관리·자산운용사·수탁사 등 실무 경력, 회계·세무·금융 자격증, 국가보훈대상자 및 등록장애인 우대.",
+        "conditions": "서울 상암동 근무, 정규직, 수습 3개월.",
+        "process": "회사 양식으로 사람인 제출. 부문 간 중복지원 불가, 조기 마감 가능. 서류 → 면접(필요시 2차) → 채용검진 → 최종합격."
+      },
+      "detail_url": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43746&srchFr=&srchTo=&srchTp=&srchWord="
     },
     {
       "id": "search-f936a603447646a0761c86b4",
@@ -705,7 +920,8 @@
         "보험계리",
         ""
       ],
-      "signature": "b3edbe273d247ce44cc6d36cf3f583ce09c15be0e8158c15229dd4656c02af32"
+      "signature": "b3edbe273d247ce44cc6d36cf3f583ce09c15be0e8158c15229dd4656c02af32",
+      "detail_attempted_at": "2027-01-01T15:58:58+09:00"
     },
     {
       "id": "search-10c0f4e925752fbe6795c058",
@@ -801,19 +1017,19 @@
     {
       "id": "search-d854ef3305cadc33ce190881",
       "company": "JB인베스트먼트",
-      "title": "경영지원본부(인턴) 채용 공고",
+      "title": "[JB인베스트먼트] 경영지원본부(인턴) 채용 공고",
       "roles": [
-        "경영지원본부"
+        "경영지원본부 인턴"
       ],
-      "url": "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&sm=3_2",
+      "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3463&sm=3_2%2F1000&type=R",
       "apply_url": null,
       "source": "복수 출처 웹 검색",
-      "source_url": "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&sm=3_2",
+      "source_url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3463&sm=3_2%2F1000&type=R",
       "official_url": "",
       "verification": "search_review",
       "posted": "2026-12-28",
-      "deadline": null,
-      "deadline_type": "unknown",
+      "deadline": "2027-01-08",
+      "deadline_type": "date",
       "status": "review",
       "reason": "추가 확인 필요 · 원문 검색 미확인",
       "evidence": [
@@ -824,19 +1040,57 @@
         {
           "source": "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&sm=3_2",
           "text": "별도 조건: 근무지, 학적·졸업 조건, 필수 자격 및 조기마감 여부 미확인."
+        },
+        {
+          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3463&sm=3_2%2F1000&type=R",
+          "text": "서울 강남 펀드관리·사무지원 체험형 인턴 1명. 3개월 또는 6개월 협의."
+        },
+        {
+          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3463&sm=3_2%2F1000&type=R",
+          "text": "별도 조건: 대학교 졸업·졸업예정 및 인사규정상 결격사유 없음. 문서 작성 도구 활용 우대. 정규직 전환 전제 아님."
+        },
+        {
+          "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3463&sm=3_2%2F1000&type=R",
+          "text": "검색된 마감일: 2027-01-08 (시각 별도 확인)"
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-31T15:25:15+09:00",
+      "checked_at": "2027-01-01T15:57:05+09:00",
       "first_seen": "2026-12-31T15:25:15+09:00",
-      "history": [],
+      "history": [
+        {
+          "title": "경영지원본부(인턴) 채용 공고",
+          "deadline": null,
+          "status": "review",
+          "at": "2026-12-31T15:25:15+09:00"
+        }
+      ],
       "identity": [
         "jb인베스트먼트",
-        "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&sm=3_2",
-        "경영지원본부",
+        "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3463&sm=3_2%2F1000&type=R",
+        "경영지원본부인턴",
         ""
       ],
-      "signature": "7c5edb6908b825e23d4c09b4f648394bbe117819a29eb22cd59d3bcba2e790b2"
+      "language_fit": "written_ok",
+      "signature": "61f964708a22c3f35f5eeb0668c628344353401a5d0c0046d4cd2b95d807809b",
+      "alias_ids": [
+        "search-d08b25bc834123b651b4bed3"
+      ],
+      "alternate_urls": [
+        "https://www.kvca.or.kr/Program/user_board/list.html?a_cd=7&a_gb=board&a_item=0&sm=3_2",
+        "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3463&sm=3_2%2F1000&type=R"
+      ],
+      "detail_attempted_at": "2027-01-01T15:58:58+09:00",
+      "posting_details": {
+        "source": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3463&sm=3_2%2F1000&type=R",
+        "checked_at": "2027-01-01T15:58:58+09:00",
+        "duties": "펀드 관리, 총무 및 사무 보조.",
+        "qualifications": "대학교 졸업자 또는 졸업예정자이며, 회사 인사규정상 결격사유가 없어야 함.",
+        "preferred": "엑셀 등 문서 작성 도구 활용에 능숙하거나 벤처캐피탈·금융권 진로에 관심 있는 사람.",
+        "conditions": "서울 강남구 선릉역 인근. 3개월 또는 6개월 협의, 처우는 면접 후 협의. 정규직 전환을 전제로 하지 않는 체험형 인턴.",
+        "process": "자유양식 이력서와 자기소개서(경력기술서는 있는 경우)를 cjh4658@jbinvest.co.kr로 제출. 서류심사 후 합격자에게 개별 통보하고 면접 진행."
+      },
+      "detail_url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3463&sm=3_2%2F1000&type=R"
     },
     {
       "id": "search-b5f8388e9108d7aea54c6c1f",
@@ -1401,7 +1655,7 @@
         "트레이딩본부"
       ],
       "url": "https://linkareer.com/activity/373500",
-      "apply_url": null,
+      "apply_url": "https://imeritz.careerlink.kr/jobs/RC20261224041162",
       "source": "복수 출처 웹 검색",
       "source_url": "https://linkareer.com/activity/373500",
       "official_url": "",
@@ -1454,7 +1708,7 @@
         "트레이딩본부",
         ""
       ],
-      "signature": "8e40780b99171b12d3588dd153b20da7996c177deaed657ced3a1d7c1a00cfda",
+      "signature": "9ac34eb5c789b0405534adcd75f3857c1a02ffb0caf8d05f98adca1afc01e883",
       "language_fit": "unknown",
       "alias_ids": [
         "search-aad8493f35bc13323872d3a4"
@@ -1462,7 +1716,17 @@
       "alternate_urls": [
         "https://imeritz.careerlink.kr/jobs/RC20261215040822",
         "https://linkareer.com/activity/373500"
-      ]
+      ],
+      "detail_attempted_at": "2027-01-01T15:58:58+09:00",
+      "posting_details": {
+        "source": "https://linkareer.com/activity/373500",
+        "checked_at": "2027-01-01T15:58:58+09:00",
+        "duties": "국내외 채권·외환·주식·파생상품 거래.",
+        "qualifications": "4년제 정규대학 졸업·졸업예정 또는 금융기관 경력 5년 이하(주임~대리급). 남성은 병역필·면제. 해외여행·금융거래 및 금융 관련 규정상 채용 결격사유가 없어야 함.",
+        "conditions": "서울 여의도 본사, 연봉계약직. 월~금 08:00~17:30(휴게 90분), 급여는 회사 내규 적용.",
+        "process": "채용 홈페이지에서 23:59까지 온라인 접수. 서류 → 1·2차 면접 → 최종합격. 합격 후 자격증 등 증빙 제출."
+      },
+      "detail_url": "https://linkareer.com/activity/373500"
     },
     {
       "id": "search-356c14f1ef75158a3ff10fa2",
@@ -1519,62 +1783,6 @@
         "process": "공식 채용사이트 온라인 지원, 1개 직무만 지원 가능. 서류 → 실무면접 → 임원면접 → 최종합격 → 입사."
       },
       "detail_url": "https://tgm.ninehire.site/job_posting/0cnDQEyc"
-    },
-    {
-      "id": "search-25fdb19140c1899bb7790e70",
-      "company": "신한투자증권",
-      "title": "대학생 체험형 인턴사원 공개채용_AI솔루션부",
-      "roles": [
-        "AI솔루션부"
-      ],
-      "url": "https://recruit.shinhaninvest.com/",
-      "apply_url": "https://recruit.shinhansec.com/",
-      "source": "복수 출처 웹 검색",
-      "source_url": "https://lab.incruit.com/jobs/2612220003230",
-      "official_url": "https://recruit.shinhaninvest.com/",
-      "verification": "search_review",
-      "posted": "",
-      "deadline": "2027-01-04",
-      "deadline_type": "date",
-      "status": "review",
-      "reason": "추가 확인 필요 · 원문 검색 미확인",
-      "evidence": [
-        {
-          "source": "https://lab.incruit.com/jobs/2612220003230",
-          "text": "공식 채용 목록에서 마감 확인. 공개 상세에는 콘텐츠 QA와 서비스 기능 QA가 있으나 별도 지원 단위 여부 미확인."
-        },
-        {
-          "source": "https://lab.incruit.com/jobs/2612220003230",
-          "text": "별도 조건: 국내외 4년제 대학 이상 재학·휴학·졸업(예정), 3개월 이상 근무 가능. QA·검증·리포팅 중심이며 영어 구두 필수 조건은 확인되지 않음."
-        },
-        {
-          "source": "https://lab.incruit.com/jobs/2612220003230",
-          "text": "검색된 마감일: 2027-01-04 (시각 별도 확인)"
-        }
-      ],
-      "attachments": [],
-      "checked_at": "2026-12-28T15:38:37+09:00",
-      "first_seen": "2026-12-28T15:38:37+09:00",
-      "history": [],
-      "identity": [
-        "신한투자증권",
-        "https://recruit.shinhaninvest.com/",
-        "ai솔루션부",
-        "2027-01-04"
-      ],
-      "language_fit": "written_ok",
-      "signature": "a89d2ed4038e67eee92b7d25873f50e11e1afeb15bff0577cfd0e498fe351bb8",
-      "detail_attempted_at": "2026-12-28T15:40:52+09:00",
-      "posting_details": {
-        "source": "https://zighang.com/recruitment/5e7ccc21-301a-4683-b1ae-a643d5171c1e",
-        "checked_at": "2026-12-28T15:40:52+09:00",
-        "duties": "콘텐츠 QA: 고객 의견 기반 품질 테스트, 데이터 검증·오류 보고, QA 자동화. 서비스 기능 QA: 지표 모니터링, 신규 기능 테스트·보고.",
-        "qualifications": "국내외 4년제 대학 이상 재학생·휴학생·졸업생(졸업예정자 포함). 3개월 이상 근무 가능 및 채용 결격사유 없음. 성별·나이 제한 없음.",
-        "preferred": "모바일·AI 서비스 테스트, 주식 투자, 파이썬 개발 경험 우대. 장애인·취업보호대상자 우대.",
-        "conditions": "3개월 체험형 인턴, 이후 계약 연장 여부 협의. 08:00~17:00(일 8시간), 월 230만원.",
-        "process": "채용 홈페이지에서 1월 4일 08:00까지 접수. 타 공고 중복지원 가능. 서류 → 1월 중 여의도 본사 면접 → 1월 중 입사 예정."
-      },
-      "detail_url": "https://zighang.com/recruitment/5e7ccc21-301a-4683-b1ae-a643d5171c1e"
     },
     {
       "id": "search-22e151aa4aab1aee887fe6e0",
@@ -2040,10 +2248,10 @@
       "roles": [
         "채권부문 전략금융본부 인턴(채권세틀업무)"
       ],
-      "url": "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50594780?Oem_Code=C1&listno=10&logpath=1&sc=630&stext=%EC%9D%B8%ED%84%B4+%EA%B8%88%EC%9C%B5&traceId=425467e5cad07a629150408b1e7f75fe",
       "apply_url": "https://qo63jl9a.ninehire.site/job_posting/aJ1K0NSN",
       "source": "복수 출처 웹 검색",
-      "source_url": "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc",
+      "source_url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50594780?Oem_Code=C1&listno=10&logpath=1&sc=630&stext=%EC%9D%B8%ED%84%B4+%EA%B8%88%EC%9C%B5&traceId=425467e5cad07a629150408b1e7f75fe",
       "official_url": "",
       "verification": "search_review",
       "posted": "",
@@ -2075,10 +2283,26 @@
         {
           "source": "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc",
           "text": "검색된 마감일: 2027-01-08 (시각 별도 확인)"
+        },
+        {
+          "source": "https://www.jobkorea.co.kr/Recruit/GI_Read/50594780?Oem_Code=C1&listno=10&logpath=1&sc=630&stext=%EC%9D%B8%ED%84%B4+%EA%B8%88%EC%9C%B5&traceId=425467e5cad07a629150408b1e7f75fe",
+          "text": "잡코리아 개별 공고에 서울 영등포구 근무와 12월 24일 접수 개시, 1월 8일 마감 표시. ([jobkorea.co.kr](https://www.jobkorea.co.kr/Recruit/GI_Read/50594780?Oem_Code=C1&listno=10&logpath=1&sc=630&stext=%EC%9D%B8%ED%84%B4+%EA%B8%88%EC%9C%B5&traceId=425467e5cad07a629150408b1e7f75fe&utm_source=openai))"
+        },
+        {
+          "source": "https://www.jobkorea.co.kr/Recruit/GI_Read/50594780?Oem_Code=C1&listno=10&logpath=1&sc=630&stext=%EC%9D%B8%ED%84%B4+%EA%B8%88%EC%9C%B5&traceId=425467e5cad07a629150408b1e7f75fe",
+          "text": "별도 조건: 대졸 이상. 졸업예정자 허용 여부와 별도 자격·언어 요건 미확인. 게시처에 조기마감 또는 변경 가능 안내."
+        },
+        {
+          "source": "https://www.jobkorea.co.kr/Recruit/GI_Read/50594780?Oem_Code=C1&listno=10&logpath=1&sc=630&stext=%EC%9D%B8%ED%84%B4+%EA%B8%88%EC%9C%B5&traceId=425467e5cad07a629150408b1e7f75fe",
+          "text": "조기마감 가능"
+        },
+        {
+          "source": "https://www.jobkorea.co.kr/Recruit/GI_Read/50594780?Oem_Code=C1&listno=10&logpath=1&sc=630&stext=%EC%9D%B8%ED%84%B4+%EA%B8%88%EC%9C%B5&traceId=425467e5cad07a629150408b1e7f75fe",
+          "text": "검색된 마감일: 2027-01-08 (시각 별도 확인)"
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-27T14:48:12+09:00",
+      "checked_at": "2027-01-01T15:57:05+09:00",
       "first_seen": "2026-12-26T14:55:09+09:00",
       "history": [
         {
@@ -2086,24 +2310,31 @@
           "deadline": "2027-01-08",
           "status": "review",
           "at": "2026-12-26T14:55:09+09:00"
+        },
+        {
+          "title": "채권부문 전략금융본부 인턴(채권세틀업무) 채용",
+          "deadline": "2027-01-08",
+          "status": "review",
+          "at": "2026-12-27T14:48:12+09:00"
         }
       ],
       "identity": [
         "케이알투자증권",
-        "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc",
+        "https://www.jobkorea.co.kr/Recruit/GI_Read/50594780?Oem_Code=C1&listno=10&logpath=1&sc=630&stext=%EC%9D%B8%ED%84%B4+%EA%B8%88%EC%9C%B5&traceId=425467e5cad07a629150408b1e7f75fe",
         "채권부문전략금융본부인턴채권세틀업무",
         ""
       ],
+      "signature": "da0ac4633f8ca9e3f03baaf2a673db9f3d31350196de691f71aa780bd3f9eab0",
       "language_fit": "written_ok",
-      "signature": "9f10575ed9e2d3e4015d3941ff41fe6b622cd546fa8bf52e2222c6d69457939c",
       "alias_ids": [
-        "search-bd0e19c8bcbc6b4b978261a9"
+        "search-bd0e19c8bcbc6b4b978261a9",
+        "search-bdf35ced4eb950a3cfe6e44f"
       ],
       "alternate_urls": [
         "https://financial-junction.com/jobs/calendar",
+        "https://www.jobkorea.co.kr/Recruit/GI_Read/50594780?Oem_Code=C1&listno=10&logpath=1&sc=630&stext=%EC%9D%B8%ED%84%B4+%EA%B8%88%EC%9C%B5&traceId=425467e5cad07a629150408b1e7f75fe",
         "https://zighang.com/recruitment/e8e4e9b8-f737-421e-ac09-287d4836d8bc"
       ],
-      "detail_attempted_at": "2026-12-28T15:40:52+09:00",
       "posting_details": {
         "source": "https://qo63jl9a.ninehire.site/job_posting/aJ1K0NSN",
         "checked_at": "2026-12-28T15:40:52+09:00",
@@ -2113,7 +2344,8 @@
         "conditions": "서울 여의도 본사 근무. 6개월 인턴 후 평가에 따라 기간제 전환 가능. 연봉 협의.",
         "process": "회사 채용사이트에서 지원서 작성. 서류 → 지원순 개별면접 → 최종합격(채용검진·서류검증)."
       },
-      "detail_url": "https://qo63jl9a.ninehire.site/job_posting/aJ1K0NSN"
+      "detail_url": "https://qo63jl9a.ninehire.site/job_posting/aJ1K0NSN",
+      "detail_attempted_at": "2026-12-28T15:40:52+09:00"
     },
     {
       "id": "search-f65e7cf6fb7c0167afc1e503",
@@ -3737,7 +3969,8 @@
         "제휴영업경영지원",
         ""
       ],
-      "signature": "cd59e658f9eefbc0c4aec49c5582893310bb399ce0fd44236ec3fbb57a245293"
+      "signature": "cd59e658f9eefbc0c4aec49c5582893310bb399ce0fd44236ec3fbb57a245293",
+      "detail_attempted_at": "2027-01-01T15:58:58+09:00"
     },
     {
       "id": "search-a34138d930061fcde5706770",
@@ -4134,6 +4367,89 @@
       ],
       "language_fit": "written_ok",
       "signature": "0ba113ff75799e1a0f08ea070d3a27915ad023e663f848e540921126b05ca0cb"
+    },
+    {
+      "id": "search-25fdb19140c1899bb7790e70",
+      "company": "신한투자증권",
+      "title": "대학생 체험형 인턴사원 공개채용_AI솔루션부",
+      "roles": [
+        "AI솔루션부"
+      ],
+      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190498",
+      "apply_url": "https://recruit.shinhansec.com/",
+      "source": "복수 출처 웹 검색",
+      "source_url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190498",
+      "official_url": "",
+      "verification": "search_review",
+      "posted": "2026-12-22",
+      "deadline": "2027-01-04",
+      "deadline_type": "date",
+      "status": "review",
+      "reason": "추가 확인 필요 · 원문 검색 미확인",
+      "evidence": [
+        {
+          "source": "https://lab.incruit.com/jobs/2612220003230",
+          "text": "공식 채용 목록에서 마감 확인. 공개 상세에는 콘텐츠 QA와 서비스 기능 QA가 있으나 별도 지원 단위 여부 미확인."
+        },
+        {
+          "source": "https://lab.incruit.com/jobs/2612220003230",
+          "text": "별도 조건: 국내외 4년제 대학 이상 재학·휴학·졸업(예정), 3개월 이상 근무 가능. QA·검증·리포팅 중심이며 영어 구두 필수 조건은 확인되지 않음."
+        },
+        {
+          "source": "https://lab.incruit.com/jobs/2612220003230",
+          "text": "검색된 마감일: 2027-01-04 (시각 별도 확인)"
+        },
+        {
+          "source": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190498",
+          "text": "회사 공식 목록과 고용24 상세에서 서울 체험형 인턴 및 1월 4일 마감 확인. ([recruit.shinhaninvest.com](https://recruit.shinhaninvest.com/?utm_source=openai))"
+        },
+        {
+          "source": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190498",
+          "text": "별도 조건: 국내외 4년제 대학 이상 재학생·휴학생·졸업자(예정자 포함), 3개월 이상 근무 가능자. 검증·리포팅 중심이며 별도 영어 회화 요건 미기재."
+        },
+        {
+          "source": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190498",
+          "text": "검색된 마감일: 2027-01-04 (시각 별도 확인)"
+        }
+      ],
+      "attachments": [],
+      "checked_at": "2027-01-01T15:57:05+09:00",
+      "first_seen": "2026-12-28T15:38:37+09:00",
+      "history": [
+        {
+          "title": "대학생 체험형 인턴사원 공개채용_AI솔루션부",
+          "deadline": "2027-01-04",
+          "status": "review",
+          "at": "2026-12-28T15:38:37+09:00"
+        }
+      ],
+      "identity": [
+        "신한투자증권",
+        "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190498",
+        "ai솔루션부",
+        ""
+      ],
+      "language_fit": "written_ok",
+      "signature": "0208d0a60b0f251b71e15ec4c4995454ae10837ae18c1e9491c17501973a40a1",
+      "alias_ids": [
+        "search-f2ea5104faf96ecff1fa6960"
+      ],
+      "alternate_urls": [
+        "https://lab.incruit.com/jobs/2612220003230",
+        "https://recruit.shinhaninvest.com/",
+        "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=190498"
+      ],
+      "posting_details": {
+        "source": "https://zighang.com/recruitment/5e7ccc21-301a-4683-b1ae-a643d5171c1e",
+        "checked_at": "2026-12-28T15:40:52+09:00",
+        "duties": "콘텐츠 QA: 고객 의견 기반 품질 테스트, 데이터 검증·오류 보고, QA 자동화. 서비스 기능 QA: 지표 모니터링, 신규 기능 테스트·보고.",
+        "qualifications": "국내외 4년제 대학 이상 재학생·휴학생·졸업생(졸업예정자 포함). 3개월 이상 근무 가능 및 채용 결격사유 없음. 성별·나이 제한 없음.",
+        "preferred": "모바일·AI 서비스 테스트, 주식 투자, 파이썬 개발 경험 우대. 장애인·취업보호대상자 우대.",
+        "conditions": "3개월 체험형 인턴, 이후 계약 연장 여부 협의. 08:00~17:00(일 8시간), 월 230만원.",
+        "process": "채용 홈페이지에서 1월 4일 08:00까지 접수. 타 공고 중복지원 가능. 서류 → 1월 중 여의도 본사 면접 → 1월 중 입사 예정."
+      },
+      "detail_url": "https://zighang.com/recruitment/5e7ccc21-301a-4683-b1ae-a643d5171c1e",
+      "detail_attempted_at": "2026-12-28T15:40:52+09:00"
     },
     {
       "id": "search-e6f386efe7fc9a8dd29bb125",
@@ -5537,7 +5853,13 @@
           "text": "별도 조건: 대학교 3학년 이상, 남성 병역필·면제. 졸업자 가능 여부는 명시되지 않음. 영어·투자자산운용사·관련 경력 우대."
         }
       ],
-      "attachments": [],
+      "attachments": [
+        {
+          "name": "★개인정보의 수집 및 이용 동의서_채용공고용.docx",
+          "url": null,
+          "status": "파일 주소 미확인 · 원문 확인"
+        }
+      ],
       "checked_at": "2026-12-31T15:25:15+09:00",
       "first_seen": "2026-12-18T14:26:18+09:00",
       "history": [
@@ -5609,7 +5931,7 @@
         ""
       ],
       "language_fit": "written_ok",
-      "signature": "52849486d1f435dfbb31e8c6cce43bf1199508ec39d73001a80e5b5223629b5f",
+      "signature": "c68f973ef64888c11f7f17e46dd64f291d5cae1a23a58b55e54a020c1e2ac31e",
       "alias_ids": [
         "search-1b99a1081e6fa8f12c8e2d25",
         "search-1ecf24f34a31d465ae1267fc",
@@ -5623,7 +5945,18 @@
         "https://dealmatch.kr/en-us/communityposts/2090a1ea-1851-490f-ae29-f5b49df06a27/?page=1",
         "https://financial-junction.com/jobs/calendar",
         "https://www.kofia.or.kr/brd/m_96/view.do?seq=43612"
-      ]
+      ],
+      "detail_attempted_at": "2027-01-01T15:58:58+09:00",
+      "posting_details": {
+        "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43612",
+        "checked_at": "2027-01-01T15:58:58+09:00",
+        "duties": "산업·기업 리서치 및 자산운용 관련 업무 보조.",
+        "qualifications": "대학교 3학년 이상. 남성은 병역을 마쳤거나 면제받아야 함.",
+        "preferred": "주식 운용·리서치 경력, 투자자산운용사 자격, 영어 능통, 상경계열 전공 또는 주식동아리 활동 경험 우대.",
+        "conditions": "6개월 인턴, 채용 비연계형. 채용 확정 즉시 또는 확정 후 수개월 이내 입사.",
+        "process": "자유양식 국문·영문 이력서 각 1부와 첨부 개인정보 동의서를 recruit@andaasset.com으로 제출. 서류 합격자에게 면접 개별 통지."
+      },
+      "detail_url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43612"
     },
     {
       "id": "search-9b3f17430b1c422f25824de1",
@@ -6952,7 +7285,13 @@
           "text": "별도 조건: 4년제 졸업·졸업예정 또는 동등 이상 학위, 즉시 입사 가능. 졸업예정자는 전일제 가능해야 함. 영어는 우대."
         }
       ],
-      "attachments": [],
+      "attachments": [
+        {
+          "name": "페블스톤자산운용_개인정보 수집 및 이용 동의서.pdf",
+          "url": null,
+          "status": "파일 주소 미확인 · 원문 확인"
+        }
+      ],
       "checked_at": "2026-12-31T15:25:15+09:00",
       "first_seen": "2026-12-14T23:09:30+09:00",
       "history": [
@@ -7036,7 +7375,7 @@
         ""
       ],
       "language_fit": "written_ok",
-      "signature": "2b5b340ac3e480f4d01450dbe513b2040781ef77dbc1994f9a15c315e3463c83",
+      "signature": "f0c1178c50c50ba36ffb5a73f6969b7d0372d796420e5591548ac2477189955b",
       "alias_ids": [
         "search-26997bba87abf2305aab6a86",
         "search-60ffff01cfcdcb63f9f9b9d0",
@@ -7052,7 +7391,18 @@
         "https://financial-junction.com/jobs",
         "https://financial-junction.com/jobs/calendar",
         "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556"
-      ]
+      ],
+      "detail_attempted_at": "2027-01-01T15:58:58+09:00",
+      "posting_details": {
+        "source": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556",
+        "checked_at": "2027-01-01T15:58:58+09:00",
+        "duties": "펀드별 결산·재무제표 작성, 펀드회계 및 관련 업무 지원.",
+        "qualifications": "국내외 4년제 대학 졸업·졸업예정 또는 동등 이상 학위 소지. 합격 후 즉시 입사 가능해야 하며, 졸업예정자는 전일제 근무 가능해야 함.",
+        "preferred": "경영·경제·회계·통계 전공, 재무제표 이해, 영어·엑셀 능숙, 회계·세무 자격증, 부동산 펀드회계 이해, 사무수탁사 경험 우대.",
+        "conditions": "채용연계형 인턴 1명. 3개월 근무 후 평가, 월 250만 원(세전).",
+        "process": "자유양식 입사지원서, 자기소개서, 첨부 양식의 개인정보 동의서를 bizadmin@ps-amc.com으로 제출. 서류 → 1·2차 면접."
+      },
+      "detail_url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556"
     },
     {
       "id": "search-eeb28484a469043a240e707b",
@@ -8091,7 +8441,8 @@
       "alternate_urls": [
         "https://jlab.incruit.com/jobs/2612140000313",
         "https://job.incruit.com/hh_info/jobpost.asp?job=2612140000313"
-      ]
+      ],
+      "detail_attempted_at": "2027-01-01T15:58:58+09:00"
     },
     {
       "id": "search-0e0c47618b4170d78b256d64",
@@ -14293,10 +14644,18 @@
         {
           "source": "https://higher.gs.com/roles/185927",
           "text": "별도 조건: 학부생 대상. 전공·졸업시기 및 회화 기준 미공개. 리서치 부문이나 인턴의 고객 소통 범위는 미확인."
+        },
+        {
+          "source": "https://higher.gs.com/roles/185927",
+          "text": "회사 공식 서울 개별 공고에서 학부생 대상 리서치 인턴십과 지원 링크 확인. 실제 접수 완료 가능 여부는 미확인. ([higher.gs.com](https://higher.gs.com/roles/185927))"
+        },
+        {
+          "source": "https://higher.gs.com/roles/185927",
+          "text": "별도 조건: 학부생 대상. 세부 학년·졸업시기 미기재. 채용연도당 최대 4개 조합 지원. 리서치 부문이나 구두 영어 요건 미확인."
         }
       ],
       "attachments": [],
-      "checked_at": "2026-12-26T14:55:09+09:00",
+      "checked_at": "2027-01-01T15:57:05+09:00",
       "first_seen": "2026-12-05T16:49:24+09:00",
       "history": [
         {
@@ -14358,6 +14717,12 @@
           "deadline": null,
           "status": "review",
           "at": "2026-12-24T15:07:43+09:00"
+        },
+        {
+          "title": "2027 | APEJ | Seoul | Global Investment Research | Seasonal / Off Cycle Internship",
+          "deadline": null,
+          "status": "review",
+          "at": "2026-12-26T14:55:09+09:00"
         }
       ],
       "identity": [
@@ -14366,7 +14731,7 @@
         "globalinvestmentresearch",
         ""
       ],
-      "signature": "9140ef8fe2261201808721c5dd2ce5dca3bf3b8f6da3e24edda8aec1d0e82fba",
+      "signature": "4fba21abb430dbe2999aac00f82993f1b89f82046b427b091c13b739e85a15e9",
       "language_fit": "unknown",
       "alias_ids": [
         "search-4d54cf9a35ddf479fb79e793",
@@ -21814,31 +22179,31 @@
     }
   ],
   "health": {
-    "attempted_at": "2026-12-31T15:25:15+09:00",
+    "attempted_at": "2027-01-01T15:57:05+09:00",
     "state": "partial",
     "mode": "web_search",
     "last_success": null,
-    "last_discovery": "2026-12-31T15:25:15+09:00",
-    "list_count": 21,
+    "last_discovery": "2027-01-01T15:57:05+09:00",
+    "list_count": 8,
     "counts": {
       "eligible": 0,
-      "review": 21,
-      "excluded": 0,
+      "review": 8,
+      "excluded": 13,
       "failed": 0,
-      "new": 6,
-      "changed": 17
+      "new": 4,
+      "changed": 4
     },
     "pending": 0,
     "errors": [
       "검색 기반 후보 수집: 전체 공고를 빠짐없이 확인한 것은 아닙니다.",
-      "국내 운용·증권·대체투자: 2026-12-31 한국시간 기준. 12월 31일 마감 건의 실시간 접수 여부는 미확인. 파이낸셜 정션·딜매치 공개 목록과 금융투자협회·한국벤처캐피탈협회 상세 공고를 주로 확인했다. 이패스코리아·여신금융협회·한국리츠협회의 공개 검색에서는 포함할 만한 진행 공고를 확인하지 못했으며, 회사 공식 채용 페이지와 일부 최신 협회 상세는 충분히 열람하지 못해 누락 가능성이 있다. 등록일을 접수 시작일과 구분할 수 없는 경우 빈 값으로 뒀다. false는 조기마감이나 재학생 한정이 확인되지 않았다는 뜻일 수 있다.",
-      "외국계·은행·보험·기타 금융: 2026-12-31 15:26 KST 기준. 공식 상세 주소를 찾았더라도 검색 노출 본문만 확인한 경우 official_read=false로 표기했다. 한국주택금융공사는 확인된 모집 단위 일부만 수록했다. 외국계 전사 포털과 국내 보험사·금융기관 자체 게시판을 전수 확인하지 못했으므로 미색인·수정·조기마감 공고가 누락될 수 있다. Fitch는 접수 상태 미확인 후보이며, 신한카드는 해당 차수의 공식 상세를 확인하지 못했다. early_close=true는 개별 공개 공고의 조기마감 가능 안내를 반영했다."
+      "국내 운용·증권·대체투자: 2027-01-01 한국시간 기준. 지정 출처군을 검색했으나 여신금융협회 회원사 게시판은 최신 목록을 확인하지 못했고, 딜매치·이패스코리아·한국리츠협회에서는 추가 접수 중 후보를 확인하지 못했습니다. 회사별 공식 원문과 일부 협회 상세 본문·수정일은 미확인입니다. 등록일이 빈 항목에는 접수 시작일을 대신 넣지 않았으며, 자격 미확인 항목의 false는 재학생 제한이나 조기마감이 없다는 뜻이 아닙니다. 당일 마감·조기 종료·미색인 공고는 누락 또는 상태 변경 가능성이 있습니다.",
+      "외국계·은행·보험·기타 금융: 2027-01-01 한국시간 기준 공개 검색 결과다. 등록일과 접수 시작일을 구분했으며, 공식 페이지에 지원 링크만 있고 마감일이 없는 경우 실제 접수 가능 여부는 미확인이다. Citi·HSBC·Deutsche Bank·JPMorgan·Morgan Stanley·UBS 등 일부 외국계 공식 포털과 국내 은행·보험·공공금융기관의 공고를 전수 확인하지 못해 누락 가능성이 있다. 이번 결과에서 은행·보험 공고가 적은 것은 모집이 없다는 뜻이 아니다. early_close=false는 조기마감이 확인되지 않았다는 뜻이다."
     ],
     "usage": {
-      "input_tokens": 94474,
-      "output_tokens": 9534,
+      "input_tokens": 93714,
+      "output_tokens": 8351,
       "cached_tokens": 4312,
-      "reasoning_tokens": 3172,
+      "reasoning_tokens": 2282,
       "search_calls": 12,
       "model": "gpt-6.2-sol",
       "reasoning_effort": "medium",
@@ -21848,10 +22213,10 @@
       {
         "group": "국내 운용·증권·대체투자",
         "usage": {
-          "input_tokens": 47558,
-          "output_tokens": 5575,
+          "input_tokens": 46723,
+          "output_tokens": 4793,
           "cached_tokens": 0,
-          "reasoning_tokens": 1544,
+          "reasoning_tokens": 959,
           "search_calls": 6,
           "model": "gpt-6.2-sol",
           "reasoning_effort": "medium"
@@ -21859,20 +22224,20 @@
         "state": "complete",
         "counts": {
           "eligible": 0,
-          "review": 15,
-          "excluded": 0,
+          "review": 1,
+          "excluded": 13,
           "failed": 0,
-          "new": 4,
-          "changed": 11
+          "new": 0,
+          "changed": 1
         }
       },
       {
         "group": "외국계·은행·보험·기타 금융",
         "usage": {
-          "input_tokens": 46916,
-          "output_tokens": 3959,
+          "input_tokens": 46991,
+          "output_tokens": 3558,
           "cached_tokens": 4312,
-          "reasoning_tokens": 1628,
+          "reasoning_tokens": 1323,
           "search_calls": 6,
           "model": "gpt-6.2-sol",
           "reasoning_effort": "medium"
@@ -21883,8 +22248,8 @@
           "review": 7,
           "excluded": 0,
           "failed": 0,
-          "new": 2,
-          "changed": 6
+          "new": 4,
+          "changed": 3
         }
       }
     ],
@@ -21892,19 +22257,19 @@
   },
   "source": "복수 출처 웹 검색 (검색 결과 기반, 전체 수집 아님)",
   "detail_health": {
-    "attempted_at": "2026-12-31T15:27:24+09:00",
+    "attempted_at": "2027-01-01T15:58:58+09:00",
     "state": "complete",
-    "targets": 6,
-    "improved": 4,
-    "new_detail_links": 4,
+    "targets": 9,
+    "improved": 6,
+    "new_detail_links": 6,
     "with_file_links": 0,
     "batches": 2,
     "successful_batches": 2,
     "usage": {
-      "input_tokens": 115212,
-      "output_tokens": 5304,
-      "search_calls": 18
+      "input_tokens": 113903,
+      "output_tokens": 6216,
+      "search_calls": 16
     },
-    "limitations": "GS벤처스와 한국투자증권은 각 협회의 개별 공고 본문을 확인했습니다. ([kvca.or.kr](https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&po_no=3457&sm=3_2&type=R)) 한국주택금융공사는 공사 공고와 잡알리오 상세에서 서울근무팀 일반전형을 대조하고, 세부 직무·근무조건은 동일 모집단위의 공개 상세 게시글로 보완했습니다. 첨부 / 하나자산운용은 금융투자협회 상세에서 본문과 첨부 링크를 확인했으나 파일 다운로드 성공 여부는 확인하지 못했습니다. ([kofia.or.kr](https://www.kofia.or.kr/brd/m_96/view.do?seq=43716)) 신한카드는 공식 개별 공고의 일반(수도권) 기준만 요약했습니다. ([shcard.incruit.com](https://shcard.incruit.com/hire/viewhire.asp?projectid=10"
+    "limitations": "한국시간 2027-01-01 기준. JB인베스트먼트는 협회 마감란에 2027-01-08, 본문에 ‘채용마감시까지’로 표기되어 있다. ([kvca.or.kr](https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&key=&keyfield=&page=1&po_no=3463&sm=3_2/1000&type=R)) 한화인 원문은 직접 열리지 않아 같은 공고의  / 메리츠증권 공식 페이지에서는 본문을 열람하지 못해 동일 채용의 공개 개별 게시글과 공고 이미지로 확인했다. ([imeritz.careerlink.kr](https://imeritz.careerlink.kr/jobs/RC20261224041162)) 페블스톤·안다 첨부 URL은 금융투자협회 상세에 게시된 링크이며, 실제 다운로드 성공 여부는 확인하지 못했다. ([kofia.or.kr](https://www.kofia.or.kr/brd/m_9"
   }
 }
